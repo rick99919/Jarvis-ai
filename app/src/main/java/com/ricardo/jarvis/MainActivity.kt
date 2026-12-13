@@ -37,6 +37,10 @@ class MainActivity : AppCompatActivity() {
     private var rootScroll: ScrollView? = null
     private val handler = Handler(Looper.getMainLooper())
     private var voice: VoiceManager? = null
+    // Conversa por voz contínua: tocou na esfera uma vez, ela ouve, responde
+    // falando e volta a ouvir sozinha. Tocar de novo encerra a conversa.
+    private var voiceConversation = false
+    private var listenRetries = 0
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -79,29 +83,45 @@ class MainActivity : AppCompatActivity() {
         try {
             voice = VoiceManager(this,
                 onSpeechStart = { setBrainMode(BrainView.Mode.SPEAKING, "falando...") },
-                onSpeechDone = { setBrainMode(BrainView.Mode.LISTENING, "toque na esfera para falar comigo") },
-                onHeard = { heard -> try { ask(heard) } catch (t: Throwable) { } },
+                onSpeechDone = {
+                    // Terminou de falar: se a conversa por voz está ligada,
+                    // volta a ouvir sozinha (mãos livres, estilo ChatGPT).
+                    if (voiceConversation && !isFinishing && !isDestroyed) {
+                        setBrainMode(BrainView.Mode.LISTENING, "ouvindo você... pode falar (toque na esfera para parar)")
+                        handler.postDelayed({
+                            try { if (voiceConversation) startListening() } catch (t: Throwable) { }
+                        }, 600)
+                    } else {
+                        setBrainMode(BrainView.Mode.LISTENING, "toque na esfera para falar comigo")
+                    }
+                },
+                onHeard = { heard ->
+                    listenRetries = 0
+                    try { ask(heard) } catch (t: Throwable) { }
+                },
                 onListenError = { msg ->
                     try {
-                        setBrainMode(BrainView.Mode.LISTENING, "toque na esfera para falar comigo")
-                        addBubble(msg, false)
+                        // Não ouviu: tenta mais uma vez sozinha; depois para
+                        // sem ficar em loop nem encher a tela de erro.
+                        if (voiceConversation && listenRetries < 1 && !isFinishing && !isDestroyed) {
+                            listenRetries++
+                            setBrainMode(BrainView.Mode.LISTENING, "não ouvi... fala de novo, pertinho do celular")
+                            handler.postDelayed({
+                                try { if (voiceConversation) startListening() } catch (t: Throwable) { }
+                            }, 900)
+                        } else {
+                            voiceConversation = false
+                            listenRetries = 0
+                            setBrainMode(BrainView.Mode.LISTENING, "toque na esfera para falar comigo")
+                            addBubble(msg, false)
+                        }
                     } catch (t: Throwable) { }
                 })
         } catch (t: Throwable) { voice = null }
         try { loadHistory() } catch (t: Throwable) { }
         try {
-            brain?.setOnClickListener {
-                try {
-                    setBrainMode(BrainView.Mode.LISTENING, "ouvindo você... pode falar")
-                    startListening()
-                } catch (t: Throwable) { }
-            }
-            findViewById<Button?>(R.id.chat_mic)?.setOnClickListener {
-                try {
-                    setBrainMode(BrainView.Mode.LISTENING, "ouvindo você... pode falar")
-                    startListening()
-                } catch (t: Throwable) { }
-            }
+            brain?.setOnClickListener { toggleVoiceConversation() }
+            findViewById<Button?>(R.id.chat_mic)?.setOnClickListener { toggleVoiceConversation() }
             findViewById<Button?>(R.id.chat_send)?.setOnClickListener { safeSend() }
             findViewById<Button?>(R.id.chip_leads)?.setOnClickListener { safeAsk("Quantos leads você tem?") }
             findViewById<Button?>(R.id.chip_vida)?.setOnClickListener { safeAsk("Como está sua vida?") }
@@ -209,9 +229,8 @@ class MainActivity : AppCompatActivity() {
                             addBubble(answer, false)
                             saveMessage(answer, false)
                             try { voice?.speak(answer) } catch (t: Throwable) { }
-                            handler.postDelayed({
-                                setBrainMode(BrainView.Mode.LISTENING, "toque na esfera para falar comigo")
-                            }, 6000)
+                            // Quem volta pra escuta é o onSpeechDone (fim real
+                            // da fala), não um timer chutado.
                         } catch (t: Throwable) { }
                     }, 700)
                 } catch (t: Throwable) { }
@@ -219,11 +238,27 @@ class MainActivity : AppCompatActivity() {
         }
     }
 
+    private fun toggleVoiceConversation() {
+        try {
+            if (voiceConversation) {
+                voiceConversation = false
+                listenRetries = 0
+                try { voice?.stopSpeaking() } catch (t: Throwable) { }
+                setBrainMode(BrainView.Mode.LISTENING, "toque na esfera para falar comigo")
+            } else {
+                voiceConversation = true
+                listenRetries = 0
+                setBrainMode(BrainView.Mode.LISTENING, "ouvindo você... pode falar (toque na esfera para parar)")
+                startListening()
+            }
+        } catch (t: Throwable) { }
+    }
+
     private fun startListening() {
         try {
             if (checkSelfPermission(Manifest.permission.RECORD_AUDIO) != PackageManager.PERMISSION_GRANTED) {
                 try { requestPermissions(arrayOf(Manifest.permission.RECORD_AUDIO), 77) } catch (t: Throwable) { }
-                addBubble("Ricardo, libera o microfone pra eu te ouvir. Toque em Permitir e depois toque na esfera de novo.", false)
+                addBubble("Ricardo, libera o microfone pra eu te ouvir. Toque em Permitir que eu já começo a ouvir.", false)
                 return
             }
             voice?.listen()
@@ -241,6 +276,7 @@ class MainActivity : AppCompatActivity() {
     }
 
     override fun onPause() {
+        voiceConversation = false
         try { voice?.stopSpeaking() } catch (t: Throwable) { }
         super.onPause()
     }
