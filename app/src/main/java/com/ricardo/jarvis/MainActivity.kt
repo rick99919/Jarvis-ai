@@ -51,6 +51,7 @@ class MainActivity : AppCompatActivity() {
         thread {
             val s = JarvisRepository.fetch()
             runOnUiThread {
+                if (isFinishing || isDestroyed) return@runOnUiThread
                 currentState = s
                 if (s == null) {
                     status.text = "sem conexão"
@@ -95,7 +96,7 @@ class MainActivity : AppCompatActivity() {
                 }
             }
         }
-        WidgetUpdateWorker.schedule(this)
+        try { WidgetUpdateWorker.schedule(this) } catch (e: Exception) { /* widget é opcional */ }
     }
 
     private fun setBrainMode(mode: BrainView.Mode, label: String) {
@@ -119,6 +120,7 @@ class MainActivity : AppCompatActivity() {
             if (fresh != null) currentState = fresh
             val answer = ChatEngine.reply(question, currentState)
             runOnUiThread {
+                if (isFinishing || isDestroyed) return@runOnUiThread
                 handler.postDelayed({
                     setBrainMode(BrainView.Mode.SPEAKING, "falando...")
                     addBubble(answer, false)
