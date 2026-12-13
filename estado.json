@@ -2,17 +2,21 @@
   "life": 42,
   "balance": 0,
   "evolution": 31.5,
-  "learning": 50.7,
+  "learning": 50.9,
   "state": "Trabalhando",
   "goal": 100,
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Kit de atendimento rápido para WhatsApp",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "13/12 20:10",
+  "ultima_atividade_em": "13/12 20:20",
   "atividades_recentes": [
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "13/12 20:10"
+      "horario": "13/12 20:20"
+    },
+    {
+      "texto": "Ciclo das 20:20 deduplicado sem gastar nova criação",
+      "horario": "13/12 20:20"
     },
     {
       "texto": "Ciclo das 20:10 deduplicado sem gastar nova criação",
@@ -45,14 +49,10 @@
     {
       "texto": "Ciclo das 19:30 deduplicado sem gastar nova criação",
       "horario": "13/12 19:30"
-    },
-    {
-      "texto": "Ciclo das 19:20 deduplicado sem gastar nova criação",
-      "horario": "13/12 19:20"
     }
   ],
   "leads": 22,
   "propostas_enviadas": 21,
   "propostas_liberadas": 1,
-  "updatedAt": "2026-12-13T20:12:39.514000-03:00"
+  "updatedAt": "2026-12-13T20:22:42.018000-03:00"
 }
