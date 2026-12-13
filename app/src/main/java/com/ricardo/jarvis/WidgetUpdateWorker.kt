@@ -10,6 +10,9 @@ import java.util.concurrent.TimeUnit
 /** Atualiza o widget a cada 15 min (mínimo permitido pelo Android para trabalho periódico). */
 class WidgetUpdateWorker(ctx: Context, params: WorkerParameters) : Worker(ctx, params) {
     override fun doWork(): Result {
+        return try { doWorkSafe() } catch (t: Throwable) { Result.success() }
+    }
+    private fun doWorkSafe(): Result {
         val manager = AppWidgetManager.getInstance(applicationContext)
         val ids = manager.getAppWidgetIds(ComponentName(applicationContext, JarvisWidgetProvider::class.java))
         val intent = Intent(applicationContext, JarvisWidgetProvider::class.java).apply {
