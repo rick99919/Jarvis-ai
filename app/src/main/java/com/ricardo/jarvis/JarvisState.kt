@@ -13,7 +13,10 @@ data class JarvisState(
     val fazendoAgora: String = "",
     val ultimaAtividade: String = "",
     val ultimaAtividadeEm: String = "",
-    val atividadesRecentes: List<Atividade> = emptyList()
+    val atividadesRecentes: List<Atividade> = emptyList(),
+    val leads: Int = -1,
+    val propostasEnviadas: Int = -1,
+    val propostasLiberadas: Int = -1
 )
 
 object JarvisRepository {
@@ -44,7 +47,10 @@ object JarvisRepository {
                 fazendoAgora = json.optString("fazendo_agora", ""),
                 ultimaAtividade = json.optString("ultima_atividade", ""),
                 ultimaAtividadeEm = json.optString("ultima_atividade_em", ""),
-                atividadesRecentes = atividades
+                atividadesRecentes = atividades,
+                leads = json.optInt("leads", -1),
+                propostasEnviadas = json.optInt("propostas_enviadas", -1),
+                propostasLiberadas = json.optInt("propostas_liberadas", -1)
             )
         } catch (e: Exception) { null }
     }
