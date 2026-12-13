@@ -3,10 +3,10 @@
   "balance": 0.0,
   "evolution": 32.5,
   "learning": 36.5,
-  "state": "Trabalhando",
+  "state": "Ativo",
   "goal": 100.0,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Retomada D+3 com amostra por segmento para o Kit WhatsApp R$149. Foco: Kit de atendimento rápido para WhatsApp",
+  "fazendo_agora": "Monitorando e pronto: próxima ação automática às 14:00 (ele age a cada hora, 24h por dia). Foco: Kit de atendimento rápido para WhatsApp",
   "ultima_atividade": "Retomada D+3 com amostra por segmento para o Kit WhatsApp R$149",
   "ultima_atividade_em": "13/12 13:20",
   "atividades_recentes": [
@@ -54,5 +54,5 @@
   "leads": 7,
   "propostas_enviadas": 6,
   "propostas_liberadas": 1,
-  "updatedAt": "2026-12-13T13:24:22.285000-03:00"
+  "updatedAt": "2026-12-13T13:44:22.682000-03:00"
 }
