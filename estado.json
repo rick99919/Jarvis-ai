@@ -2,21 +2,33 @@
   "life": 42,
   "balance": 0.0,
   "evolution": 32.5,
-  "learning": 64.7,
+  "learning": 65.3,
   "state": "Trabalhando",
   "goal": 100.0,
   "executando": true,
   "fazendo_agora": "Acabou de executar: Aprendeu com resultado real de vendas · Kit de atendimento rápido para WhatsApp",
   "ultima_atividade": "Aprendeu com resultado real de vendas",
-  "ultima_atividade_em": "13/12 17:20",
+  "ultima_atividade_em": "13/12 17:30",
   "atividades_recentes": [
     {
       "texto": "Aprendeu com resultado real de vendas",
-      "horario": "13/12 17:20"
+      "horario": "13/12 17:30"
     },
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "13/12 17:20"
+      "horario": "13/12 17:30"
+    },
+    {
+      "texto": "Proposta pronta para Studio Marilia Pontes",
+      "horario": "13/12 17:30"
+    },
+    {
+      "texto": "Roteiro pós-resposta Kit R$149 — objeções e fechamento Pix para beleza",
+      "horario": "13/12 17:30"
+    },
+    {
+      "texto": "Proposta enviada de verdade para Studio Marilia Pontes",
+      "horario": "13/12 17:23"
     },
     {
       "texto": "Proposta pronta para Nati Lash | Cílios Guarulhos",
@@ -37,22 +49,10 @@
     {
       "texto": "Proposta pronta para Studio do Prado",
       "horario": "13/12 17:00"
-    },
-    {
-      "texto": "Alvos Perfil Google R$197: salões quentes + DM variante B pronta para @ricardo.sites",
-      "horario": "13/12 17:00"
-    },
-    {
-      "texto": "Proposta enviada de verdade para Studio do Prado",
-      "horario": "13/12 16:53"
-    },
-    {
-      "texto": "Aprendeu com resultado real de vendas",
-      "horario": "13/12 16:50"
     }
   ],
-  "leads": 20,
-  "propostas_enviadas": 20,
+  "leads": 21,
+  "propostas_enviadas": 21,
   "propostas_liberadas": 0,
-  "updatedAt": "2026-12-13T17:22:41.552-03:00"
+  "updatedAt": "2026-12-13T17:32:40.191-03:00"
 }
