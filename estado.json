@@ -2,14 +2,18 @@
   "life": 42,
   "balance": 0.0,
   "evolution": 32.5,
-  "learning": 36.5,
-  "state": "Ativo",
+  "learning": 37,
+  "state": "Trabalhando",
   "goal": 100.0,
   "executando": true,
-  "fazendo_agora": "Monitorando e pronto: próxima ação automática às 15:00 (ele age a cada hora, 24h por dia). Foco: Kit de atendimento rápido para WhatsApp",
-  "ultima_atividade": "Retomada D+3 com amostra por segmento para o Kit WhatsApp R$149",
-  "ultima_atividade_em": "13/12 13:20",
+  "fazendo_agora": "Acabou de executar: Follow-up D+7 do Kit WhatsApp R$149 com saída fácil. Foco: Kit de atendimento rápido para WhatsApp",
+  "ultima_atividade": "Follow-up D+7 do Kit WhatsApp R$149 com saída fácil",
+  "ultima_atividade_em": "13/12 14:20",
   "atividades_recentes": [
+    {
+      "texto": "Follow-up D+7 do Kit WhatsApp R$149 com saída fácil",
+      "horario": "13/12 14:20"
+    },
     {
       "texto": "Retomada D+3 com amostra por segmento para o Kit WhatsApp R$149",
       "horario": "13/12 13:20"
@@ -45,14 +49,10 @@
     {
       "texto": "Proposta enviada de verdade para Taymara Santos | Designer de Sobrancelhas & Micropigmentação",
       "horario": "13/12 11:25"
-    },
-    {
-      "texto": "Crio DM variante A para delivery e testo Perfil Google como frente paralela",
-      "horario": "13/12 11:20"
     }
   ],
   "leads": 7,
   "propostas_enviadas": 6,
   "propostas_liberadas": 1,
-  "updatedAt": "2026-12-13T14:04:20.824000-03:00"
+  "updatedAt": "2026-12-13T14:24:20.916000-03:00"
 }
