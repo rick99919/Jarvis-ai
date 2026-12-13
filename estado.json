@@ -6,10 +6,14 @@
   "state": "Trabalhando",
   "goal": 100.0,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Crio DM variante A para delivery e testo Perfil Google como frente paralela. Foco: Kit de atendimento rápido para WhatsApp",
-  "ultima_atividade": "Crio DM variante A para delivery e testo Perfil Google como frente paralela",
-  "ultima_atividade_em": "13/12 11:20",
+  "fazendo_agora": "Acabou de executar: Proposta enviada de verdade para Taymara Santos | Designer de Sobrancelhas & Micropigmentação. Foco: Kit de atendimento rápido para WhatsApp",
+  "ultima_atividade": "Proposta enviada de verdade para Taymara Santos | Designer de Sobrancelhas & Micropigmentação",
+  "ultima_atividade_em": "13/12 11:25",
   "atividades_recentes": [
+    {
+      "texto": "Proposta enviada de verdade para Taymara Santos | Designer de Sobrancelhas & Micropigmentação",
+      "horario": "13/12 11:25"
+    },
     {
       "texto": "Crio DM variante A para delivery e testo Perfil Google como frente paralela",
       "horario": "13/12 11:20"
@@ -45,14 +49,10 @@
     {
       "texto": "Motor de vendas prospectou clientes na web",
       "horario": "13/12 07:06"
-    },
-    {
-      "texto": "Ela ficou mais inteligente em vendas: versão v1.2",
-      "horario": "13/12 06:58"
     }
   ],
   "leads": 7,
-  "propostas_enviadas": 4,
+  "propostas_enviadas": 5,
   "propostas_liberadas": 2,
-  "updatedAt": "2026-12-13T11:24:22-03:00"
+  "updatedAt": "2026-12-13T11:44:21-03:00"
 }
