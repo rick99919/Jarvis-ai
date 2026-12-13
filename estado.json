@@ -2,14 +2,22 @@
   "life": 42,
   "balance": 0.0,
   "evolution": 32.5,
-  "learning": 32.5,
-  "state": "Ativo",
+  "learning": 33,
+  "state": "Trabalhando",
   "goal": 100.0,
   "executando": true,
-  "fazendo_agora": "Monitorando e pronto: próxima ação automática às 12:00 (ele age a cada hora, 24h por dia). Foco: Kit de atendimento rápido para WhatsApp",
-  "ultima_atividade": "Proposta enviada de verdade para Espaco Bendita Beleza - Dedo de Moca",
-  "ultima_atividade_em": "13/12 10:42",
+  "fazendo_agora": "Acabou de executar: Crio DM variante A para delivery e testo Perfil Google como frente paralela. Foco: Kit de atendimento rápido para WhatsApp",
+  "ultima_atividade": "Crio DM variante A para delivery e testo Perfil Google como frente paralela",
+  "ultima_atividade_em": "13/12 11:20",
   "atividades_recentes": [
+    {
+      "texto": "Crio DM variante A para delivery e testo Perfil Google como frente paralela",
+      "horario": "13/12 11:20"
+    },
+    {
+      "texto": "Proposta enviada de verdade para Espaço Sol Cabelo e Estética",
+      "horario": "13/12 11:06"
+    },
     {
       "texto": "Proposta enviada de verdade para Espaco Bendita Beleza - Dedo de Moca",
       "horario": "13/12 10:42"
@@ -41,18 +49,10 @@
     {
       "texto": "Ela ficou mais inteligente em vendas: versão v1.2",
       "horario": "13/12 06:58"
-    },
-    {
-      "texto": "Post vitrine das 12h no Instagram para gerar conversas qualificadas do Kit R$149",
-      "horario": "13/12 06:58"
-    },
-    {
-      "texto": "Sequência de fechamento do Kit WhatsApp R$149 para pedir o Pix de entrada",
-      "horario": "13/12 05:57"
     }
   ],
   "leads": 7,
-  "propostas_enviadas": 3,
+  "propostas_enviadas": 4,
   "propostas_liberadas": 2,
-  "updatedAt": "2026-12-13T11:04:21-03:00"
+  "updatedAt": "2026-12-13T11:24:22-03:00"
 }
