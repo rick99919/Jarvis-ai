@@ -6,10 +6,18 @@
   "state": "Trabalhando",
   "goal": 100.0,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Criei amostra com 3 respostas reais do Kit WhatsApp para gerar conversa na DM Foco: Kit de atendimento rápido para WhatsApp",
-  "ultima_atividade": "Criei amostra com 3 respostas reais do Kit WhatsApp para gerar conversa na DM",
-  "ultima_atividade_em": "13/12 10:20",
+  "fazendo_agora": "Acabou de executar: Proposta enviada de verdade para Espaco Bendita Beleza - Dedo de Moca Foco: Kit de atendimento rápido para WhatsApp",
+  "ultima_atividade": "Proposta enviada de verdade para Espaco Bendita Beleza - Dedo de Moca",
+  "ultima_atividade_em": "13/12 10:42",
   "atividades_recentes": [
+    {
+      "texto": "Proposta enviada de verdade para Espaco Bendita Beleza - Dedo de Moca",
+      "horario": "13/12 10:42"
+    },
+    {
+      "texto": "Proposta enviada de verdade para Studio Paloma Mariana",
+      "horario": "13/12 10:42"
+    },
     {
       "texto": "Criei amostra com 3 respostas reais do Kit WhatsApp para gerar conversa na DM",
       "horario": "13/12 10:20"
@@ -41,18 +49,10 @@
     {
       "texto": "Sequência de fechamento do Kit WhatsApp R$149 para pedir o Pix de entrada",
       "horario": "13/12 05:57"
-    },
-    {
-      "texto": "Proposta para Pizzaria Bom Paladar LIBERADA para envio no canal autorizado. Ainda não foi enviada nem conta como proposta enviada: depois de enviar de verdade, use \"Marcar como enviada de verdade\".",
-      "horario": "13/12 04:58"
-    },
-    {
-      "texto": "Proposta para Béllus LIBERADA para envio no canal autorizado. Ainda não foi enviada nem conta como proposta enviada: depois de enviar de verdade, use \"Marcar como enviada de verdade\".",
-      "horario": "13/12 04:58"
     }
   ],
   "leads": 7,
-  "propostas_enviadas": 1,
+  "propostas_enviadas": 3,
   "propostas_liberadas": 2,
-  "updatedAt": "2026-12-13T10:33:02-03:00"
+  "updatedAt": "2026-12-13T10:44:22-03:00"
 }
