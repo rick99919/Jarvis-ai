@@ -1,55 +1,21 @@
 {
- "life": 42,
- "balance": 0.0,
- "evolution": 17.5,
- "learning": 18.0,
- "state": "Ativo",
- "goal": 100,
- "executando": true,
- "fazendo_agora": "Monitorando e pronto: próxima ação automática às 05:00 (ele age a cada hora, 24h por dia). Foco: Kit de atendimento rápido para WhatsApp.",
- "ultima_atividade": "Proposta pronta para Meu Espaço Beleza e Bem estar",
- "ultima_atividade_em": "13/12 03:58",
- "atividades_recentes": [
-  {
-   "texto": "Proposta pronta para Meu Espaço Beleza e Bem estar",
-   "horario": "13/12 03:58"
-  },
-  {
-   "texto": "Proposta pronta para Béllus",
-   "horario": "13/12 03:58"
-  },
-  {
-   "texto": "Proposta pronta para Pizzaria Bom Paladar",
-   "horario": "13/12 03:58"
-  },
-  {
-   "texto": "Roteiro de objeções pronto para o Kit WhatsApp R$149",
-   "horario": "13/12 03:57"
-  },
-  {
-   "texto": "Motor de vendas prospectou clientes na web",
-   "horario": "13/12 02:58"
-  },
-  {
-   "texto": "Manteve o kit de R$149 como foco e criou retorno para quem não respondeu",
-   "horario": "13/12 02:58"
-  },
-  {
-   "texto": "Se atualizou sozinho: agora é v1.1",
-   "horario": "13/12 02:14"
-  },
-  {
-   "texto": "Decisão do dia: foco em Kit de atendimento rápido para WhatsApp",
-   "horario": "13/12 02:14"
-  },
-  {
-   "texto": "Pesquisou na internet sozinho",
-   "horario": "13/12 02:14"
-  },
-  {
-   "texto": "Criou mensagem de retorno para quem visualizou e sumiu",
-   "horario": "13/12 01:57"
-  }
- ],
- "updatedAt": "2026-12-13T04:40:12-03:00"
+  "life": 42,
+  "balance": 0.0,
+  "evolution": 17.5,
+  "learning": 18.0,
+  "state": "Ativo",
+  "goal": 100,
+  "executando": true,
+  "fazendo_agora": "Primeira proposta enviada por Instagram para Meu Espaço Beleza e Bem estar; aguardando resposta. Foco: Kit de atendimento rápido para WhatsApp R$149.",
+  "ultima_atividade": "Proposta enviada para Meu Espaço Beleza e Bem estar (Instagram)",
+  "ultima_atividade_em": "13/12 04:58",
+  "atividades_recentes": [
+    {"texto": "Proposta enviada para Meu Espaço Beleza e Bem estar (Instagram)", "horario": "13/12 04:58"},
+    {"texto": "Proposta pronta para Meu Espaço Beleza e Bem estar", "horario": "13/12 03:58"},
+    {"texto": "Proposta pronta para Béllus", "horario": "13/12 03:58"},
+    {"texto": "Proposta pronta para Pizzaria Bom Paladar", "horario": "13/12 03:58"},
+    {"texto": "Roteiro de objeções pronto para o Kit WhatsApp R$149", "horario": "13/12 03:57"},
+    {"texto": "Motor de vendas prospectou clientes na web", "horario": "13/12 02:58"}
+  ],
+  "updatedAt": "2026-12-13T04:59:00-03:00"
 }
