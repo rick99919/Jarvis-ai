@@ -1,79 +1,112 @@
 <?xml version="1.0" encoding="utf-8"?>
-<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/root_scroll"
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root_scroll"
     android:background="#000000"
+    android:fillViewport="true"
     android:layout_width="match_parent" android:layout_height="match_parent">
+
     <LinearLayout
         android:orientation="vertical" android:gravity="center_horizontal"
-        android:padding="24dp"
+        android:paddingStart="26dp" android:paddingEnd="26dp"
+        android:paddingTop="30dp" android:paddingBottom="34dp"
         android:layout_width="match_parent" android:layout_height="wrap_content">
-        <TextView android:text="JARVIS" android:textColor="#00E676" android:textSize="28sp"
-            android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+
+        <TextView android:text="J A R V I S"
+            android:textColor="#8FA89B" android:textSize="13sp"
+            android:fontFamily="sans-serif-light" android:letterSpacing="0.45"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+
+        <!-- Orb flutuante: o cérebro dela -->
         <com.ricardo.jarvis.BrainView android:id="@+id/brain"
-            android:layout_width="320dp" android:layout_height="320dp"/>
-        <TextView android:id="@+id/status" android:text="Conectando..."
-            android:textColor="#FFFFFF" android:textSize="16sp" android:gravity="center"
-            android:layout_width="match_parent" android:layout_height="wrap_content"/>
+            android:layout_marginTop="6dp"
+            android:layout_width="340dp" android:layout_height="340dp"/>
+
+        <TextView android:id="@+id/brain_state"
+            android:text="Toque na esfera para conversar"
+            android:textColor="#C9A44C" android:textSize="14sp"
+            android:fontFamily="sans-serif-light" android:letterSpacing="0.08"
+            android:gravity="center"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+
+        <TextView android:id="@+id/status" android:text=""
+            android:textColor="#7E9488" android:textSize="12.5sp"
+            android:fontFamily="sans-serif-light" android:letterSpacing="0.1"
+            android:gravity="center" android:layout_marginTop="10dp"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+
         <TextView android:id="@+id/metrics" android:text=""
-            android:textColor="#FFB300" android:textSize="18sp" android:gravity="center"
+            android:textColor="#5F7568" android:textSize="12.5sp"
+            android:fontFamily="sans-serif-light" android:letterSpacing="0.06"
+            android:gravity="center" android:layout_marginTop="5dp"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+
+        <!-- Conversa discreta -->
+        <LinearLayout android:id="@+id/chat_history" android:orientation="vertical"
+            android:layout_marginTop="30dp"
             android:layout_width="match_parent" android:layout_height="wrap_content"/>
 
-
-        <!-- Conversa com ela (bola dourada) -->
-        <LinearLayout android:orientation="vertical" android:layout_marginTop="24dp" android:padding="16dp"
-            android:background="#0A1A12" android:layout_width="match_parent" android:layout_height="wrap_content">
-            <TextView android:text="CONVERSAR COM ELA" android:textColor="#00E676" android:textSize="15sp"
-                android:textStyle="bold" android:layout_width="match_parent" android:layout_height="wrap_content"/>
-            <TextView android:id="@+id/brain_state" android:text="Toque no cérebro para ela ouvir • escreva abaixo"
-                android:textColor="#FFB300" android:textSize="13sp" android:layout_marginTop="6dp"
-                android:layout_width="match_parent" android:layout_height="wrap_content"/>
-            <LinearLayout android:id="@+id/chat_history" android:orientation="vertical" android:layout_marginTop="12dp"
-                android:layout_width="match_parent" android:layout_height="wrap_content"/>
-            <LinearLayout android:orientation="horizontal" android:layout_marginTop="12dp"
-                android:layout_width="match_parent" android:layout_height="wrap_content">
-                <EditText android:id="@+id/chat_input" android:hint="Pergunte para ela..."
-                    android:textColor="#FFFFFF" android:textColorHint="#9E9E9E" android:textSize="15sp"
-                    android:background="#12241A" android:padding="12dp" android:maxLines="3"
-                    android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"/>
-                <Button android:id="@+id/chat_send" android:text="Enviar" android:layout_marginStart="8dp"
-                    android:layout_width="wrap_content" android:layout_height="wrap_content"/>
-            </LinearLayout>
-            <LinearLayout android:orientation="horizontal" android:layout_marginTop="8dp"
-                android:layout_width="match_parent" android:layout_height="wrap_content">
-                <Button android:id="@+id/chip_leads" android:text="Leads?" android:textSize="12sp"
-                    android:layout_width="wrap_content" android:layout_height="wrap_content"/>
-                <Button android:id="@+id/chip_vida" android:text="Sua vida?" android:textSize="12sp"
-                    android:layout_width="wrap_content" android:layout_height="wrap_content"/>
-                <Button android:id="@+id/chip_agora" android:text="Fazendo agora?" android:textSize="12sp"
-                    android:layout_width="wrap_content" android:layout_height="wrap_content"/>
-            </LinearLayout>
-        </LinearLayout>
-
-        <!-- Janela de relatório -->
-        <LinearLayout
-            android:orientation="vertical"
-            android:layout_marginTop="28dp"
-            android:padding="16dp"
-            android:background="#0A1A12"
+        <LinearLayout android:orientation="horizontal" android:gravity="center_vertical"
+            android:layout_marginTop="18dp"
             android:layout_width="match_parent" android:layout_height="wrap_content">
-            <TextView android:text="RELATÓRIO — O QUE ELA ESTÁ FAZENDO"
-                android:textColor="#00E676" android:textSize="15sp" android:textStyle="bold"
-                android:layout_width="match_parent" android:layout_height="wrap_content"/>
-            <TextView android:id="@+id/report_status" android:text="● Verificando..."
-                android:textColor="#FFFFFF" android:textSize="17sp" android:textStyle="bold"
-                android:layout_marginTop="10dp"
-                android:layout_width="match_parent" android:layout_height="wrap_content"/>
-            <TextView android:id="@+id/report_now" android:text=""
-                android:textColor="#FFFFFF" android:textSize="15sp"
-                android:layout_marginTop="8dp"
-                android:layout_width="match_parent" android:layout_height="wrap_content"/>
-            <TextView android:text="ATIVIDADES RECENTES"
-                android:textColor="#FFB300" android:textSize="13sp" android:textStyle="bold"
-                android:layout_marginTop="16dp"
-                android:layout_width="match_parent" android:layout_height="wrap_content"/>
-            <TextView android:id="@+id/report_list" android:text=""
-                android:textColor="#E0E0E0" android:textSize="14sp"
-                android:layout_marginTop="8dp"
-                android:layout_width="match_parent" android:layout_height="wrap_content"/>
+            <EditText android:id="@+id/chat_input" android:hint="Fale com ela..."
+                android:background="@drawable/input_bg"
+                android:textColor="#F2F5F3" android:textColorHint="#5F7568"
+                android:textSize="15sp" android:fontFamily="sans-serif-light"
+                android:paddingStart="22dp" android:paddingEnd="22dp"
+                android:paddingTop="15dp" android:paddingBottom="15dp"
+                android:maxLines="3" android:inputType="textCapSentences|textMultiLine"
+                android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="wrap_content"/>
+            <Button android:id="@+id/chat_send" android:text="↑"
+                android:background="@drawable/btn_gold"
+                android:textColor="#1A1405" android:textSize="19sp"
+                android:layout_marginStart="10dp"
+                android:layout_width="52dp" android:layout_height="52dp"/>
         </LinearLayout>
+
+        <LinearLayout android:orientation="horizontal" android:gravity="center"
+            android:layout_marginTop="14dp"
+            android:layout_width="match_parent" android:layout_height="wrap_content">
+            <Button android:id="@+id/chip_leads" android:text="Leads?"
+                android:background="@drawable/chip_bg"
+                android:textColor="#9FB3A8" android:textSize="12.5sp"
+                android:fontFamily="sans-serif-light"
+                android:paddingStart="16dp" android:paddingEnd="16dp"
+                android:paddingTop="8dp" android:paddingBottom="8dp"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <Button android:id="@+id/chip_vida" android:text="Sua vida?"
+                android:background="@drawable/chip_bg"
+                android:textColor="#9FB3A8" android:textSize="12.5sp"
+                android:fontFamily="sans-serif-light"
+                android:paddingStart="16dp" android:paddingEnd="16dp"
+                android:paddingTop="8dp" android:paddingBottom="8dp"
+                android:layout_marginStart="9dp"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <Button android:id="@+id/chip_agora" android:text="Fazendo agora?"
+                android:background="@drawable/chip_bg"
+                android:textColor="#9FB3A8" android:textSize="12.5sp"
+                android:fontFamily="sans-serif-light"
+                android:paddingStart="16dp" android:paddingEnd="16dp"
+                android:paddingTop="8dp" android:paddingBottom="8dp"
+                android:layout_marginStart="9dp"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        </LinearLayout>
+
+        <!-- Relatório bem discreto -->
+        <TextView android:id="@+id/report_status" android:text=""
+            android:textColor="#7E9488" android:textSize="12.5sp"
+            android:fontFamily="sans-serif-light" android:letterSpacing="0.06"
+            android:gravity="center" android:layout_marginTop="38dp"
+            android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <TextView android:id="@+id/report_now" android:text=""
+            android:textColor="#5F7568" android:textSize="12.5sp"
+            android:fontFamily="sans-serif-light" android:lineSpacingMultiplier="1.4"
+            android:gravity="center" android:layout_marginTop="8dp"
+            android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <TextView android:id="@+id/report_list" android:text=""
+            android:textColor="#46584E" android:textSize="12sp"
+            android:fontFamily="sans-serif-light" android:lineSpacingMultiplier="1.45"
+            android:layout_marginTop="16dp"
+            android:layout_width="match_parent" android:layout_height="wrap_content"/>
     </LinearLayout>
 </ScrollView>
