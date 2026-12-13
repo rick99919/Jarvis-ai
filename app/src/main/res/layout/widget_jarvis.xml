@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root" android:orientation="horizontal" android:gravity="center_vertical"
+    android:padding="12dp" android:background="@drawable/widget_bg"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <ImageView android:id="@+id/widget_brain" android:layout_width="84dp" android:layout_height="84dp"
+        android:contentDescription="Cérebro do Jarvis"/>
+    <LinearLayout android:orientation="vertical" android:paddingStart="12dp"
+        android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <TextView android:text="JARVIS" android:textColor="#00E676" android:textStyle="bold"
+            android:textSize="16sp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <TextView android:id="@+id/widget_status" android:text="Carregando..."
+            android:textColor="#FFFFFF" android:textSize="13sp"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <TextView android:id="@+id/widget_metrics" android:text=""
+            android:textColor="#FFB300" android:textSize="13sp"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+    </LinearLayout>
+</LinearLayout>
