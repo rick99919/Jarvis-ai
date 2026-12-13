@@ -2,17 +2,21 @@
   "life": 42,
   "balance": 0,
   "evolution": 27.8,
-  "learning": 53.1,
+  "learning": 53.4,
   "state": "Trabalhando",
   "goal": 100,
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Kit de atendimento rápido para WhatsApp",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "13/12 19:20",
+  "ultima_atividade_em": "13/12 19:30",
   "atividades_recentes": [
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "13/12 19:20"
+      "horario": "13/12 19:30"
+    },
+    {
+      "texto": "Ciclo das 19:30 deduplicado sem gastar nova criação",
+      "horario": "13/12 19:30"
     },
     {
       "texto": "Ciclo das 19:20 deduplicado sem gastar nova criação",
@@ -45,14 +49,10 @@
     {
       "texto": "Prévia do Kit montada para Carla Miranda Lashes",
       "horario": "13/12 18:21"
-    },
-    {
-      "texto": "Preparei follow-up D+3 do Perfil Google R$197 para salão de beleza sem resposta",
-      "horario": "13/12 18:20"
     }
   ],
   "leads": 22,
   "propostas_enviadas": 21,
   "propostas_liberadas": 1,
-  "updatedAt": "2026-12-13T19:22:41.383-03:00"
+  "updatedAt": "2026-12-13T19:32:40.211-03:00"
 }
