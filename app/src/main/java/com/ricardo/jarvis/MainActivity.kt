@@ -10,6 +10,7 @@ import android.os.Bundle
 import android.os.Handler
 import android.os.Looper
 import android.view.Gravity
+import android.view.View
 import android.widget.Button
 import android.widget.EditText
 import android.widget.LinearLayout
@@ -18,6 +19,8 @@ import android.widget.TextView
 import androidx.appcompat.app.AppCompatActivity
 import org.json.JSONArray
 import org.json.JSONObject
+import java.text.SimpleDateFormat
+import java.util.Date
 import java.util.Locale
 import kotlin.concurrent.thread
 
@@ -56,6 +59,15 @@ class MainActivity : AppCompatActivity() {
     private var systemVoiceOpen = false
     private var lastSystemResultAt = 0L
     private var busyThinkingOrSpeaking = false
+    // v1.3.5: diagnóstico impossível de perder + reinício garantido.
+    private var voiceAlert: TextView? = null
+    private var voiceLogView: TextView? = null
+    private var emptyCycles = 0          // ciclos 6/7 sem detectar voz nenhuma
+    private var consecutiveErrors = 0    // erros de verdade seguidos
+    private var lastVoiceEventAt = 0L
+    private var restartRunnable: Runnable? = null
+    private var watchdogRunnable: Runnable? = null
+    private var askToken = 0
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -96,6 +108,10 @@ class MainActivity : AppCompatActivity() {
         rootScroll = findViewById(R.id.root_scroll)
         micButton = findViewById(R.id.chat_mic)
         voiceDiag = findViewById(R.id.voice_diag)
+        voiceAlert = findViewById(R.id.voice_alert)
+        voiceLogView = findViewById(R.id.voice_log)
+        try { refreshLogView() } catch (t: Throwable) { }
+        setDiag("app v1.3.5 pronto — toque na esfera pra falar")
 
         try {
             voice = VoiceManager(this,
@@ -115,10 +131,15 @@ class MainActivity : AppCompatActivity() {
                 },
                 onHeard = { heard ->
                     listenRetries = 0
+                    emptyCycles = 0
+                    consecutiveErrors = 0
+                    lastVoiceEventAt = System.currentTimeMillis()
+                    hideAlert()
                     try { ask(heard) } catch (t: Throwable) { }
                 },
                 onListenError = { msg ->
                     try {
+                        lastVoiceEventAt = System.currentTimeMillis()
                         when {
                             !voiceConversation || isFinishing || isDestroyed -> { }
                             msg == "INDISPONIVEL" -> switchToSystemVoice()
@@ -126,57 +147,71 @@ class MainActivity : AppCompatActivity() {
                                 val parts = msg.split("|")
                                 val code = parts.getOrNull(1)?.toIntOrNull() ?: 5
                                 val dur = parts.getOrNull(2)?.toLongOrNull() ?: 0L
+                                val heardSpeech = parts.getOrNull(3) == "1"
+                                val meaning = parts.getOrNull(4) ?: "erro"
                                 when {
                                     code == 9 -> {
                                         voiceConversation = false
+                                        cancelRestart()
+                                        stopWatchdog()
                                         updateVoiceUi()
+                                        showAlert("SEM PERMISSÃO DO MICROFONE\nLibera em Configurações → Apps → Jarvis → Permissões → Microfone → Permitir. Depois toca na esfera.")
                                         setDiag("sem permissão do microfone")
                                         addBubble("Ricardo, libera o microfone pra eu te ouvir: Configurações → Apps → Jarvis → Permissões → Microfone → Permitir. Depois toca na esfera.", false)
                                     }
                                     code == 6 || code == 7 -> {
-                                        // Silêncio/não entendi: o reconhecedor ESTÁ
-                                        // funcionando. Reinicia sem desligar, sempre.
-                                        fastFails = 0
-                                        listenRetries++
-                                        setBrainMode(BrainView.Mode.LISTENING,
-                                            "● ouvindo você... pode falar (toque na esfera para parar)")
-                                        handler.postDelayed({
-                                            try { if (voiceConversation && !busyThinkingOrSpeaking) startListening() } catch (t: Throwable) { }
-                                        }, 700)
+                                        if (heardSpeech) {
+                                            emptyCycles = 0
+                                        } else {
+                                            emptyCycles++
+                                        }
+                                        consecutiveErrors = 0
+                                        if (emptyCycles >= 4 && !useSystemVoice) {
+                                            showAlert("A ESCUTA DIRETA NÃO ESTÁ TE OUVINDO\n4 ciclos sem detectar sua voz. Trocando pra janela de voz do sistema...")
+                                            setDiag("4 ciclos sem detectar voz — trocando pra janela do sistema")
+                                            switchToSystemVoice()
+                                        } else {
+                                            listenRetries++
+                                            setBrainMode(BrainView.Mode.LISTENING,
+                                                "● ouvindo você... pode falar (toque na esfera para parar)")
+                                            setDiag("ciclo sem fala " + emptyCycles + "/4 — reiniciando a escuta sozinha")
+                                            scheduleRestart(600, "silêncio/não entendi")
+                                        }
                                     }
                                     else -> {
-                                        // Erro de verdade. Se morre rápido 3x seguidas,
-                                        // o serviço direto deste aparelho não vai:
-                                        // troca pra janela de voz do sistema.
-                                        if (dur < 1800) fastFails++ else fastFails = 0
-                                        if (fastFails >= 3 && !useSystemVoice) {
+                                        if (dur < 7000) consecutiveErrors++ else consecutiveErrors = 0
+                                        emptyCycles = 0
+                                        if (consecutiveErrors >= 3 && !useSystemVoice) {
+                                            showAlert("ESCUTA DIRETA FALHOU 3 VEZES\nÚltimo erro: código " + code + " (" + meaning + "). Trocando pra janela de voz do sistema...")
+                                            setDiag("3 erros seguidos (último código " + code + ") — trocando pra janela do sistema")
                                             switchToSystemVoice()
                                         } else {
                                             listenRetries++
                                             val wait = if (code == 10) 5000L
                                                 else minOf(600L + listenRetries * 400L, 2500L)
+                                            showAlert("ERRO DE VOZ código " + code + ": " + meaning +
+                                                "\nTentativa " + consecutiveErrors + "/3 — reiniciando a escuta sozinha, continua falando.")
                                             setBrainMode(BrainView.Mode.LISTENING,
                                                 "● ouvindo... (tentando de novo)")
-                                            handler.postDelayed({
-                                                try { if (voiceConversation && !busyThinkingOrSpeaking) startListening() } catch (t: Throwable) { }
-                                            }, wait)
+                                            scheduleRestart(wait, "erro " + code)
                                         }
                                     }
                                 }
                             }
-                            else -> {
-                                handler.postDelayed({
-                                    try { if (voiceConversation && !busyThinkingOrSpeaking) startListening() } catch (t: Throwable) { }
-                                }, 800)
-                            }
+                            else -> scheduleRestart(800, "erro genérico")
                         }
                     } catch (t: Throwable) { }
                 },
                 onDiagnostic = { text -> setDiag(text) },
                 onListening = { partial ->
                     try {
+                        lastVoiceEventAt = System.currentTimeMillis()
                         if (voiceConversation) {
-                            listenRetries = 0
+                            if (partial.isNotBlank()) {
+                                emptyCycles = 0
+                                consecutiveErrors = 0
+                                hideAlert()
+                            }
                             setBrainMode(BrainView.Mode.LISTENING,
                                 if (partial.isBlank() || partial == "...")
                                     "● ouvindo você... pode falar (toque na esfera para parar)"
@@ -278,6 +313,18 @@ class MainActivity : AppCompatActivity() {
 
     private fun ask(question: String) {
         busyThinkingOrSpeaking = true
+        cancelRestart()
+        val myAsk = ++askToken
+        handler.postDelayed({
+            try {
+                if (myAsk == askToken && busyThinkingOrSpeaking && voiceConversation &&
+                    !isFinishing && !isDestroyed) {
+                    busyThinkingOrSpeaking = false
+                    setDiag("WATCHDOG: resposta travou, voltando a ouvir")
+                    scheduleRestart(400, "watchdog resposta")
+                }
+            } catch (t: Throwable) { }
+        }, 60000)
         addBubble(question, true)
         saveMessage(question, true)
         setBrainMode(BrainView.Mode.THINKING, "pensando...")
@@ -313,7 +360,10 @@ class MainActivity : AppCompatActivity() {
                 voiceConversation = false
                 listenRetries = 0
                 busyThinkingOrSpeaking = false
-                setDiag("")
+                cancelRestart()
+                stopWatchdog()
+                hideAlert()
+                setDiag("escuta desligada por você")
                 try { voice?.stopListening() } catch (t: Throwable) { }
                 try { voice?.stopSpeaking() } catch (t: Throwable) { }
                 setBrainMode(BrainView.Mode.LISTENING, "toque na esfera para falar comigo")
@@ -322,9 +372,15 @@ class MainActivity : AppCompatActivity() {
                 voiceConversation = true
                 listenRetries = 0
                 fastFails = 0
+                emptyCycles = 0
+                consecutiveErrors = 0
                 systemCancels = 0
                 busyThinkingOrSpeaking = false
                 errorBubbleShown = false
+                lastVoiceEventAt = System.currentTimeMillis()
+                hideAlert()
+                setDiag("conversa por voz LIGADA — pode falar")
+                startWatchdog()
                 setBrainMode(BrainView.Mode.LISTENING, "● ouvindo você... pode falar (toque na esfera para parar)")
                 updateVoiceUi()
                 startListening()
@@ -332,15 +388,120 @@ class MainActivity : AppCompatActivity() {
         } catch (t: Throwable) { }
     }
 
+    /** Diagnóstico GRANDE na tela + log persistente (sobrevive fechar o app). */
     private fun setDiag(text: String) {
         try {
-            voiceDiag?.text = if (text.isBlank()) "" else "voz: " + text
+            if (text.isBlank()) return
+            voiceDiag?.text = "VOZ v1.3.5\n" + text
+            appendVoiceLog(text)
+        } catch (t: Throwable) { }
+    }
+
+    private fun appendVoiceLog(text: String) {
+        try {
+            val stamp = SimpleDateFormat("dd/MM HH:mm:ss", Locale("pt", "BR")).format(Date())
+            val prefs = getSharedPreferences("jarvis_voice_log", MODE_PRIVATE)
+            val old = prefs.getString("log", "") ?: ""
+            val lines = (old + "\n" + stamp + "  " + text).split("\n")
+                .filter { it.isNotBlank() }.takeLast(120)
+            prefs.edit().putString("log", lines.joinToString("\n")).apply()
+            refreshLogView()
+        } catch (t: Throwable) { }
+    }
+
+    private fun refreshLogView() {
+        try {
+            val prefs = getSharedPreferences("jarvis_voice_log", MODE_PRIVATE)
+            val log = prefs.getString("log", "") ?: ""
+            val tail = log.split("\n").filter { it.isNotBlank() }.takeLast(10)
+            voiceLogView?.text = if (tail.isEmpty()) "registro de voz: (vazio)"
+                else "registro de voz (últimos eventos):\n" + tail.joinToString("\n")
+        } catch (t: Throwable) { }
+    }
+
+    /** Erro impossível de perder: faixa vermelha grande, fica até ouvir você. */
+    private fun showAlert(text: String) {
+        try {
+            voiceAlert?.text = text
+            voiceAlert?.visibility = View.VISIBLE
+        } catch (t: Throwable) { }
+    }
+
+    private fun hideAlert() {
+        try { voiceAlert?.visibility = View.GONE } catch (t: Throwable) { }
+    }
+
+    /** Um único reinício pendente por vez — nunca dois brigando. */
+    private fun scheduleRestart(delayMs: Long, reason: String) {
+        try {
+            cancelRestart()
+            val r = Runnable {
+                try {
+                    if (voiceConversation && !busyThinkingOrSpeaking && !systemVoiceOpen &&
+                        !isFinishing && !isDestroyed) {
+                        setDiag("reiniciando escuta (" + reason + ")")
+                        startListening()
+                    }
+                } catch (t: Throwable) { }
+            }
+            restartRunnable = r
+            handler.postDelayed(r, delayMs)
+        } catch (t: Throwable) { }
+    }
+
+    private fun cancelRestart() {
+        try {
+            restartRunnable?.let { handler.removeCallbacks(it) }
+            restartRunnable = null
+        } catch (t: Throwable) { }
+    }
+
+    /**
+     * Watchdog da conversa: ligada e sem nenhum evento de voz há 7s
+     * (nem pronto, nem parcial, nem erro, nem ouvido) = escuta morta.
+     * Força reinício limpo. Só o toque dele encerra a conversa.
+     */
+    private fun startWatchdog() {
+        stopWatchdog()
+        val r = object : Runnable {
+            override fun run() {
+                try {
+                    if (!voiceConversation || isFinishing || isDestroyed) return
+                    if (!busyThinkingOrSpeaking && !systemVoiceOpen &&
+                        System.currentTimeMillis() - lastVoiceEventAt > 7000) {
+                        lastVoiceEventAt = System.currentTimeMillis()
+                        if (!useSystemVoice && checkSelfPermission(Manifest.permission.RECORD_AUDIO) != PackageManager.PERMISSION_GRANTED) {
+                            // Diálogo de permissão aberto: espera ele decidir.
+                            handler.postDelayed(this, 2000)
+                            return
+                        }
+                        showAlert("A ESCUTA TRAVOU E FOI REINICIADA SOZINHA\nContinua falando, Ricardo.")
+                        setDiag("WATCHDOG: 7s sem evento de voz — forçando reinício")
+                        if (useSystemVoice) launchSystemVoice() else voice?.forceRestart()
+                    }
+                    handler.postDelayed(this, 2000)
+                } catch (t: Throwable) { }
+            }
+        }
+        watchdogRunnable = r
+        handler.postDelayed(r, 2000)
+    }
+
+    private fun stopWatchdog() {
+        try {
+            watchdogRunnable?.let { handler.removeCallbacks(it) }
+            watchdogRunnable = null
         } catch (t: Throwable) { }
     }
 
     private fun startListening() {
         try {
             if (useSystemVoice) { launchSystemVoice(); return }
+            if (voice?.isActive() == true) {
+                setBrainMode(BrainView.Mode.LISTENING,
+                    "● ouvindo você... pode falar (toque na esfera para parar)")
+                return
+            }
             if (checkSelfPermission(Manifest.permission.RECORD_AUDIO) != PackageManager.PERMISSION_GRANTED) {
                 try { requestPermissions(arrayOf(Manifest.permission.RECORD_AUDIO), 77) } catch (t: Throwable) { }
                 addBubble("Ricardo, libera o microfone pra eu te ouvir. Toque em Permitir que eu já começo a ouvir.", false)
@@ -356,6 +517,7 @@ class MainActivity : AppCompatActivity() {
             if (!useSystemVoice) {
                 useSystemVoice = true
                 setDiag("escuta direta falhou neste aparelho — usando a janela de voz do sistema")
+                showAlert("AGORA VOU TE OUVIR PELA JANELA DE VOZ DO SISTEMA\nFala quando ela abrir, Ricardo.")
                 if (!errorBubbleShown) {
                     errorBubbleShown = true
                     addBubble("Ricardo, a escuta direta falhou aqui, então vou te ouvir pela janela de voz do sistema. É só falar quando ela abrir.", false)
@@ -403,6 +565,7 @@ class MainActivity : AppCompatActivity() {
             if (requestCode != 78) return
             systemVoiceOpen = false
             lastSystemResultAt = System.currentTimeMillis()
+            lastVoiceEventAt = System.currentTimeMillis()
             if (!voiceConversation || isFinishing || isDestroyed) return
             val heard = if (resultCode == Activity.RESULT_OK) {
                 data?.getStringArrayListExtra(RecognizerIntent.EXTRA_RESULTS)
@@ -410,7 +573,8 @@ class MainActivity : AppCompatActivity() {
             } else ""
             if (heard.isNotEmpty()) {
                 systemCancels = 0
-                setDiag("ouvi: \"" + heard + "\" (janela do sistema)")
+                hideAlert()
+                setDiag("OUVI: \"" + heard + "\" (janela do sistema)")
                 ask(heard)
             } else {
                 // Fechou sem falar / não entendeu: reabre sem desligar a
@@ -420,10 +584,13 @@ class MainActivity : AppCompatActivity() {
                     voiceConversation = false
                     updateVoiceUi()
                     setDiag("janela de voz fechou sem fala 3x — conversa pausada")
+                    showAlert("ESCUTA PAUSADA\nA janela de voz fechou 3 vezes sem fala. Toca na esfera pra falar de novo.")
+                    stopWatchdog()
                     setBrainMode(BrainView.Mode.LISTENING, "toque na esfera para falar comigo")
                     addBubble("Pausei a escuta, Ricardo. Toca na esfera quando quiser falar de novo.", false)
                 } else {
                     setDiag("janela fechou sem fala (" + systemCancels + "/3) — reabrindo")
+                    showAlert("NÃO OUVI NADA (" + systemCancels + "/3)\nA janela vai reabrir — fala pertinho do celular.")
                     handler.postDelayed({
                         try { if (voiceConversation && !busyThinkingOrSpeaking) launchSystemVoice() } catch (t: Throwable) { }
                     }, 900)
@@ -496,6 +663,8 @@ class MainActivity : AppCompatActivity() {
     }
 
     override fun onDestroy() {
+        cancelRestart()
+        stopWatchdog()
         try { voice?.release() } catch (t: Throwable) { }
         voice = null
         super.onDestroy()
