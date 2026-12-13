@@ -22,7 +22,7 @@
             android:layout_width="340dp" android:layout_height="340dp"/>
 
         <TextView android:id="@+id/brain_state"
-            android:text="Toque na esfera para conversar"
+            android:text="Toque na esfera para falar comigo"
             android:textColor="#C9A44C" android:textSize="14sp"
             android:fontFamily="sans-serif-light" android:letterSpacing="0.08"
             android:gravity="center"
@@ -57,6 +57,11 @@
                 android:maxLines="3" android:inputType="textCapSentences|textMultiLine"
                 android:layout_width="0dp" android:layout_weight="1"
                 android:layout_height="wrap_content"/>
+            <Button android:id="@+id/chat_mic" android:text="🎙"
+                android:background="@drawable/chip_bg"
+                android:textColor="#F5D67B" android:textSize="17sp"
+                android:layout_marginStart="10dp"
+                android:layout_width="52dp" android:layout_height="52dp"/>
             <Button android:id="@+id/chat_send" android:text="↑"
                 android:background="@drawable/btn_gold"
                 android:textColor="#1A1405" android:textSize="19sp"
