@@ -2,21 +2,29 @@
   "life": 42,
   "balance": 0.0,
   "evolution": 32.5,
-  "learning": 58.7,
+  "learning": 59.3,
   "state": "Trabalhando",
   "goal": 100.0,
   "executando": true,
   "fazendo_agora": "Acabou de executar: Aprendeu com resultado real de vendas · Kit de atendimento rápido para WhatsApp",
   "ultima_atividade": "Aprendeu com resultado real de vendas",
-  "ultima_atividade_em": "13/12 16:40",
+  "ultima_atividade_em": "13/12 16:50",
   "atividades_recentes": [
     {
       "texto": "Aprendeu com resultado real de vendas",
-      "horario": "13/12 16:40"
+      "horario": "13/12 16:50"
     },
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "13/12 16:40"
+      "horario": "13/12 16:50"
+    },
+    {
+      "texto": "Pesquisa agentes de IA sem novo experimento; plano Perfil Google R$197 pronto para testar",
+      "horario": "13/12 16:50"
+    },
+    {
+      "texto": "Proposta enviada de verdade para Fattos Absolut",
+      "horario": "13/12 16:43"
     },
     {
       "texto": "Proposta pronta para Gabe Lashes",
@@ -41,18 +49,10 @@
     {
       "texto": "Proposta enviada de verdade para Studio Azevedo Co.",
       "horario": "13/12 16:24"
-    },
-    {
-      "texto": "Proposta pronta para Enfermeira Lash",
-      "horario": "13/12 16:20"
-    },
-    {
-      "texto": "Follow-up D+3 pronto para salão de beleza — Kit WhatsApp R$149",
-      "horario": "13/12 16:20"
     }
   ],
   "leads": 18,
-  "propostas_enviadas": 17,
-  "propostas_liberadas": 1,
-  "updatedAt": "2026-12-13T16:42:42.731000-03:00"
+  "propostas_enviadas": 18,
+  "propostas_liberadas": 0,
+  "updatedAt": "2026-12-13T16:52:40.564000-03:00"
 }
