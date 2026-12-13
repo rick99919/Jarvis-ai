@@ -52,6 +52,6 @@ object JarvisRepository {
                 propostasEnviadas = json.optInt("propostas_enviadas", -1),
                 propostasLiberadas = json.optInt("propostas_liberadas", -1)
             )
-        } catch (e: Exception) { null }
+        } catch (t: Throwable) { null }
     }
 }
