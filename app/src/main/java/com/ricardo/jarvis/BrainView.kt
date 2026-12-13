@@ -4,29 +4,24 @@ import android.content.Context
 import android.graphics.Canvas
 import android.graphics.Color
 import android.graphics.Paint
-import android.graphics.Path
-import android.graphics.RadialGradient
 import android.graphics.RectF
-import android.graphics.Shader
 import android.util.AttributeSet
 import android.view.View
-import kotlin.math.PI
 import kotlin.math.cos
-import kotlin.math.hypot
 import kotlin.math.min
 import kotlin.math.sin
 import kotlin.math.sqrt
 import kotlin.random.Random
 
 /**
- * Orb flutuante dourado (cérebro dela) — esfera luminosa que respira,
- * deforma suavemente e pulsa conforme o estado: ouvindo, pensando, falando.
+ * Orb flutuante dourado (cérebro dela) — v1.2.2 ultra-seguro.
  *
- * v1.2.1 (correção de crash): sem clipPath (não suportado com aceleração de
- * hardware em vários aparelhos/Android < 28 e causa provável de fechar ao
- * abrir), sem alocações pesadas por frame, ~30fps, para ao sair da tela e
- * qualquer falha de desenho cai para uma esfera simples em vez de derrubar
- * o app.
+ * Desenho propositalmente simples e conservador para NÃO derrubar o app em
+ * nenhum aparelho: sem gradientes (Shader), sem clipPath, sem Path orgânico,
+ * sem alocações por frame. Só círculos com alpha em camadas (halo + corpo +
+ * núcleo), linhas e pontos pré-calculados e um anel oval.
+ * Loop moderado (~20fps via postInvalidateDelayed), para ao sair da tela e
+ * qualquer falha de desenho (Throwable) vira uma esfera simples estática.
  */
 class BrainView(context: Context, attrs: AttributeSet? = null) : View(context, attrs) {
     enum class Mode { IDLE, LISTENING, THINKING, SPEAKING }
@@ -51,22 +46,20 @@ class BrainView(context: Context, attrs: AttributeSet? = null) : View(context, a
 
     private val fill = Paint(Paint.ANTI_ALIAS_FLAG).apply { style = Paint.Style.FILL }
     private val stroke = Paint(Paint.ANTI_ALIAS_FLAG).apply { style = Paint.Style.STROKE }
-    private val dot = Paint(Paint.ANTI_ALIAS_FLAG).apply { style = Paint.Style.FILL }
-    private val blob = Path()
     private val ovalRect = RectF()
 
-    // Nós na esfera unitária + arestas pré-calculadas uma única vez
-    // (antes: 70 nós com comparação par a par e alocações a cada frame).
-    private val nodeCount = 52
+    private val nodeCount = 40
     private val nx = FloatArray(nodeCount)
     private val ny = FloatArray(nodeCount)
     private val nz = FloatArray(nodeCount)
     private val px = FloatArray(nodeCount)
     private val py = FloatArray(nodeCount)
-    private val pz = FloatArray(nodeCount)
     private val edges: IntArray
 
     init {
+        // Camada de software: evita crashes de GPU/hardware-acceleration em
+        // aparelhos fracos. A view é pequena, o custo é desprezível.
+        try { setLayerType(LAYER_TYPE_SOFTWARE, null) } catch (t: Throwable) { }
         for (i in 0 until nodeCount) {
             var x = Random.nextDouble(-1.0, 1.0)
             var y = Random.nextDouble(-1.0, 1.0)
@@ -78,7 +71,7 @@ class BrainView(context: Context, attrs: AttributeSet? = null) : View(context, a
         val list = ArrayList<Int>()
         for (i in 0 until nodeCount) for (j in i + 1 until nodeCount) {
             val dx = nx[i] - nx[j]; val dy = ny[i] - ny[j]; val dz = nz[i] - nz[j]
-            if (dx * dx + dy * dy + dz * dz < 0.55f) { list.add(i); list.add(j) }
+            if (dx * dx + dy * dy + dz * dz < 0.60f) { list.add(i); list.add(j) }
         }
         edges = list.toIntArray()
     }
@@ -87,7 +80,7 @@ class BrainView(context: Context, attrs: AttributeSet? = null) : View(context, a
         super.onAttachedToWindow()
         attached = true
         drawFailed = false
-        postInvalidateDelayed(33)
+        try { postInvalidateDelayed(50) } catch (t: Throwable) { }
     }
 
     override fun onDetachedFromWindow() {
@@ -96,22 +89,28 @@ class BrainView(context: Context, attrs: AttributeSet? = null) : View(context, a
     }
 
     override fun onDraw(canvas: Canvas) {
-        super.onDraw(canvas)
-        if (width <= 0 || height <= 0) return
         try {
+            super.onDraw(canvas)
+            if (width <= 0 || height <= 0) return
+            if (drawFailed) {
+                drawSimple(canvas)
+                return
+            }
             drawOrb(canvas)
-        } catch (e: Exception) {
-            // Nunca derruba o app por causa do desenho: esfera simples e para o loop.
+        } catch (t: Throwable) {
+            // Nunca derruba o app por causa do desenho.
             drawFailed = true
-            try {
-                fill.shader = null
-                fill.color = Color.rgb(232, 184, 75)
-                canvas.drawCircle(width / 2f, height / 2f, min(width, height) * 0.30f, fill)
-            } catch (ignored: Exception) { }
+            try { drawSimple(canvas) } catch (ignored: Throwable) { }
+            return
         }
-        if (attached && !drawFailed && visibility == VISIBLE) {
-            postInvalidateDelayed(33) // ~30fps: fluido e leve em celular fraco
+        if (attached && visibility == VISIBLE) {
+            try { postInvalidateDelayed(50) } catch (t: Throwable) { } // ~20fps, leve
         }
+    }
+
+    private fun drawSimple(canvas: Canvas) {
+        fill.color = Color.rgb(232, 184, 75)
+        canvas.drawCircle(width / 2f, height / 2f, min(width, height) * 0.28f, fill)
     }
 
     private fun drawOrb(canvas: Canvas) {
@@ -124,115 +123,84 @@ class BrainView(context: Context, attrs: AttributeSet? = null) : View(context, a
             Mode.IDLE -> { targetAmp = 0.018f; targetSpeed = 1.1f }
             Mode.LISTENING -> { targetAmp = 0.030f; targetSpeed = 1.8f }
             Mode.THINKING -> { targetAmp = 0.045f; targetSpeed = 3.2f }
-            Mode.SPEAKING -> { targetAmp = 0.075f; targetSpeed = 5.2f }
+            Mode.SPEAKING -> { targetAmp = 0.070f; targetSpeed = 5.0f }
         }
-        amp += (targetAmp - amp) * 0.06f
-        speed += (targetSpeed - speed) * 0.06f
+        amp += (targetAmp - amp) * 0.08f
+        speed += (targetSpeed - speed) * 0.08f
 
         val floatY = (sin(t * 0.9) * height * 0.012).toFloat()
         val cy = height / 2f + floatY
-        val breathe = 1f + amp * 0.9f * sin(t * speed).toFloat()
+        val breathe = 1f + amp * sin(t * speed).toFloat()
         val baseR = (min(width, height) * 0.30f * breathe).coerceAtLeast(1f)
 
-        // halo dourado difuso (raio sempre > 0: RadialGradient exige)
-        val haloR = (baseR * (1.9f + amp * 2.2f * sin(t * speed).toFloat())).coerceAtLeast(1f)
-        fill.shader = RadialGradient(
-            cx, cy, haloR,
-            intArrayOf(
-                Color.argb((70 + 60 * intensity).toInt().coerceIn(0, 255), 255, 183, 77),
-                Color.argb(28, 217, 164, 65),
-                Color.TRANSPARENT
-            ),
-            floatArrayOf(0f, 0.55f, 1f), Shader.TileMode.CLAMP
-        )
-        canvas.drawCircle(cx, cy, haloR, fill)
-        fill.shader = null
+        // Halo: círculos translúcidos em camadas (sem gradiente/Shader).
+        val haloPulse = 1f + amp * 1.6f * sin(t * speed).toFloat()
+        fill.color = Color.argb(18, 255, 183, 77)
+        canvas.drawCircle(cx, cy, baseR * 1.85f * haloPulse, fill)
+        fill.color = Color.argb(26, 255, 183, 77)
+        canvas.drawCircle(cx, cy, baseR * 1.55f * haloPulse, fill)
+        fill.color = Color.argb(38, 245, 200, 100)
+        canvas.drawCircle(cx, cy, baseR * 1.28f * haloPulse, fill)
 
-        // contorno orgânico reutilizando o mesmo Path
-        blob.reset()
-        val steps = 72
-        for (i in 0..steps) {
-            val a = i * 2.0 * PI / steps
-            val wobble = sin(a * 3 + t * speed * 0.9) * 0.55 +
-                sin(a * 5 - t * speed * 0.6) * 0.30 +
-                sin(a * 2 + t * speed * 0.45) * 0.45
-            val r = baseR * (1f + amp * wobble.toFloat())
-            val x = cx + (cos(a) * r).toFloat()
-            val y = cy + (sin(a) * r).toFloat()
-            if (i == 0) blob.moveTo(x, y) else blob.lineTo(x, y)
-        }
-        blob.close()
+        // Corpo da esfera: camadas sólidas do escuro ao claro (volume sem Shader).
+        fill.color = Color.rgb(122, 84, 20)
+        canvas.drawCircle(cx, cy, baseR, fill)
+        fill.color = Color.rgb(190, 138, 42)
+        canvas.drawCircle(cx - baseR * 0.08f, cy - baseR * 0.10f, baseR * 0.92f, fill)
+        fill.color = Color.rgb(232, 184, 75)
+        canvas.drawCircle(cx - baseR * 0.16f, cy - baseR * 0.20f, baseR * 0.78f, fill)
+        fill.color = Color.rgb(245, 214, 123)
+        canvas.drawCircle(cx - baseR * 0.24f, cy - baseR * 0.30f, baseR * 0.58f, fill)
 
-        // corpo da esfera com volume
-        fill.shader = RadialGradient(
-            cx - baseR * 0.35f, cy - baseR * 0.40f, (baseR * 1.65f).coerceAtLeast(1f),
-            intArrayOf(
-                Color.rgb(255, 240, 199),
-                Color.rgb(245, 214, 123),
-                Color.rgb(217, 164, 65),
-                Color.rgb(122, 84, 20)
-            ),
-            floatArrayOf(0f, 0.35f, 0.72f, 1f), Shader.TileMode.CLAMP
-        )
-        canvas.drawPath(blob, fill)
-        fill.shader = null
-
-        // filamentos/nós dentro da esfera — SEM clipPath: só desenha o que
-        // está dentro do raio (clipPath quebra com aceleração de hardware).
-        angle += 0.006f + intensity * 0.014f
+        // Filamentos/nós dentro da esfera (só o que está dentro do raio).
+        angle += 0.008f + intensity * 0.016f
         val cosA = cos(angle.toDouble()).toFloat()
         val sinA = sin(angle.toDouble()).toFloat()
         for (i in 0 until nodeCount) {
             val xr = nx[i] * cosA - nz[i] * sinA
             val zr = nx[i] * sinA + nz[i] * cosA
             val scale = 1f / (1.7f - zr * 0.45f)
-            px[i] = cx + xr * baseR * 1.15f * scale
-            py[i] = cy + ny[i] * baseR * 1.15f * scale
-            pz[i] = zr
+            px[i] = cx + xr * baseR * 1.12f * scale
+            py[i] = cy + ny[i] * baseR * 1.12f * scale
         }
-        val insideR = baseR * 0.94f
+        val inside2 = (baseR * 0.92f) * (baseR * 0.92f)
         stroke.strokeWidth = 1.2f
+        stroke.color = Color.argb(70, 90, 58, 8)
         var e = 0
         while (e + 1 < edges.size) {
             val i = edges[e]; val j = edges[e + 1]; e += 2
-            if (hypot(px[i] - cx, py[i] - cy) > insideR) continue
-            if (hypot(px[j] - cx, py[j] - cy) > insideR) continue
-            val d = hypot(px[i] - px[j], py[i] - py[j])
-            val maxD = baseR * 0.52f
-            if (d < maxD) {
-                stroke.color = Color.argb(
-                    (80f * (1f - d / maxD)).toInt().coerceIn(0, 90), 90, 58, 8)
-                canvas.drawLine(px[i], py[i], px[j], py[j], stroke)
-            }
+            val dxi = px[i] - cx; val dyi = py[i] - cy
+            if (dxi * dxi + dyi * dyi > inside2) continue
+            val dxj = px[j] - cx; val dyj = py[j] - cy
+            if (dxj * dxj + dyj * dyj > inside2) continue
+            canvas.drawLine(px[i], py[i], px[j], py[j], stroke)
         }
         for (i in 0 until nodeCount) {
-            if (hypot(px[i] - cx, py[i] - cy) > insideR) continue
+            val dx = px[i] - cx; val dy = py[i] - cy
+            if (dx * dx + dy * dy > inside2) continue
             val pulse = (sin(t * (2 + intensity * 5) + i) * 0.5 + 0.5).toFloat()
-            dot.color = Color.argb((90 + 150 * pulse).toInt().coerceIn(0, 255), 255, 248, 220)
-            canvas.drawCircle(px[i], py[i], 1.6f + 2.4f * pulse * intensity, dot)
+            fill.color = Color.argb((100 + 140 * pulse).toInt().coerceIn(0, 255), 255, 248, 220)
+            canvas.drawCircle(px[i], py[i], 1.6f + 2.2f * pulse * intensity, fill)
         }
 
-        // brilho especular
-        val specR = (baseR * 0.75f).coerceAtLeast(1f)
-        fill.shader = RadialGradient(
-            cx - baseR * 0.38f, cy - baseR * 0.44f, specR,
-            intArrayOf(Color.argb(150, 255, 255, 245), Color.TRANSPARENT),
-            floatArrayOf(0f, 1f), Shader.TileMode.CLAMP
-        )
-        canvas.drawCircle(cx - baseR * 0.38f, cy - baseR * 0.44f, specR, fill)
-        fill.shader = null
+        // Núcleo pulsante + brilho especular simples.
+        val corePulse = 1f + amp * 2.2f * sin(t * speed * 1.4).toFloat()
+        fill.color = Color.argb(200, 255, 240, 199)
+        canvas.drawCircle(cx, cy, baseR * 0.20f * corePulse, fill)
+        fill.color = Color.argb(110, 255, 255, 245)
+        canvas.drawCircle(cx - baseR * 0.36f, cy - baseR * 0.42f, baseR * 0.22f, fill)
 
-        // borda luminosa fina
-        stroke.color = Color.argb(190, 255, 224, 150)
+        // Borda luminosa fina.
+        stroke.color = Color.argb(170, 255, 224, 150)
         stroke.strokeWidth = 2f
-        canvas.drawPath(blob, stroke)
+        canvas.drawCircle(cx, cy, baseR, stroke)
 
-        // anel orbital discreto
-        stroke.color = Color.argb(70, 245, 214, 123)
+        // Anel orbital discreto.
+        stroke.color = Color.argb(64, 245, 214, 123)
         stroke.strokeWidth = 1.4f
-        ovalRect.set(cx - baseR * 1.38f, cy - baseR * 0.46f, cx + baseR * 1.38f, cy + baseR * 0.46f)
+        ovalRect.set(cx - baseR * 1.36f, cy - baseR * 0.45f, cx + baseR * 1.36f, cy + baseR * 0.45f)
         canvas.save()
-        canvas.rotate((t * 14 % 360).toFloat(), cx, cy)
+        canvas.rotate(((t * 12) % 360).toFloat(), cx, cy)
         canvas.drawOval(ovalRect, stroke)
         canvas.restore()
     }
