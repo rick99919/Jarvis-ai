@@ -2,14 +2,34 @@
   "life": 42,
   "balance": 0.0,
   "evolution": 32.5,
-  "learning": 30.5,
+  "learning": 32.5,
   "state": "Trabalhando",
   "goal": 100.0,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Ela ficou mais inteligente em vendas: versão v1.2. Foco: Kit de atendimento rápido para WhatsApp",
-  "ultima_atividade": "Ela ficou mais inteligente em vendas: versão v1.2",
-  "ultima_atividade_em": "13/12 06:58",
+  "fazendo_agora": "Acabou de executar: Criei amostra com 3 respostas reais do Kit WhatsApp para gerar conversa na DM Foco: Kit de atendimento rápido para WhatsApp",
+  "ultima_atividade": "Criei amostra com 3 respostas reais do Kit WhatsApp para gerar conversa na DM",
+  "ultima_atividade_em": "13/12 10:20",
   "atividades_recentes": [
+    {
+      "texto": "Criei amostra com 3 respostas reais do Kit WhatsApp para gerar conversa na DM",
+      "horario": "13/12 10:20"
+    },
+    {
+      "texto": "Mensagem variante B para salões: mostrar o Kit WhatsApp em ação",
+      "horario": "13/12 09:20"
+    },
+    {
+      "texto": "Qualificação na DM em 2 minutos para gerar a primeira conversa do Kit R$149",
+      "horario": "13/12 08:20"
+    },
+    {
+      "texto": "Demonstração por segmento para testar variante B do Kit WhatsApp",
+      "horario": "13/12 07:20"
+    },
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "13/12 07:06"
+    },
     {
       "texto": "Ela ficou mais inteligente em vendas: versão v1.2",
       "horario": "13/12 06:58"
@@ -29,30 +49,10 @@
     {
       "texto": "Proposta para Béllus LIBERADA para envio no canal autorizado. Ainda não foi enviada nem conta como proposta enviada: depois de enviar de verdade, use \"Marcar como enviada de verdade\".",
       "horario": "13/12 04:58"
-    },
-    {
-      "texto": "Proposta enviada de verdade para Meu Espaço Beleza e Bem estar",
-      "horario": "13/12 04:58"
-    },
-    {
-      "texto": "Montei lista de 30 alvos segmentados para abordar hoje",
-      "horario": "13/12 04:57"
-    },
-    {
-      "texto": "Proposta para Meu Espaço Beleza e Bem estar LIBERADA para envio no canal autorizado. Ainda não foi enviada nem conta como proposta enviada: depois de enviar de verdade, use \"Marcar como enviada de verdade\".",
-      "horario": "13/12 04:52"
-    },
-    {
-      "texto": "Proposta pronta para Meu Espaço Beleza e Bem estar",
-      "horario": "13/12 03:58"
-    },
-    {
-      "texto": "Proposta pronta para Béllus",
-      "horario": "13/12 03:58"
     }
   ],
-  "updatedAt": "2026-12-13T07:04:20-03:00",
   "leads": 7,
   "propostas_enviadas": 1,
-  "propostas_liberadas": 2
+  "propostas_liberadas": 2,
+  "updatedAt": "2026-12-13T10:33:02-03:00"
 }
