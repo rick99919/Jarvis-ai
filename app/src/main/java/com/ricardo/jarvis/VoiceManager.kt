@@ -3,6 +3,7 @@ package com.ricardo.jarvis
 import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
+import android.media.AudioManager
 import android.os.Bundle
 import android.os.Handler
 import android.os.Looper
@@ -13,7 +14,23 @@ import android.speech.tts.TextToSpeech
 import android.speech.tts.UtteranceProgressListener
 import java.util.Locale
 
-/** Voz dela: TTS nativo pt-BR + reconhecimento de fala. Tudo blindado. */
+/**
+ * Voz dela: TTS nativo pt-BR + reconhecimento de fala. Tudo blindado.
+ *
+ * v1.3.5 — escuta que NÃO morre sozinha (Ricardo: "microfone liga e com
+ * três segundos desliga, ela nem me ouve"):
+ *  - listen() é idempotente: se já está ligando/ouvindo, ignora o pedido
+ *    duplicado em vez de cancelar a sessão boa (cancelar gerava erro
+ *    atrasado que a supressão antiga podia confundir com o fim real da
+ *    sessão nova — aí nada reiniciava e a escuta morria em silêncio).
+ *  - Sem contador de supressão: callback terminal só é aceito se há sessão
+ *    ativa; atrasado com escuta desligada é registrado e ignorado.
+ *  - Watchdogs: sem "pronto" em 4s ou sessão pendurada por 20s vira erro
+ *    reportado (quem chama reinicia), nunca silêncio eterno.
+ *  - Serviço preferencial: Google (quicksearchbox), depois Google TTS,
+ *    depois o padrão do sistema — nunca um serviço qualquer da lista.
+ *  - Todo evento vai pro diagnóstico (tela grande + log persistente).
+ */
 class VoiceManager(
     context: Context,
     private val onSpeechStart: () -> Unit,
@@ -36,16 +53,18 @@ class VoiceManager(
     @Volatile private var suppressDoneUntil = 0L
     @Volatile private var speakToken = 0
     @Volatile private var released = false
-    // Estado da sessão de escuta. ATENÇÃO (bug da v1.3.3): o listener NÃO pode
-    // capturar uma "geração" fixa na criação — o recognizer é reutilizado e
-    // todos os callbacks seguintes eram ignorados (ligava e desligava sozinho).
-    // Quem manda é este estado, atualizado a cada sessão.
-    @Volatile private var sessionActive = false
-    @Volatile private var terminalHandled = true
-    @Volatile private var suppressTerminal = 0
-    @Volatile private var startToken = 0
+
+    // ---- Máquina de estados da escuta ----
+    // 0 = desligada, 1 = ligando (aguardando "pronto"), 2 = ouvindo.
+    @Volatile private var listenState = 0
+    @Volatile private var sessionToken = 0
     @Volatile private var startedAt = 0L
-    @Volatile private var serviceLabel = "padrão do aparelho"
+    @Volatile private var readyAt = 0L
+    @Volatile private var lastCancelAt = 0L
+    @Volatile private var heardSpeech = false
+    @Volatile private var serviceLabel = "padrão do sistema"
+
+    fun isActive(): Boolean = listenState != 0
 
     private fun diag(text: String) {
         handler.post { try { onDiagnostic(text) } catch (t: Throwable) { } }
@@ -112,14 +131,12 @@ class VoiceManager(
                 try {
                     val name = (v.name ?: "").lowercase(Locale.ROOT)
                     if (v.locale?.country == "BR") sc += 40
-                    // Vozes neurais/de alta qualidade costumam trazer estes marcadores
                     if ("neural" in name || "wavenet" in name || "natural" in name) sc += 60
                     if ("high" in name || "hq" in name || "premium" in name) sc += 30
                     if ("network" in name) sc += 15
                     if ("local" in name) sc += 5
                     sc += try { v.quality } catch (t: Throwable) { 0 } / 10
                     sc -= try { v.latency } catch (t: Throwable) { 0 } / 100
-                    // Evita vozes marcadas como robóticas/compactas quando há alternativa
                     if ("compact" in name || "robot" in name || "synth" in name) sc -= 25
                 } catch (t: Throwable) { }
                 return sc
@@ -158,7 +175,6 @@ class VoiceManager(
     private fun speakNow(text: String, flush: Boolean) {
         try {
             val mode = if (flush) TextToSpeech.QUEUE_FLUSH else TextToSpeech.QUEUE_ADD
-            // Frases curtas: fila natural, sem cortar no meio.
             val parts = text.split(Regex("(?<=[.!?])\\s+")).filter { it.isNotBlank() }
             if (parts.isEmpty()) return
             val token = ++speakToken
@@ -187,20 +203,35 @@ class VoiceManager(
         try { tts?.stop() } catch (t: Throwable) { }
     }
 
-    /** Cria o recognizer preferindo o serviço do Google (o padrão de alguns
-     *  aparelhos, ex. assistente do fabricante, falha na hora). */
+    /**
+     * Cria o recognizer preferindo o serviço do Google. Se nenhum serviço
+     * conhecido existir, usa o padrão do sistema (escolhido pelo usuário nas
+     * configurações) — nunca o primeiro qualquer da lista, que pode ser um
+     * assistente de fabricante que liga e morre em segundos.
+     */
     private fun ensureRecognizer(): Boolean {
         if (recognizer != null) return true
         var component: ComponentName? = null
         try {
             val services = appContext.packageManager.queryIntentServices(
                 Intent(android.speech.RecognitionService.SERVICE_INTERFACE), 0)
-            val chosen = services.firstOrNull {
-                it.serviceInfo?.packageName == "com.google.android.googlequicksearchbox"
-            } ?: services.firstOrNull()
+            val names = services.mapNotNull { it.serviceInfo?.packageName }
+            diag("serviços de voz no aparelho: " +
+                if (names.isEmpty()) "nenhum listado" else names.joinToString(", "))
+            val preferred = listOf(
+                "com.google.android.googlequicksearchbox",
+                "com.google.android.tts"
+            )
+            var chosen: android.content.pm.ResolveInfo? = null
+            for (pkg in preferred) {
+                chosen = services.firstOrNull { it.serviceInfo?.packageName == pkg }
+                if (chosen != null) break
+            }
             if (chosen?.serviceInfo != null) {
                 component = ComponentName(chosen.serviceInfo.packageName, chosen.serviceInfo.name)
                 serviceLabel = chosen.serviceInfo.packageName
+            } else {
+                serviceLabel = "padrão do sistema"
             }
         } catch (t: Throwable) { }
         recognizer = try {
@@ -210,61 +241,76 @@ class VoiceManager(
             try { SpeechRecognizer.createSpeechRecognizer(appContext) } catch (t2: Throwable) { null }
         }
         val rec = recognizer ?: return false
-        // Listener SEM capturar geração: lê o estado atual da sessão.
         rec.setRecognitionListener(object : RecognitionListener {
             override fun onReadyForSpeech(p: Bundle?) {
-                if (sessionActive) handler.post { try { onListening("") } catch (t: Throwable) { } }
+                if (listenState == 0) return
+                listenState = 2
+                readyAt = System.currentTimeMillis()
+                diag("microfone PRONTO, pode falar • serviço: " + serviceLabel)
+                handler.post { try { onListening("") } catch (t: Throwable) { } }
             }
             override fun onBeginningOfSpeech() {
-                if (sessionActive) handler.post { try { onListening("...") } catch (t: Throwable) { } }
+                if (listenState == 0) return
+                heardSpeech = true
+                diag("detectei sua voz, continua falando...")
+                handler.post { try { onListening("...") } catch (t: Throwable) { } }
             }
             override fun onRmsChanged(v: Float) { }
             override fun onBufferReceived(b: ByteArray?) { }
-            override fun onEndOfSpeech() { }
+            override fun onEndOfSpeech() {
+                if (listenState != 0) diag("fim da fala detectado, processando...")
+            }
             override fun onError(code: Int) {
                 handler.post {
                     try {
-                        if (suppressTerminal > 0) { suppressTerminal--; return@post }
-                        if (terminalHandled) return@post
-                        terminalHandled = true
-                        sessionActive = false
-                        val dur = System.currentTimeMillis() - startedAt
-                        diag("último erro: código " + code + " — " + errorSimple(code) +
-                            " (depois de " + (dur / 1000.0) + "s) • serviço: " + serviceLabel)
-                        // Reconhecedor travado (interno/ocupado): destrói pra
-                        // próxima tentativa nascer limpa.
-                        if (code == 5 || code == 8) destroyRecognizer()
-                        onListenError("ERRO|" + code + "|" + dur + "|" + errorSimple(code))
+                        if (listenState == 0) {
+                            diag("erro atrasado ignorado (código " + code + ", escuta já desligada)")
+                            return@post
+                        }
+                        // Erro colado num cancelamento nosso, antes do "pronto"
+                        // da sessão nova: é resíduo do cancel, não mata a nova.
+                        // Se a nova estiver morta de verdade, o watchdog de
+                        // "pronto" (4s) reporta e quem chama reinicia.
+                        if (listenState == 1 &&
+                            System.currentTimeMillis() - lastCancelAt < 600) {
+                            diag("erro do cancelamento anterior ignorado (código " + code + ")")
+                            return@post
+                        }
+                        finishWithError(code)
                     } catch (t: Throwable) { }
                 }
             }
             override fun onResults(results: Bundle?) {
                 handler.post {
                     try {
-                        if (suppressTerminal > 0) { suppressTerminal--; return@post }
-                        if (terminalHandled) return@post
-                        terminalHandled = true
-                        sessionActive = false
+                        if (listenState == 0) {
+                            diag("resultado atrasado ignorado (escuta já desligada)")
+                            return@post
+                        }
+                        listenState = 0
+                        sessionToken++
                         val list = results?.getStringArrayList(SpeechRecognizer.RESULTS_RECOGNITION)
                         val heard = list?.firstOrNull()?.trim().orEmpty()
                         if (heard.isNotEmpty()) {
-                            diag("ouvi: \"" + heard + "\" • serviço: " + serviceLabel)
+                            diag("OUVI: \"" + heard + "\" • serviço: " + serviceLabel)
                             onHeard(heard)
                         } else {
                             val dur = System.currentTimeMillis() - startedAt
-                            diag("último erro: código 7 — não entendi • serviço: " + serviceLabel)
-                            onListenError("ERRO|7|" + dur + "|não entendi o que foi falado")
+                            diag("resultado vazio depois de " + (dur / 1000.0) + "s")
+                            onListenError("ERRO|7|" + dur + "|" + (if (heardSpeech) "1" else "0") +
+                                "|não entendi o que foi falado")
                         }
                     } catch (t: Throwable) { }
                 }
             }
             override fun onPartialResults(p: Bundle?) {
-                if (!sessionActive) return
+                if (listenState == 0) return
                 try {
                     val partial = p?.getStringArrayList(SpeechRecognizer.RESULTS_RECOGNITION)
                         ?.firstOrNull()?.trim().orEmpty()
-                    if (partial.isNotEmpty()) handler.post {
-                        try { onListening(partial) } catch (t: Throwable) { }
+                    if (partial.isNotEmpty()) {
+                        heardSpeech = true
+                        handler.post { try { onListening(partial) } catch (t: Throwable) { } }
                     }
                 } catch (t: Throwable) { }
             }
@@ -273,65 +319,131 @@ class VoiceManager(
         return true
     }
 
+    /** Encerra a sessão atual com erro reportado. Quem chama decide reiniciar. */
+    private fun finishWithError(code: Int) {
+        val dur = System.currentTimeMillis() - startedAt
+        val heard = if (heardSpeech) "1" else "0"
+        listenState = 0
+        sessionToken++
+        diag("ERRO código " + code + " — " + errorSimple(code) +
+            " (depois de " + (dur / 1000.0) + "s, " +
+            (if (heardSpeech) "com voz detectada" else "sem detectar voz") +
+            ") • serviço: " + serviceLabel)
+        // Reconhecedor travado/ocupado/áudio: destrói pra próxima nascer limpa.
+        if (code == 3 || code == 5 || code == 8 || code == 11) destroyRecognizer()
+        onListenError("ERRO|" + code + "|" + dur + "|" + heard + "|" + errorSimple(code))
+    }
+
     fun listen() {
         try {
             stopSpeaking()
+            if (listenState != 0) {
+                // Idempotente: pedido duplicado (onResume, toque repetido,
+                // reinício agendado duas vezes) NÃO cancela a sessão boa.
+                diag("escuta já ativa, pedido duplicado ignorado")
+                return
+            }
             if (!SpeechRecognizer.isRecognitionAvailable(appContext)) {
-                diag("reconhecimento direto indisponível neste aparelho — usando a janela de voz do sistema")
+                diag("reconhecimento direto indisponível neste aparelho")
                 onListenError("INDISPONIVEL")
                 return
             }
+            try {
+                val am = appContext.getSystemService(Context.AUDIO_SERVICE) as? AudioManager
+                if (am != null && am.isMicrophoneMute) {
+                    diag("ATENÇÃO: microfone do aparelho está silenciado (mute)")
+                }
+            } catch (t: Throwable) { }
             if (!ensureRecognizer()) {
-                diag("não consegui criar o reconhecedor — usando a janela de voz do sistema")
+                diag("não consegui criar o reconhecedor")
                 onListenError("INDISPONIVEL")
                 return
             }
-            val token = ++startToken
-            // Só cancela se havia sessão ativa (cancelar à toa gera erro
-            // atrasado que derruba a sessão nova). O erro desse cancel é
-            // suprimido uma vez.
-            if (sessionActive) {
-                suppressTerminal++
-                sessionActive = false
-                try { recognizer?.cancel() } catch (t: Throwable) { }
-            }
+            listenState = 1
+            heardSpeech = false
+            readyAt = 0L
+            val token = ++sessionToken
             handler.postDelayed({
                 try {
-                    if (token != startToken || released) return@postDelayed
-                    if (!ensureRecognizer()) { onListenError("INDISPONIVEL"); return@postDelayed }
+                    if (token != sessionToken || released || listenState == 0) return@postDelayed
+                    if (!ensureRecognizer()) {
+                        listenState = 0
+                        onListenError("INDISPONIVEL")
+                        return@postDelayed
+                    }
                     val intent = Intent(RecognizerIntent.ACTION_RECOGNIZE_SPEECH).apply {
                         putExtra(RecognizerIntent.EXTRA_LANGUAGE_MODEL, RecognizerIntent.LANGUAGE_MODEL_FREE_FORM)
                         putExtra(RecognizerIntent.EXTRA_LANGUAGE, "pt-BR")
                         putExtra(RecognizerIntent.EXTRA_LANGUAGE_PREFERENCE, "pt-BR")
+                        putExtra(RecognizerIntent.EXTRA_CALLING_PACKAGE, appContext.packageName)
                         putExtra(RecognizerIntent.EXTRA_PARTIAL_RESULTS, true)
                         putExtra(RecognizerIntent.EXTRA_MAX_RESULTS, 3)
-                        putExtra(RecognizerIntent.EXTRA_SPEECH_INPUT_MINIMUM_LENGTH_MILLIS, 20000L)
-                        putExtra(RecognizerIntent.EXTRA_SPEECH_INPUT_COMPLETE_SILENCE_LENGTH_MILLIS, 12000L)
-                        putExtra(RecognizerIntent.EXTRA_SPEECH_INPUT_POSSIBLY_COMPLETE_SILENCE_LENGTH_MILLIS, 8000L)
+                        putExtra(RecognizerIntent.EXTRA_PREFER_OFFLINE, false)
+                        // Extras de silêncio: o serviço do Google ignora e usa
+                        // o tempo dele (~3-5s sem fala). Quem garante escuta
+                        // contínua é o reinício automático de quem chama.
+                        putExtra(RecognizerIntent.EXTRA_SPEECH_INPUT_MINIMUM_LENGTH_MILLIS, 10000L)
+                        putExtra(RecognizerIntent.EXTRA_SPEECH_INPUT_COMPLETE_SILENCE_LENGTH_MILLIS, 8000L)
+                        putExtra(RecognizerIntent.EXTRA_SPEECH_INPUT_POSSIBLY_COMPLETE_SILENCE_LENGTH_MILLIS, 5000L)
                     }
-                    terminalHandled = false
-                    sessionActive = true
                     startedAt = System.currentTimeMillis()
-                    diag("ouvindo (direto) • serviço: " + serviceLabel)
+                    diag("ligando microfone (direto) • serviço: " + serviceLabel)
                     recognizer?.startListening(intent)
+                    armWatchdogs(token)
                 } catch (t: Throwable) {
-                    sessionActive = false
-                    terminalHandled = true
                     diag("falha ao ligar a escuta: " + (t.message ?: t.javaClass.simpleName))
-                    try { onListenError("ERRO|5|0|erro interno do reconhecedor") } catch (ignored: Throwable) { }
+                    if (listenState != 0) finishWithError(5)
                 }
-            }, 350)
+            }, 250)
         } catch (t: Throwable) {
-            try { onListenError("ERRO|5|0|erro interno do reconhecedor") } catch (ignored: Throwable) { }
+            try { onListenError("ERRO|5|0|0|erro interno do reconhecedor") } catch (ignored: Throwable) { }
         }
+    }
+
+    /**
+     * Watchdogs da sessão: se o serviço nunca fica pronto (4s) ou a sessão
+     * pendura sem terminar (20s), vira erro reportado e quem chama reinicia.
+     * Escuta nunca fica morta em silêncio.
+     */
+    private fun armWatchdogs(token: Int) {
+        handler.postDelayed({
+            try {
+                if (token == sessionToken && listenState == 1) {
+                    diag("WATCHDOG: microfone não ficou pronto em 4s, destruindo reconhecedor")
+                    destroyRecognizer()
+                    finishWithError(5)
+                }
+            } catch (t: Throwable) { }
+        }, 4000)
+        handler.postDelayed({
+            try {
+                if (token == sessionToken && listenState != 0) {
+                    diag("WATCHDOG: sessão pendurada por 20s, encerrando pra reiniciar")
+                    lastCancelAt = System.currentTimeMillis()
+                    try { recognizer?.cancel() } catch (t: Throwable) { }
+                    finishWithError(6)
+                }
+            } catch (t: Throwable) { }
+        }, 20000)
+    }
+
+    /** Força reinício limpo (watchdog de quem chama): destrói e ouve de novo. */
+    fun forceRestart() {
+        try {
+            diag("reinício forçado da escuta")
+            sessionToken++
+            listenState = 0
+            lastCancelAt = System.currentTimeMillis()
+            destroyRecognizer()
+            listen()
+        } catch (t: Throwable) { }
     }
 
     /** Encerra a escuta de verdade (só quando ele toca de novo pra parar). */
     fun stopListening() {
-        startToken++
-        if (sessionActive) suppressTerminal++
-        sessionActive = false
-        terminalHandled = true
+        sessionToken++
+        listenState = 0
+        lastCancelAt = System.currentTimeMillis()
         try { recognizer?.cancel() } catch (t: Throwable) { }
     }
 
@@ -344,6 +456,7 @@ class VoiceManager(
     fun release() {
         released = true
         try { pending.clear() } catch (t: Throwable) { }
+        listenState = 0
         destroyRecognizer()
         try { tts?.stop() } catch (t: Throwable) { }
         try { tts?.shutdown() } catch (t: Throwable) { }
