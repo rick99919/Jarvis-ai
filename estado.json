@@ -2,21 +2,33 @@
   "life": 42,
   "balance": 0.0,
   "evolution": 32.5,
-  "learning": 54,
+  "learning": 54.7,
   "state": "Trabalhando",
   "goal": 100.0,
   "executando": true,
   "fazendo_agora": "Acabou de executar: Aprendeu com resultado real de vendas · Kit de atendimento rápido para WhatsApp",
   "ultima_atividade": "Aprendeu com resultado real de vendas",
-  "ultima_atividade_em": "13/12 16:20",
+  "ultima_atividade_em": "13/12 16:30",
   "atividades_recentes": [
     {
       "texto": "Aprendeu com resultado real de vendas",
-      "horario": "13/12 16:20"
+      "horario": "13/12 16:30"
     },
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "13/12 16:20"
+      "horario": "13/12 16:30"
+    },
+    {
+      "texto": "Proposta pronta para Studio Azevedo Co.",
+      "horario": "13/12 16:30"
+    },
+    {
+      "texto": "Roteiro de negociação e fechamento Pix — Kit WhatsApp R$149",
+      "horario": "13/12 16:30"
+    },
+    {
+      "texto": "Proposta enviada de verdade para Studio Azevedo Co.",
+      "horario": "13/12 16:24"
     },
     {
       "texto": "Proposta pronta para Enfermeira Lash",
@@ -37,22 +49,10 @@
     {
       "texto": "Proposta pronta para Fattos Absolut",
       "horario": "13/12 16:00"
-    },
-    {
-      "texto": "Prospectar beleza: 20 alvos novos e DM de agenda/sinal do Kit R$149",
-      "horario": "13/12 16:00"
-    },
-    {
-      "texto": "Aprendeu com resultado real de vendas",
-      "horario": "13/12 15:50"
-    },
-    {
-      "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "13/12 15:50"
     }
   ],
-  "leads": 16,
-  "propostas_enviadas": 15,
+  "leads": 17,
+  "propostas_enviadas": 16,
   "propostas_liberadas": 1,
-  "updatedAt": "2026-12-13T16:22:40.388000-03:00"
+  "updatedAt": "2026-12-13T16:32:44.807000-03:00"
 }
