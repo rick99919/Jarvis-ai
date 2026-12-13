@@ -2,14 +2,22 @@
   "life": 42,
   "balance": 0.0,
   "evolution": 27.8,
-  "learning": 50.9,
+  "learning": 51.1,
   "state": "Trabalhando",
   "goal": 100.0,
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Kit de atendimento rápido para WhatsApp",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "13/12 17:50",
+  "ultima_atividade_em": "13/12 18:00",
   "atividades_recentes": [
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "13/12 18:00"
+    },
+    {
+      "texto": "Próximos alvos + DM variante A — Mini identidade R$197 para salões",
+      "horario": "13/12 18:00"
+    },
     {
       "texto": "Motor de vendas prospectou clientes na web",
       "horario": "13/12 17:50"
@@ -41,18 +49,10 @@
     {
       "texto": "Proposta enviada de verdade para Studio Marilia Pontes",
       "horario": "13/12 17:23"
-    },
-    {
-      "texto": "Proposta pronta para Nati Lash | Cílios Guarulhos",
-      "horario": "13/12 17:20"
-    },
-    {
-      "texto": "Follow-up D+1 Perfil Google R$197 — salão de beleza sem resposta",
-      "horario": "13/12 17:20"
     }
   ],
   "leads": 22,
   "propostas_enviadas": 21,
   "propostas_liberadas": 1,
-  "updatedAt": "2026-12-13T17:52:43.607-03:00"
+  "updatedAt": "2026-12-13T18:02:42.369-03:00"
 }
