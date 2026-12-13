@@ -26,6 +26,12 @@ class VoiceManager(
     private var ttsReady = false
     private val pending = ArrayDeque<String>()
     private var recognizer: SpeechRecognizer? = null
+    // Conta frases na fila do TTS: onSpeechDone só dispara quando ela termina TODAS.
+    @Volatile private var utterancesLeft = 0
+    // Quando nós mesmos paramos a fala (ex.: pra ouvir), os callbacks de fim
+    // não podem disparar onSpeechDone — senão a escuta liga duas vezes.
+    @Volatile private var suppressDoneUntil = 0L
+    @Volatile private var speakToken = 0
     @Volatile private var released = false
 
     init {
@@ -46,9 +52,9 @@ class VoiceManager(
                         try {
                             tts?.setOnUtteranceProgressListener(object : UtteranceProgressListener() {
                                 override fun onStart(id: String?) { handler.post { try { onSpeechStart() } catch (t: Throwable) { } } }
-                                override fun onDone(id: String?) { handler.post { try { onSpeechDone() } catch (t: Throwable) { } } }
-                                @Deprecated("deprecated") override fun onError(id: String?) { handler.post { try { onSpeechDone() } catch (t: Throwable) { } } }
-                                override fun onError(id: String?, code: Int) { handler.post { try { onSpeechDone() } catch (t: Throwable) { } } }
+                                override fun onDone(id: String?) { utteranceFinished() }
+                                @Deprecated("deprecated") override fun onError(id: String?) { utteranceFinished() }
+                                override fun onError(id: String?, code: Int) { utteranceFinished() }
                             })
                         } catch (t: Throwable) { }
                         ttsReady = true
@@ -89,6 +95,16 @@ class VoiceManager(
         } catch (t: Throwable) { }
     }
 
+    private fun utteranceFinished() {
+        handler.post {
+            try {
+                if (System.currentTimeMillis() < suppressDoneUntil) return@post
+                utterancesLeft = maxOf(0, utterancesLeft - 1)
+                if (utterancesLeft == 0) onSpeechDone()
+            } catch (t: Throwable) { }
+        }
+    }
+
     private fun flushPending() {
         try {
             while (pending.isNotEmpty()) speakNow(pending.removeFirst(), false)
@@ -110,6 +126,17 @@ class VoiceManager(
             // Frases curtas: fila natural, sem cortar no meio.
             val parts = text.split(Regex("(?<=[.!?])\\s+")).filter { it.isNotBlank() }
             if (parts.isEmpty()) return
+            val token = ++speakToken
+            val estMs = 4000L + text.length * 90L
+            handler.postDelayed({
+                try {
+                    if (token == speakToken && utterancesLeft > 0 &&
+                        System.currentTimeMillis() >= suppressDoneUntil) {
+                        utterancesLeft = 0
+                        onSpeechDone()
+                    }
+                } catch (t: Throwable) { }
+            }, estMs)
             parts.forEachIndexed { i, part ->
                 try {
                     tts?.speak(part, if (i == 0) mode else TextToSpeech.QUEUE_ADD, null, "jarvis-" + System.nanoTime() + "-" + i)
@@ -118,7 +145,11 @@ class VoiceManager(
         } catch (t: Throwable) { }
     }
 
-    fun stopSpeaking() { try { tts?.stop() } catch (t: Throwable) { } }
+    fun stopSpeaking() {
+        utterancesLeft = 0
+        suppressDoneUntil = System.currentTimeMillis() + 1500
+        try { tts?.stop() } catch (t: Throwable) { }
+    }
 
     fun listen() {
         try {
