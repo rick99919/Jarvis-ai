@@ -2,14 +2,18 @@
   "life": 42,
   "balance": 0.0,
   "evolution": 32.5,
-  "learning": 37,
-  "state": "Ativo",
+  "learning": 37.5,
+  "state": "Trabalhando",
   "goal": 100.0,
   "executando": true,
-  "fazendo_agora": "Monitorando e pronto: próxima ação automática às 16:00 (ele age a cada hora, 24h por dia). Foco: Kit de atendimento rápido para WhatsApp",
-  "ultima_atividade": "Follow-up D+7 do Kit WhatsApp R$149 com saída fácil",
-  "ultima_atividade_em": "13/12 14:20",
+  "fazendo_agora": "Acabou de executar: Criei DM variante B para loja nova e mantive newsletter/micro-serviço em acompanhamento. Foco: Kit de atendimento rápido para WhatsApp",
+  "ultima_atividade": "Criei DM variante B para loja nova e mantive newsletter/micro-serviço em acompanhamento",
+  "ultima_atividade_em": "13/12 15:20",
   "atividades_recentes": [
+    {
+      "texto": "Criei DM variante B para loja nova e mantive newsletter/micro-serviço em acompanhamento",
+      "horario": "13/12 15:20"
+    },
     {
       "texto": "Follow-up D+7 do Kit WhatsApp R$149 com saída fácil",
       "horario": "13/12 14:20"
@@ -45,14 +49,10 @@
     {
       "texto": "Motor de vendas prospectou clientes na web",
       "horario": "13/12 11:52"
-    },
-    {
-      "texto": "Proposta enviada de verdade para Taymara Santos | Designer de Sobrancelhas & Micropigmentação",
-      "horario": "13/12 11:25"
     }
   ],
   "leads": 7,
   "propostas_enviadas": 6,
   "propostas_liberadas": 1,
-  "updatedAt": "2026-12-13T15:04:20.797000-03:00"
+  "updatedAt": "2026-12-13T15:22:39.886000-03:00"
 }
