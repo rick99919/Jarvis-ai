@@ -27,8 +27,13 @@ class MemoryStore(context: Context) : SQLiteOpenHelper(context, "jarvis_memory.d
     }
 
     fun all(limit: Int = 100): List<Memory> = query(null, null, limit)
+    // Escapa curingas do LIKE: sem isso, "esquece %" apagaria TODAS as
+    // memórias e "_" casaria qualquer caractere (bug real da Fase 1).
+    private fun likeArg(term: String): String =
+        "%" + term.trim().replace("\\", "\\\\").replace("%", "\\%").replace("_", "\\_") + "%"
+
     fun search(term: String, limit: Int = 20): List<Memory> =
-        query("text LIKE ?", arrayOf("%${term.trim()}%"), limit)
+        query("text LIKE ? ESCAPE '\\'", arrayOf(likeArg(term)), limit)
 
     private fun query(where: String?, args: Array<String>?, limit: Int): List<Memory> {
         val out = mutableListOf<Memory>()
@@ -39,8 +44,10 @@ class MemoryStore(context: Context) : SQLiteOpenHelper(context, "jarvis_memory.d
     }
 
     /** Apaga memórias que contêm o termo. Retorna quantas apagou. */
-    fun forget(term: String): Int =
-        writableDatabase.delete("memories", "text LIKE ?", arrayOf("%${term.trim()}%"))
+    fun forget(term: String): Int {
+        val clean = term.trim(); if (clean.isEmpty()) return 0
+        return writableDatabase.delete("memories", "text LIKE ? ESCAPE '\\'", arrayOf(likeArg(clean)))
+    }
     fun forgetAll(): Int = writableDatabase.delete("memories", null, null)
     fun count(): Int = readableDatabase.rawQuery("SELECT COUNT(*) FROM memories", null).use {
         if (it.moveToFirst()) it.getInt(0) else 0

@@ -33,12 +33,16 @@ object BrainClient {
         conn.setRequestProperty("Content-Type", "application/json")
         val cleanBearer = normalizeToken(bearer)
         if (cleanBearer.isNotBlank()) conn.setRequestProperty("Authorization", "Bearer $cleanBearer")
-        conn.outputStream.use { it.write(body.toString().toByteArray(Charsets.UTF_8)) }
-        val code = conn.responseCode
-        val text = (if (code in 200..299) conn.inputStream else conn.errorStream)
-            ?.bufferedReader(Charsets.UTF_8)?.readText().orEmpty()
-        val json = if (text.isBlank()) null else try { JSONObject(text) } catch (t: Throwable) { null }
-        return code to json
+        try {
+            conn.outputStream.use { it.write(body.toString().toByteArray(Charsets.UTF_8)) }
+            val code = conn.responseCode
+            // Leitura limitada: resposta gigante/quebrada não estoura a memória.
+            val raw = (if (code in 200..299) conn.inputStream else conn.errorStream)
+                ?.use { it.readBytes() } ?: ByteArray(0)
+            val text = String(raw.copyOf(minOf(raw.size, 262144)), Charsets.UTF_8)
+            val json = if (text.isBlank()) null else try { JSONObject(text) } catch (t: Throwable) { null }
+            return code to json
+        } finally { try { conn.disconnect() } catch (t: Throwable) { } }
     }
 
     /**
@@ -64,7 +68,8 @@ object BrainClient {
         if (!configured() || deviceToken.isBlank()) return null
         return try {
             // 1) token efêmero (curta duração), emitido pelo backend
-            val tokenResp = post("/v1/session", JSONObject().put("device", "jarvis-android"), deviceToken).second
+            val (sessionCode, tokenResp) = post("/v1/session", JSONObject().put("device", "jarvis-android"), deviceToken)
+            if (sessionCode !in 200..299) return null
             val ephemeral = tokenResp?.optString("token").orEmpty()
             if (ephemeral.isBlank()) return null
             // 2) conversa com personalidade + memórias relevantes + estado real

@@ -7,7 +7,7 @@ object ChatEngine {
     private fun norm(s: String): String =
         Normalizer.normalize(s.lowercase(), Normalizer.Form.NFD).replace(Regex("\\p{Mn}+"), "")
 
-    private fun fmt(v: Double) = "R$ %.2f".format(v).replace('.', ',')
+    private fun fmt(v: Double) = "R$ " + String.format(java.util.Locale("pt", "BR"), "%.2f", v)
 
     fun reply(question: String, s: JarvisState?): String {
         if (s == null) return "Ricardo, estou sem conexão com meu estado real agora, então não vou inventar números. Tenta de novo em instantes que eu te respondo com os dados certos."
@@ -35,7 +35,7 @@ object ChatEngine {
                 "Evolução ${"%.1f".format(s.evolution)}% e aprendizado ${"%.1f".format(s.learning)}%, calculados dos meus registros reais. Vida ${s.life}%, saldo ${fmt(s.balance)}."
             q.contains("meta") -> "Minha meta diária é ${fmt(s.goal)}. Saldo confirmado: ${fmt(s.balance)}."
             q.contains("quem") || q.contains("voce e") || q.contains("seu nome") ->
-                "Sou a agente autônoma do Jarvis Sobrevivência. Trabalho 24h pesquisando formas de ganhar dinheiro real, testo estratégias e só sobrevivo com Pix confirmado. Agora: vida ${s.life}%, $leadsTxt, $enviadas proposta(s) enviada(s)."
+                "Sou a Sexta-Feira, agente autônoma do Ricardo. Trabalho 24h pesquisando formas de ganhar dinheiro real, testo estratégias e só sobrevivo com Pix confirmado. Agora: vida ${s.life}%, $leadsTxt, $enviadas proposta(s) enviada(s)."
             q.contains("ajuda") || q.contains("pergunt") || q.contains("pode fazer") ->
                 "Pode me perguntar: quantos leads você tem? Como está sua vida? O que você está fazendo agora? Quais foram suas últimas atividades? Quanto já ganhou? Respondo só com meus dados reais."
             q.contains("oi") || q.contains("ola") || q.contains("bom dia") || q.contains("boa") ->

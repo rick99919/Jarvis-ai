@@ -80,14 +80,21 @@ class MainActivity : AppCompatActivity() {
         val q = question.trim()
         val low = q.lowercase()
         try {
+            // Comandos de memória tolerantes a acento/variação. Antes,
+            // "guarda isso: X" e "lembre-se que X" caíam em silêncio pro
+            // cérebro e nada era guardado (bug real da Fase 1).
+            val lowNorm = java.text.Normalizer.normalize(low, java.text.Normalizer.Form.NFD)
+                .replace(Regex("\\p{Mn}+"), "")
+            val rememberPrefixes = listOf(
+                "lembra que ", "lembre que ", "lembre-se que ", "lembra-se que ",
+                "guarda isso: ", "guarda isso ", "anota que ", "anota ai: ", "anota ai ")
+            val matchedPrefix = rememberPrefixes.firstOrNull { lowNorm.startsWith(it) }
             when {
-                low.startsWith("lembra que ") || low.startsWith("lembre que ") ||
-                low.startsWith("guarda isso") || low.startsWith("anota que ") -> {
-                    val fact = q.substringAfter("que ", q).trim()
-                    if (fact.isNotBlank() && fact != q) {
-                        memoryStore.remember(fact)
-                        return "Guardei na minha memória permanente, Ricardo: \"$fact\". Pode fechar o app que eu lembro. Pra ver tudo, pergunta \"o que você lembra de mim?\"."
-                    }
+                matchedPrefix != null -> {
+                    val fact = q.drop(matchedPrefix.length).trim().trimStart(':', ' ')
+                    if (fact.isBlank()) return "Me fala o que é pra eu guardar, Ricardo: \"lembra que...\"."
+                    memoryStore.remember(fact)
+                    return "Guardei na minha memória permanente, Ricardo: \"$fact\". Pode fechar o app que eu lembro. Pra ver tudo, pergunta \"o que você lembra de mim?\"."
                 }
                 low.contains("o que voce lembra") || low.contains("o que você lembra") ||
                 low.contains("suas memorias") || low.contains("suas memórias") -> {
@@ -97,12 +104,19 @@ class MainActivity : AppCompatActivity() {
                     else "Tenho ${memoryStore.count()} memória(s) guardada(s):\n" +
                         mems.joinToString("\n") { "• " + it.text }
                 }
-                low.startsWith("esquece ") || low.startsWith("esqueca ") || low.startsWith("apaga a memoria") -> {
-                    if (low.contains("tudo") || low.contains("todas")) {
+                lowNorm.startsWith("esquece ") || lowNorm.startsWith("esqueca ") ||
+                lowNorm.startsWith("apaga a memoria") || lowNorm.startsWith("apaga memoria") -> {
+                    if (lowNorm.contains("tudo") || lowNorm.contains("todas")) {
                         val n = memoryStore.forgetAll()
                         return "Apaguei todas as $n memória(s), Ricardo. Começando do zero nessa parte."
                     }
-                    val term = q.substringAfter(" ").trim()
+                    // "apaga a memória sobre X" / "esquece o X": extrai só o termo.
+                    var term = q.substringAfter(" ").trim()
+                    for (p in listOf("a memória sobre ", "a memoria sobre ", "memória sobre ",
+                                     "memoria sobre ", "a memória ", "a memoria ",
+                                     "sobre ", "o ", "a ")) {
+                        if (term.lowercase().startsWith(p)) { term = term.drop(p.length).trim(); break }
+                    }
                     val n = if (term.isBlank()) 0 else memoryStore.forget(term)
                     return if (n > 0) "Esqueci $n memória(s) sobre \"$term\", Ricardo."
                            else "Não achei memória sobre \"$term\" pra esquecer, Ricardo."
@@ -164,7 +178,7 @@ class MainActivity : AppCompatActivity() {
         voiceLogView = findViewById(R.id.voice_log)
         try { refreshLogView() } catch (t: Throwable) { }
         try { setupTokenUi() } catch (t: Throwable) { }
-        setDiag("app v1.4.1 pronto — toque na esfera pra falar")
+        setDiag("app v1.4.3 pronto — toque na esfera pra falar")
 
         try {
             voice = VoiceManager(this,
@@ -357,8 +371,13 @@ class MainActivity : AppCompatActivity() {
                 status?.text = "🧠 Cérebro pronto — cole aqui o token que você criou na Cloudflare.\nÉ uma vez só: fica salvo neste celular."
                 row?.visibility = View.VISIBLE
                 change?.visibility = View.GONE
+            } else if (backendPrefs().getBoolean("device_token_verified", false)) {
+                status?.text = "🧠 Cérebro conectado ✓ — token aceito pelo servidor e salvo neste celular."
+                row?.visibility = View.GONE
+                change?.visibility = View.VISIBLE
             } else {
-                status?.text = "🧠 Cérebro conectado — token salvo neste celular."
+                // Token salvo mas nunca aceito (ex.: recusado): não fingir conexão.
+                status?.text = "🧠 Token salvo, mas ainda não confirmado pelo servidor. Toca em Trocar token e confere a senha da Cloudflare."
                 row?.visibility = View.GONE
                 change?.visibility = View.VISIBLE
             }
@@ -372,7 +391,7 @@ class MainActivity : AppCompatActivity() {
                     status?.text = "🧠 Cola o token primeiro, Ricardo — o mesmo que você criou na Cloudflare."
                     return@setOnClickListener
                 }
-                backendPrefs().edit().putString("device_token", token).apply()
+                backendPrefs().edit().putString("device_token", token).putBoolean("device_token_verified", false).apply()
                 input?.text?.clear()
                 row?.visibility = View.GONE
                 change?.visibility = View.VISIBLE
@@ -385,6 +404,7 @@ class MainActivity : AppCompatActivity() {
                             if (isFinishing || isDestroyed) return@runOnUiThread
                             when (result) {
                                 BrainClient.VerifyResult.OK -> {
+                                    backendPrefs().edit().putBoolean("device_token_verified", true).apply()
                                     status?.text = "🧠 Cérebro conectado ✓ — token aceito e salvo neste celular. Pode falar comigo."
                                     addBubble("Cérebro conectado, Ricardo ✓ Agora eu penso de verdade — pode falar comigo.", false)
                                 }
@@ -520,7 +540,7 @@ class MainActivity : AppCompatActivity() {
     private fun setDiag(text: String) {
         try {
             if (text.isBlank()) return
-            voiceDiag?.text = "VOZ v1.4.1\n" + text
+            voiceDiag?.text = "VOZ v1.4.3\n" + text
             appendVoiceLog(text)
         } catch (t: Throwable) { }
     }

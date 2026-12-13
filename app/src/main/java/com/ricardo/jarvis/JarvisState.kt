@@ -26,8 +26,11 @@ object JarvisRepository {
         return try {
             val conn = URL(Config.STATE_URL).openConnection() as HttpURLConnection
             conn.connectTimeout = 8000; conn.readTimeout = 8000
-            if (conn.responseCode != 200) return null
-            val json = JSONObject(conn.inputStream.bufferedReader().readText())
+            if (conn.responseCode != 200) { conn.disconnect(); return null }
+            val raw = conn.inputStream.use { it.readBytes() }
+            conn.disconnect()
+            if (raw.size > 262144) return null
+            val json = JSONObject(String(raw, Charsets.UTF_8))
             val atividades = mutableListOf<Atividade>()
             val arr = json.optJSONArray("atividades_recentes")
             if (arr != null) {

@@ -13,7 +13,7 @@
             <action android:name="android.speech.action.RECOGNIZE_SPEECH" />
         </intent>
     </queries>
-    <application android:label="Jarvis" android:theme="@style/Theme.Jarvis" android:allowBackup="true" android:hardwareAccelerated="false">
+    <application android:label="Jarvis" android:theme="@style/Theme.Jarvis" android:allowBackup="false" android:hardwareAccelerated="false">
         <activity android:name=".MainActivity" android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
