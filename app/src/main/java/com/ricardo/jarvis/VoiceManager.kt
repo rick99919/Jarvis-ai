@@ -18,7 +18,8 @@ class VoiceManager(
     private val onSpeechStart: () -> Unit,
     private val onSpeechDone: () -> Unit,
     private val onHeard: (String) -> Unit,
-    private val onListenError: (String) -> Unit
+    private val onListenError: (String) -> Unit,
+    private val onListening: (String) -> Unit = {}
 ) {
     private val appContext = context.applicationContext
     private val handler = Handler(Looper.getMainLooper())
@@ -33,6 +34,10 @@ class VoiceManager(
     @Volatile private var suppressDoneUntil = 0L
     @Volatile private var speakToken = 0
     @Volatile private var released = false
+    // Geração da escuta: callbacks de uma sessão antiga (cancelada/reiniciada)
+    // são ignorados, senão um onError atrasado derruba a escuta nova.
+    @Volatile private var listenGen = 0
+    @Volatile private var listening = false
 
     init {
         try {
@@ -127,6 +132,7 @@ class VoiceManager(
             val parts = text.split(Regex("(?<=[.!?])\\s+")).filter { it.isNotBlank() }
             if (parts.isEmpty()) return
             val token = ++speakToken
+            utterancesLeft = if (flush) parts.size else utterancesLeft + parts.size
             val estMs = 4000L + text.length * 90L
             handler.postDelayed({
                 try {
@@ -158,55 +164,98 @@ class VoiceManager(
                 onListenError("Reconhecimento de voz não disponível neste aparelho. Escreve pra mim que respondo falando.")
                 return
             }
-            destroyRecognizer()
-            recognizer = SpeechRecognizer.createSpeechRecognizer(appContext)
-            recognizer?.setRecognitionListener(object : RecognitionListener {
-                override fun onReadyForSpeech(p: Bundle?) { }
-                override fun onBeginningOfSpeech() { }
-                override fun onRmsChanged(v: Float) { }
-                override fun onBufferReceived(b: ByteArray?) { }
-                override fun onEndOfSpeech() { }
-                override fun onError(code: Int) {
-                    handler.post {
-                        try {
-                            onListenError(when (code) {
-                                SpeechRecognizer.ERROR_NO_MATCH, SpeechRecognizer.ERROR_SPEECH_TIMEOUT ->
-                                    "Não consegui te ouvir, Ricardo. Toca na esfera e fala de novo, pertinho do celular."
-                                SpeechRecognizer.ERROR_INSUFFICIENT_PERMISSIONS ->
-                                    "Preciso da permissão do microfone pra te ouvir. Libera nas configurações do app."
-                                SpeechRecognizer.ERROR_NETWORK, SpeechRecognizer.ERROR_NETWORK_TIMEOUT ->
-                                    "Sem internet pro reconhecimento de voz agora. Escreve que eu respondo falando."
-                                else -> "A escuta falhou agora. Toca na esfera pra tentar de novo ou escreve pra mim."
-                            })
-                        } catch (t: Throwable) { }
+            val gen = ++listenGen
+            // Reutiliza o MESMO recognizer: destruir e recriar a cada escuta
+            // gera ERROR_RECOGNIZER_BUSY/ERROR_CLIENT e a escuta "para" sozinha.
+            if (recognizer == null) {
+                recognizer = SpeechRecognizer.createSpeechRecognizer(appContext)
+                recognizer?.setRecognitionListener(object : RecognitionListener {
+                    override fun onReadyForSpeech(p: Bundle?) {
+                        if (gen == listenGen) handler.post { try { onListening("") } catch (t: Throwable) { } }
                     }
-                }
-                override fun onResults(results: Bundle?) {
-                    try {
-                        val list = results?.getStringArrayList(SpeechRecognizer.RESULTS_RECOGNITION)
-                        val heard = list?.firstOrNull()?.trim().orEmpty()
+                    override fun onBeginningOfSpeech() {
+                        if (gen == listenGen) handler.post { try { onListening("...") } catch (t: Throwable) { } }
+                    }
+                    override fun onRmsChanged(v: Float) { }
+                    override fun onBufferReceived(b: ByteArray?) { }
+                    override fun onEndOfSpeech() { }
+                    override fun onError(code: Int) {
+                        if (gen != listenGen) return
+                        listening = false
                         handler.post {
                             try {
-                                if (heard.isNotEmpty()) onHeard(heard)
-                                else onListenError("Não entendi, Ricardo. Fala de novo tocando na esfera.")
+                                onListenError(when (code) {
+                                    SpeechRecognizer.ERROR_INSUFFICIENT_PERMISSIONS ->
+                                        "PERMISSAO: preciso da permissão do microfone pra te ouvir."
+                                    SpeechRecognizer.ERROR_NETWORK, SpeechRecognizer.ERROR_NETWORK_TIMEOUT ->
+                                        "REDE: sem internet pro reconhecimento agora, tentando de novo..."
+                                    // Silêncio, sem match, ocupado, cliente: NÃO é fim
+                                    // da conversa — quem chama reinicia a escuta.
+                                    else -> "RETRY"
+                                })
                             } catch (t: Throwable) { }
                         }
-                    } catch (t: Throwable) { }
-                }
-                override fun onPartialResults(p: Bundle?) { }
-                override fun onEvent(type: Int, p: Bundle?) { }
-            })
-            val intent = Intent(RecognizerIntent.ACTION_RECOGNIZE_SPEECH).apply {
-                putExtra(RecognizerIntent.EXTRA_LANGUAGE_MODEL, RecognizerIntent.LANGUAGE_MODEL_FREE_FORM)
-                putExtra(RecognizerIntent.EXTRA_LANGUAGE, "pt-BR")
-                putExtra(RecognizerIntent.EXTRA_LANGUAGE_PREFERENCE, "pt-BR")
-                putExtra(RecognizerIntent.EXTRA_PARTIAL_RESULTS, false)
-                putExtra(RecognizerIntent.EXTRA_MAX_RESULTS, 3)
+                    }
+                    override fun onResults(results: Bundle?) {
+                        if (gen != listenGen) return
+                        listening = false
+                        try {
+                            val list = results?.getStringArrayList(SpeechRecognizer.RESULTS_RECOGNITION)
+                            val heard = list?.firstOrNull()?.trim().orEmpty()
+                            handler.post {
+                                try {
+                                    if (heard.isNotEmpty()) onHeard(heard) else onListenError("RETRY")
+                                } catch (t: Throwable) { }
+                            }
+                        } catch (t: Throwable) { }
+                    }
+                    override fun onPartialResults(p: Bundle?) {
+                        if (gen != listenGen) return
+                        try {
+                            val partial = p?.getStringArrayList(SpeechRecognizer.RESULTS_RECOGNITION)
+                                ?.firstOrNull()?.trim().orEmpty()
+                            if (partial.isNotEmpty()) handler.post {
+                                try { onListening(partial) } catch (t: Throwable) { }
+                            }
+                        } catch (t: Throwable) { }
+                    }
+                    override fun onEvent(type: Int, p: Bundle?) { }
+                })
             }
-            recognizer?.startListening(intent)
+            // Cancela a sessão anterior e espera um instante antes de começar:
+            // startListening colado no cancel é a causa clássica de parar na hora.
+            try { recognizer?.cancel() } catch (t: Throwable) { }
+            handler.postDelayed({
+                try {
+                    if (gen != listenGen || released) return@postDelayed
+                    val intent = Intent(RecognizerIntent.ACTION_RECOGNIZE_SPEECH).apply {
+                        putExtra(RecognizerIntent.EXTRA_LANGUAGE_MODEL, RecognizerIntent.LANGUAGE_MODEL_FREE_FORM)
+                        putExtra(RecognizerIntent.EXTRA_LANGUAGE, "pt-BR")
+                        putExtra(RecognizerIntent.EXTRA_LANGUAGE_PREFERENCE, "pt-BR")
+                        putExtra(RecognizerIntent.EXTRA_PARTIAL_RESULTS, true)
+                        putExtra(RecognizerIntent.EXTRA_MAX_RESULTS, 3)
+                        // Silêncio longo: ela espera ele pensar/falar sem desistir.
+                        putExtra(RecognizerIntent.EXTRA_SPEECH_INPUT_MINIMUM_LENGTH_MILLIS, 20000L)
+                        putExtra(RecognizerIntent.EXTRA_SPEECH_INPUT_COMPLETE_SILENCE_LENGTH_MILLIS, 12000L)
+                        putExtra(RecognizerIntent.EXTRA_SPEECH_INPUT_POSSIBLY_COMPLETE_SILENCE_LENGTH_MILLIS, 8000L)
+                    }
+                    listening = true
+                    recognizer?.startListening(intent)
+                } catch (t: Throwable) {
+                    listening = false
+                    try { onListenError("RETRY") } catch (ignored: Throwable) { }
+                }
+            }, 350)
         } catch (t: Throwable) {
-            try { onListenError("Não consegui ligar a escuta agora. Escreve pra mim que respondo falando.") } catch (ignored: Throwable) { }
+            try { onListenError("RETRY") } catch (ignored: Throwable) { }
         }
+    }
+
+    /** Encerra a escuta de verdade (só quando ele toca de novo pra parar). */
+    fun stopListening() {
+        listenGen++
+        listening = false
+        try { recognizer?.cancel() } catch (t: Throwable) { }
     }
 
     private fun destroyRecognizer() {

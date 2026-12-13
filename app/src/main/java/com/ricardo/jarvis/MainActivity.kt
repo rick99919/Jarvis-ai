@@ -41,6 +41,8 @@ class MainActivity : AppCompatActivity() {
     // falando e volta a ouvir sozinha. Tocar de novo encerra a conversa.
     private var voiceConversation = false
     private var listenRetries = 0
+    private var micButton: Button? = null
+    private var errorBubbleShown = false
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -79,6 +81,7 @@ class MainActivity : AppCompatActivity() {
         chatHistory = findViewById(R.id.chat_history)
         chatInput = findViewById(R.id.chat_input)
         rootScroll = findViewById(R.id.root_scroll)
+        micButton = findViewById(R.id.chat_mic)
 
         try {
             voice = VoiceManager(this,
@@ -101,22 +104,41 @@ class MainActivity : AppCompatActivity() {
                 },
                 onListenError = { msg ->
                     try {
-                        // Não ouviu: tenta mais uma vez sozinha; depois para
-                        // sem ficar em loop nem encher a tela de erro.
-                        if (voiceConversation && listenRetries < 1 && !isFinishing && !isDestroyed) {
-                            listenRetries++
-                            setBrainMode(BrainView.Mode.LISTENING, "não ouvi... fala de novo, pertinho do celular")
-                            handler.postDelayed({
-                                try { if (voiceConversation) startListening() } catch (t: Throwable) { }
-                            }, 900)
-                        } else {
-                            voiceConversation = false
-                            listenRetries = 0
-                            setBrainMode(BrainView.Mode.LISTENING, "toque na esfera para falar comigo")
-                            addBubble(msg, false)
+                        when {
+                            !voiceConversation || isFinishing || isDestroyed -> { }
+                            msg.startsWith("PERMISSAO") -> {
+                                voiceConversation = false
+                                updateVoiceUi()
+                                addBubble("Ricardo, libera o microfone pra eu te ouvir: Configurações → Apps → Jarvis → Permissões → Microfone → Permitir. Depois toca na esfera.", false)
+                            }
+                            else -> {
+                                // Silêncio/erro/limite NÃO encerram a conversa:
+                                // ela reinicia a escuta sozinha, com espera
+                                // crescente (máx. 2,5s), até ele tocar pra parar.
+                                listenRetries++
+                                val wait = minOf(600L + listenRetries * 400L, 2500L)
+                                setBrainMode(BrainView.Mode.LISTENING,
+                                    if (msg.startsWith("REDE")) "● ouvindo... (internet falhou, tentando de novo)"
+                                    else "● ouvindo você... pode falar (toque na esfera para parar)")
+                                handler.postDelayed({
+                                    try { if (voiceConversation) startListening() } catch (t: Throwable) { }
+                                }, wait)
+                            }
                         }
                     } catch (t: Throwable) { }
-                })
+                },
+                onListening = { partial ->
+                    try {
+                        if (voiceConversation) {
+                            listenRetries = 0
+                            setBrainMode(BrainView.Mode.LISTENING,
+                                if (partial.isBlank() || partial == "...")
+                                    "● ouvindo você... pode falar (toque na esfera para parar)"
+                                else "● ouvindo: \"$partial\"")
+                            updateVoiceUi()
+                        }
+                    } catch (t: Throwable) { }
+                            })
         } catch (t: Throwable) { voice = null }
         try { loadHistory() } catch (t: Throwable) { }
         try {
@@ -243,12 +265,16 @@ class MainActivity : AppCompatActivity() {
             if (voiceConversation) {
                 voiceConversation = false
                 listenRetries = 0
+                try { voice?.stopListening() } catch (t: Throwable) { }
                 try { voice?.stopSpeaking() } catch (t: Throwable) { }
                 setBrainMode(BrainView.Mode.LISTENING, "toque na esfera para falar comigo")
+                updateVoiceUi()
             } else {
                 voiceConversation = true
                 listenRetries = 0
-                setBrainMode(BrainView.Mode.LISTENING, "ouvindo você... pode falar (toque na esfera para parar)")
+                errorBubbleShown = false
+                setBrainMode(BrainView.Mode.LISTENING, "● ouvindo você... pode falar (toque na esfera para parar)")
+                updateVoiceUi()
                 startListening()
             }
         } catch (t: Throwable) { }
@@ -275,10 +301,46 @@ class MainActivity : AppCompatActivity() {
         } catch (t: Throwable) { }
     }
 
+    /** Indicação visual clara: botão vira ⏹ vermelho enquanto ela ouve. */
+    private fun updateVoiceUi() {
+        try {
+            if (voiceConversation) {
+                micButton?.text = "⏹"
+                micButton?.setTextColor(Color.rgb(255, 82, 82))
+                brainState?.setTextColor(Color.rgb(245, 214, 123))
+                brainState?.textSize = 16f
+            } else {
+                micButton?.text = "🎙"
+                micButton?.setTextColor(Color.rgb(245, 214, 123))
+                brainState?.setTextColor(Color.rgb(201, 164, 76))
+                brainState?.textSize = 14f
+            }
+        } catch (t: Throwable) { }
+    }
+
     override fun onPause() {
-        voiceConversation = false
-        try { voice?.stopSpeaking() } catch (t: Throwable) { }
+        // NÃO encerra a conversa aqui: o diálogo de permissão do microfone
+        // (e qualquer overlay) dispara onPause — era isso que fazia ela
+        // "parar" logo depois de apertar. Só para se o app estiver fechando.
+        if (isFinishing) {
+            voiceConversation = false
+            try { voice?.stopListening() } catch (t: Throwable) { }
+            try { voice?.stopSpeaking() } catch (t: Throwable) { }
+        }
         super.onPause()
+    }
+
+    override fun onResume() {
+        super.onResume()
+        try {
+            if (voiceConversation && !isFinishing && !isDestroyed) {
+                setBrainMode(BrainView.Mode.LISTENING, "● ouvindo você... pode falar (toque na esfera para parar)")
+                updateVoiceUi()
+                handler.postDelayed({
+                    try { if (voiceConversation) startListening() } catch (t: Throwable) { }
+                }, 500)
+            }
+        } catch (t: Throwable) { }
     }
 
     override fun onDestroy() {
