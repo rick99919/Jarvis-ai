@@ -2,14 +2,34 @@
   "life": 42,
   "balance": 0.0,
   "evolution": 32.5,
-  "learning": 59.3,
+  "learning": 63.3,
   "state": "Trabalhando",
   "goal": 100.0,
   "executando": true,
   "fazendo_agora": "Acabou de executar: Aprendeu com resultado real de vendas · Kit de atendimento rápido para WhatsApp",
   "ultima_atividade": "Aprendeu com resultado real de vendas",
-  "ultima_atividade_em": "13/12 16:50",
+  "ultima_atividade_em": "13/12 17:00",
   "atividades_recentes": [
+    {
+      "texto": "Aprendeu com resultado real de vendas",
+      "horario": "13/12 17:00"
+    },
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "13/12 17:00"
+    },
+    {
+      "texto": "Proposta pronta para Studio do Prado",
+      "horario": "13/12 17:00"
+    },
+    {
+      "texto": "Alvos Perfil Google R$197: salões quentes + DM variante B pronta para @ricardo.sites",
+      "horario": "13/12 17:00"
+    },
+    {
+      "texto": "Proposta enviada de verdade para Studio do Prado",
+      "horario": "13/12 16:53"
+    },
     {
       "texto": "Aprendeu com resultado real de vendas",
       "horario": "13/12 16:50"
@@ -29,30 +49,10 @@
     {
       "texto": "Proposta pronta para Gabe Lashes",
       "horario": "13/12 16:40"
-    },
-    {
-      "texto": "Roteiro pós-resposta — lead quente de beleza interessado no Kit R$149",
-      "horario": "13/12 16:40"
-    },
-    {
-      "texto": "Proposta enviada de verdade para Gabe Lashes",
-      "horario": "13/12 16:34"
-    },
-    {
-      "texto": "Proposta pronta para Studio Azevedo Co.",
-      "horario": "13/12 16:30"
-    },
-    {
-      "texto": "Roteiro de negociação e fechamento Pix — Kit WhatsApp R$149",
-      "horario": "13/12 16:30"
-    },
-    {
-      "texto": "Proposta enviada de verdade para Studio Azevedo Co.",
-      "horario": "13/12 16:24"
     }
   ],
-  "leads": 18,
-  "propostas_enviadas": 18,
+  "leads": 19,
+  "propostas_enviadas": 19,
   "propostas_liberadas": 0,
-  "updatedAt": "2026-12-13T16:52:40.564000-03:00"
+  "updatedAt": "2026-12-13T17:02:41.525-03:00"
 }
