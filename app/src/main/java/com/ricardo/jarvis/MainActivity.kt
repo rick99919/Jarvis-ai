@@ -13,102 +13,158 @@ import android.widget.TextView
 import androidx.appcompat.app.AppCompatActivity
 import org.json.JSONArray
 import org.json.JSONObject
+import java.util.Locale
 import kotlin.concurrent.thread
 
+/**
+ * v1.2.2 — blindagem total: nenhuma falha de desenho, rede, widget,
+ * histórico ou formatação derruba a tela. Se algo inesperado acontecer no
+ * onCreate, mostra uma tela de erro amigável em vez de fechar.
+ *
+ * Causa do "abre e fecha" da v1.2/1.2.1: a linha de métricas usava
+ * String.format com um "%" não escapado ("vida 42%  ·  saldo R$ %.2f..."),
+ * que lança UnknownFormatConversionException assim que os dados chegavam
+ * da rede — o app abria e fechava segundos depois.
+ */
 class MainActivity : AppCompatActivity() {
     private var currentState: JarvisState? = null
-    private lateinit var brain: BrainView
-    private lateinit var brainState: TextView
-    private lateinit var chatHistory: LinearLayout
-    private lateinit var chatInput: EditText
-    private lateinit var rootScroll: ScrollView
+    private var brain: BrainView? = null
+    private var brainState: TextView? = null
+    private var chatHistory: LinearLayout? = null
+    private var chatInput: EditText? = null
+    private var rootScroll: ScrollView? = null
     private val handler = Handler(Looper.getMainLooper())
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        setContentView(R.layout.activity_main)
-        val status = findViewById<TextView>(R.id.status)
-        val metrics = findViewById<TextView>(R.id.metrics)
-        val reportStatus = findViewById<TextView>(R.id.report_status)
-        val reportNow = findViewById<TextView>(R.id.report_now)
-        val reportList = findViewById<TextView>(R.id.report_list)
+        try {
+            setContentView(R.layout.activity_main)
+            setup()
+        } catch (t: Throwable) {
+            showFriendlyError()
+        }
+    }
+
+    /** Tela de erro amigável: nunca fecha sem explicar. */
+    private fun showFriendlyError() {
+        try {
+            val tv = TextView(this).apply {
+                text = "J A R V I S\n\nOps, Ricardo — algo falhou ao abrir esta tela.\n" +
+                    "Fecha o app e abre de novo. Se continuar, me avisa que eu corrijo."
+                setTextColor(Color.rgb(245, 214, 123))
+                textSize = 17f
+                gravity = Gravity.CENTER
+                setPadding(64, 64, 64, 64)
+                setBackgroundColor(Color.BLACK)
+            }
+            setContentView(tv)
+        } catch (ignored: Throwable) { }
+    }
+
+    private fun setup() {
+        val status = findViewById<TextView?>(R.id.status)
+        val metrics = findViewById<TextView?>(R.id.metrics)
+        val reportStatus = findViewById<TextView?>(R.id.report_status)
+        val reportNow = findViewById<TextView?>(R.id.report_now)
+        val reportList = findViewById<TextView?>(R.id.report_list)
         brain = findViewById(R.id.brain)
         brainState = findViewById(R.id.brain_state)
         chatHistory = findViewById(R.id.chat_history)
         chatInput = findViewById(R.id.chat_input)
         rootScroll = findViewById(R.id.root_scroll)
 
-        loadHistory()
-        brain.setOnClickListener {
-            setBrainMode(BrainView.Mode.LISTENING, "ouvindo você...")
-            chatInput.requestFocus()
-        }
-        findViewById<Button>(R.id.chat_send).setOnClickListener { sendChat() }
-        findViewById<Button>(R.id.chip_leads).setOnClickListener { ask("Quantos leads você tem?") }
-        findViewById<Button>(R.id.chip_vida).setOnClickListener { ask("Como está sua vida?") }
-        findViewById<Button>(R.id.chip_agora).setOnClickListener { ask("O que você está fazendo agora?") }
+        try { loadHistory() } catch (t: Throwable) { }
+        try {
+            brain?.setOnClickListener {
+                try {
+                    setBrainMode(BrainView.Mode.LISTENING, "ouvindo você...")
+                    chatInput?.requestFocus()
+                } catch (t: Throwable) { }
+            }
+            findViewById<Button?>(R.id.chat_send)?.setOnClickListener { safeSend() }
+            findViewById<Button?>(R.id.chip_leads)?.setOnClickListener { safeAsk("Quantos leads você tem?") }
+            findViewById<Button?>(R.id.chip_vida)?.setOnClickListener { safeAsk("Como está sua vida?") }
+            findViewById<Button?>(R.id.chip_agora)?.setOnClickListener { safeAsk("O que você está fazendo agora?") }
+        } catch (t: Throwable) { }
 
         thread {
-            val s = JarvisRepository.fetch()
+            val s = try { JarvisRepository.fetch() } catch (t: Throwable) { null }
             runOnUiThread {
-                if (isFinishing || isDestroyed) return@runOnUiThread
-                currentState = s
-                if (s == null) {
-                    status.text = "sem conexão"
-                    metrics.text = "verifique sua internet e reabra o app"
-                    reportStatus.text = "● sem conexão"
-                    reportStatus.setTextColor(Color.rgb(255, 82, 82))
-                    reportNow.text = "Não consegui ler o relatório dela agora."
-                    reportList.text = ""
-                    brain.intensity = 0.3f
-                } else {
-                    status.text = s.state.lowercase()
-                    metrics.text = "vida ${s.life}%  ·  saldo R$ %.2f  ·  evolução %.1f%%"
-                        .format(s.balance, s.evolution)
-                    if (s.executando) {
-                        reportStatus.text = "● executando"
-                        reportStatus.setTextColor(Color.rgb(126, 148, 136))
+                try {
+                    if (isFinishing || isDestroyed) return@runOnUiThread
+                    currentState = s
+                    if (s == null) {
+                        status?.text = "sem conexão"
+                        metrics?.text = "verifique sua internet e reabra o app"
+                        reportStatus?.text = "● sem conexão"
+                        reportStatus?.setTextColor(Color.rgb(255, 82, 82))
+                        reportNow?.text = "Não consegui ler o relatório dela agora."
+                        reportList?.text = ""
+                        brain?.intensity = 0.3f
                     } else {
-                        reportStatus.text = "● parada"
-                        reportStatus.setTextColor(Color.rgb(255, 82, 82))
-                    }
-                    val agora = StringBuilder()
-                    if (s.fazendoAgora.isNotBlank()) agora.append(s.fazendoAgora)
-                    if (s.ultimaAtividade.isNotBlank()) {
-                        if (agora.isNotEmpty()) agora.append("\n\n")
-                        agora.append("Última atividade")
-                        if (s.ultimaAtividadeEm.isNotBlank()) agora.append(" (${s.ultimaAtividadeEm})")
-                        agora.append(": ${s.ultimaAtividade}")
-                    }
-                    reportNow.text = agora.toString()
-                    reportList.text = if (s.atividadesRecentes.isEmpty()) {
-                        "Nenhuma atividade registrada ainda."
-                    } else {
-                        s.atividadesRecentes.joinToString("\n\n") { a ->
-                            if (a.horario.isNotBlank()) "${a.horario} — ${a.texto}" else a.texto
+                        status?.text = s.state.lowercase(Locale("pt", "BR"))
+                        // Sem String.format com % solto: monta na mão, impossível quebrar.
+                        metrics?.text = "vida " + s.life + "%  ·  saldo R$ " + fmt2(s.balance) +
+                            "  ·  evolução " + fmt1(s.evolution) + "%"
+                        if (s.executando) {
+                            reportStatus?.text = "● executando"
+                            reportStatus?.setTextColor(Color.rgb(126, 148, 136))
+                        } else {
+                            reportStatus?.text = "● parada"
+                            reportStatus?.setTextColor(Color.rgb(255, 82, 82))
+                        }
+                        val agora = StringBuilder()
+                        if (s.fazendoAgora.isNotBlank()) agora.append(s.fazendoAgora)
+                        if (s.ultimaAtividade.isNotBlank()) {
+                            if (agora.isNotEmpty()) agora.append("\n\n")
+                            agora.append("Última atividade")
+                            if (s.ultimaAtividadeEm.isNotBlank()) agora.append(" (${s.ultimaAtividadeEm})")
+                            agora.append(": ${s.ultimaAtividade}")
+                        }
+                        reportNow?.text = agora.toString()
+                        reportList?.text = if (s.atividadesRecentes.isEmpty()) {
+                            "Nenhuma atividade registrada ainda."
+                        } else {
+                            s.atividadesRecentes.joinToString("\n\n") { a ->
+                                if (a.horario.isNotBlank()) "${a.horario} — ${a.texto}" else a.texto
+                            }
+                        }
+                        brain?.intensity = when {
+                            s.fazendoAgora.contains("Pesquis", true) -> 1f
+                            s.executando -> 0.7f
+                            else -> 0.3f
                         }
                     }
-                    brain.intensity = when {
-                        s.fazendoAgora.contains("Pesquis", true) -> 1f
-                        s.executando -> 0.7f
-                        else -> 0.3f
-                    }
-                }
+                } catch (t: Throwable) { /* UI nunca derruba o app */ }
             }
         }
-        try { WidgetUpdateWorker.schedule(this) } catch (e: Exception) { /* widget é opcional */ }
+        try { WidgetUpdateWorker.schedule(this) } catch (t: Throwable) { /* widget é opcional */ }
     }
+
+    private fun fmt2(v: Double): String =
+        try { String.format(Locale("pt", "BR"), "%.2f", v) } catch (t: Throwable) { v.toString() }
+
+    private fun fmt1(v: Double): String =
+        try { String.format(Locale("pt", "BR"), "%.1f", v) } catch (t: Throwable) { v.toString() }
 
     private fun setBrainMode(mode: BrainView.Mode, label: String) {
-        brain.mode = mode
-        brainState.text = label
+        try {
+            brain?.mode = mode
+            brainState?.text = label
+        } catch (t: Throwable) { }
     }
 
-    private fun sendChat() {
-        val text = chatInput.text.toString().trim()
-        if (text.isEmpty()) return
-        chatInput.text.clear()
-        ask(text)
+    private fun safeSend() {
+        try {
+            val text = chatInput?.text?.toString()?.trim().orEmpty()
+            if (text.isEmpty()) return
+            chatInput?.text?.clear()
+            ask(text)
+        } catch (t: Throwable) { }
+    }
+
+    private fun safeAsk(question: String) {
+        try { ask(question) } catch (t: Throwable) { }
     }
 
     private fun ask(question: String) {
@@ -116,44 +172,63 @@ class MainActivity : AppCompatActivity() {
         saveMessage(question, true)
         setBrainMode(BrainView.Mode.THINKING, "pensando...")
         thread {
-            val fresh = JarvisRepository.fetch()
-            if (fresh != null) currentState = fresh
-            val answer = ChatEngine.reply(question, currentState)
+            val answer = try {
+                val fresh = try { JarvisRepository.fetch() } catch (t: Throwable) { null }
+                if (fresh != null) currentState = fresh
+                ChatEngine.reply(question, currentState)
+            } catch (t: Throwable) {
+                "Ricardo, tive uma falha aqui e não vou inventar resposta. Tenta de novo em instantes."
+            }
             runOnUiThread {
-                if (isFinishing || isDestroyed) return@runOnUiThread
-                handler.postDelayed({
-                    setBrainMode(BrainView.Mode.SPEAKING, "falando...")
-                    addBubble(answer, false)
-                    saveMessage(answer, false)
+                try {
+                    if (isFinishing || isDestroyed) return@runOnUiThread
                     handler.postDelayed({
-                        setBrainMode(BrainView.Mode.LISTENING, "ouvindo você...")
-                    }, 1800)
-                }, 700)
+                        try {
+                            setBrainMode(BrainView.Mode.SPEAKING, "falando...")
+                            addBubble(answer, false)
+                            saveMessage(answer, false)
+                            handler.postDelayed({
+                                setBrainMode(BrainView.Mode.LISTENING, "ouvindo você...")
+                            }, 1800)
+                        } catch (t: Throwable) { }
+                    }, 700)
+                } catch (t: Throwable) { }
             }
         }
     }
 
     private fun addBubble(text: String, fromUser: Boolean) {
-        val density = resources.displayMetrics.density
-        fun dp(v: Int) = (v * density).toInt()
-        val bubble = TextView(this).apply {
-            this.text = text
-            textSize = 15f
-            typeface = android.graphics.Typeface.create("sans-serif-light", android.graphics.Typeface.NORMAL)
-            setLineSpacing(0f, 1.35f)
-            setTextColor(if (fromUser) Color.rgb(234, 242, 237) else Color.rgb(245, 230, 196))
-            setBackgroundResource(if (fromUser) R.drawable.bubble_user else R.drawable.bubble_her)
-            setPadding(dp(18), dp(13), dp(18), dp(13))
-            maxWidth = (resources.displayMetrics.widthPixels * 0.78).toInt()
-        }
-        val params = LinearLayout.LayoutParams(
-            LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.WRAP_CONTENT)
-        params.topMargin = dp(10)
-        params.gravity = if (fromUser) Gravity.END else Gravity.START
-        if (fromUser) params.marginStart = dp(48) else params.marginEnd = dp(48)
-        bubble.layoutParams = params
-        chatHistory.addView(bubble)
-        rootScroll.post { rootScroll.fullScroll(ScrollView.FOCUS_DOWN) }
+        try {
+            val history = chatHistory ?: return
+            val density = resources.displayMetrics.density
+            fun dp(v: Int) = (v * density).toInt()
+            val bubble = TextView(this).apply {
+                this.text = text
+                textSize = 15f
+                try {
+                    typeface = android.graphics.Typeface.create("sans-serif-light", android.graphics.Typeface.NORMAL)
+                } catch (t: Throwable) { }
+                setLineSpacing(0f, 1.35f)
+                setTextColor(if (fromUser) Color.rgb(234, 242, 237) else Color.rgb(245, 230, 196))
+                try {
+                    setBackgroundResource(if (fromUser) R.drawable.bubble_user else R.drawable.bubble_her)
+                } catch (t: Throwable) {
+                    setBackgroundColor(if (fromUser) Color.rgb(18, 53, 39) else Color.rgb(23, 19, 10))
+                }
+                setPadding(dp(18), dp(13), dp(18), dp(13))
+                maxWidth = (resources.displayMetrics.widthPixels * 0.78).toInt()
+            }
+            val params = LinearLayout.LayoutParams(
+                LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.WRAP_CONTENT)
+            params.topMargin = dp(10)
+            params.gravity = if (fromUser) Gravity.END else Gravity.START
+            if (fromUser) params.marginStart = dp(48) else params.marginEnd = dp(48)
+            bubble.layoutParams = params
+            history.addView(bubble)
+            rootScroll?.post {
+                try { rootScroll?.fullScroll(ScrollView.FOCUS_DOWN) } catch (t: Throwable) { }
+            }
+        } catch (t: Throwable) { /* bolha nunca derruba o app */ }
     }
 
     private fun prefs() = getSharedPreferences("jarvis_chat", MODE_PRIVATE)
@@ -166,20 +241,20 @@ class MainActivity : AppCompatActivity() {
             val start = maxOf(0, arr.length() - 100)
             for (i in start until arr.length()) trimmed.put(arr.get(i))
             prefs().edit().putString("history", trimmed.toString()).apply()
-        } catch (e: Exception) { /* histórico local é best-effort */ }
+        } catch (t: Throwable) { /* histórico local é best-effort */ }
     }
 
     private fun loadHistory() {
         try {
             val arr = JSONArray(prefs().getString("history", "[]"))
             if (arr.length() == 0) {
-                addBubble("Oi, Ricardo. Toque no meu cérebro ou escreva abaixo para conversar comigo. Respondo com meus dados reais: vida, leads, propostas e o que estou fazendo.", false)
+                addBubble("Oi, Ricardo. Toque na esfera ou escreva abaixo para conversar comigo. Respondo com meus dados reais: vida, leads, propostas e o que estou fazendo.", false)
                 return
             }
             for (i in 0 until arr.length()) {
                 val item = arr.optJSONObject(i) ?: continue
                 addBubble(item.optString("text", ""), item.optBoolean("user", false))
             }
-        } catch (e: Exception) { /* sem histórico */ }
+        } catch (t: Throwable) { /* sem histórico */ }
     }
 }
