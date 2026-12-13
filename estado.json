@@ -1,8 +1,16 @@
 {
   "atividades_recentes": [
     {
-      "horario": "13/12 20:40",
+      "horario": "13/12 20:50",
       "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "13/12 20:50",
+      "texto": "Pesquisa planilhas e WhatsApp beleza — demonstração pós-resposta do Kit R$149"
+    },
+    {
+      "horario": "13/12 20:44",
+      "texto": "Sessão de aprendizado na internet: primeira mensagem personalizada · horário e cadência de contato · oferta irresistível enxuta"
     },
     {
       "horario": "13/12 20:40",
@@ -31,28 +39,20 @@
     {
       "horario": "13/12 20:02",
       "texto": "Sessão de aprendizado na internet: dor de salões e barbearias · dor de clínicas de estética · dor de restaurantes e pizzarias"
-    },
-    {
-      "horario": "13/12 20:00",
-      "texto": "Ciclo das 20:00 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "13/12 19:50",
-      "texto": "Motor de vendas prospectou clientes na web"
     }
   ],
   "balance": 0,
-  "evolution": 31.7,
+  "evolution": 32.2,
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Kit de atendimento rápido para WhatsApp",
   "goal": 100,
   "leads": 22,
-  "learning": 56.4,
+  "learning": 59.3,
   "life": 42,
   "propostas_enviadas": 21,
   "propostas_liberadas": 1,
   "state": "Trabalhando",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "13/12 20:40",
-  "updatedAt": "2026-12-13T20:42:40.882000-03:00"
+  "ultima_atividade_em": "13/12 20:50",
+  "updatedAt": "2026-12-13T20:52:40.518000-03:00"
 }
