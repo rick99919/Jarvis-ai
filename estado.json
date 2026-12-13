@@ -1,15 +1,31 @@
 {
   "life": 42,
-  "balance": 0.0,
+  "balance": 0,
   "evolution": 32.5,
-  "learning": 39,
+  "learning": 52.7,
   "state": "Trabalhando",
   "goal": 100.0,
   "executando": true,
   "fazendo_agora": "Acabou de executar: Aprendeu com resultado real de vendas · Kit de atendimento rápido para WhatsApp",
   "ultima_atividade": "Aprendeu com resultado real de vendas",
-  "ultima_atividade_em": "13/12 15:50",
+  "ultima_atividade_em": "13/12 16:00",
   "atividades_recentes": [
+    {
+      "texto": "Aprendeu com resultado real de vendas",
+      "horario": "13/12 16:00"
+    },
+    {
+      "texto": "Proposta pronta para Fattos Absolut",
+      "horario": "13/12 16:00"
+    },
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "13/12 16:00"
+    },
+    {
+      "texto": "Prospectar beleza: 20 alvos novos e DM de agenda/sinal do Kit R$149",
+      "horario": "13/12 16:00"
+    },
     {
       "texto": "Aprendeu com resultado real de vendas",
       "horario": "13/12 15:50"
@@ -33,26 +49,10 @@
     {
       "texto": "Proposta enviada de verdade para Studio Cleo Moreira",
       "horario": "13/12 15:33"
-    },
-    {
-      "texto": "Negociação pronta: objeções e fechamento Pix do Kit R$149",
-      "horario": "13/12 15:30"
-    },
-    {
-      "texto": "Proposta enviada de verdade para Agatha Studio Lash",
-      "horario": "13/12 15:29"
-    },
-    {
-      "texto": "Proposta enviada de verdade para Studio KS",
-      "horario": "13/12 15:29"
-    },
-    {
-      "texto": "Proposta enviada de verdade para Barbearia Rafael",
-      "horario": "13/12 15:29"
     }
   ],
-  "leads": 14,
+  "leads": 15,
   "propostas_enviadas": 14,
-  "propostas_liberadas": 0,
-  "updatedAt": "2026-12-13T15:52:40.182000-03:00"
+  "propostas_liberadas": 1,
+  "updatedAt": "2026-12-13T16:02:43.264000-03:00"
 }
