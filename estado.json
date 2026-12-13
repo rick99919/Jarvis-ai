@@ -1,8 +1,12 @@
 {
   "atividades_recentes": [
     {
-      "horario": "13/12 20:30",
+      "horario": "13/12 20:40",
       "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "13/12 20:40",
+      "texto": "Ciclo das 20:40 deduplicado sem gastar nova criação"
     },
     {
       "horario": "13/12 20:30",
@@ -35,10 +39,6 @@
     {
       "horario": "13/12 19:50",
       "texto": "Motor de vendas prospectou clientes na web"
-    },
-    {
-      "horario": "13/12 19:50",
-      "texto": "Pesquisa automação WhatsApp para beleza e roteiro de qualificação pós-resposta para studio de cílios"
     }
   ],
   "balance": 0,
@@ -47,12 +47,12 @@
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Kit de atendimento rápido para WhatsApp",
   "goal": 100,
   "leads": 22,
-  "learning": 56.2,
+  "learning": 56.4,
   "life": 42,
   "propostas_enviadas": 21,
   "propostas_liberadas": 1,
   "state": "Trabalhando",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "13/12 20:30",
-  "updatedAt": "2026-12-13T20:32:40.732000-03:00"
+  "ultima_atividade_em": "13/12 20:40",
+  "updatedAt": "2026-12-13T20:42:40.882000-03:00"
 }
