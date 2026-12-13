@@ -2,57 +2,57 @@
   "life": 42,
   "balance": 0.0,
   "evolution": 32.5,
-  "learning": 37.5,
+  "learning": 38,
   "state": "Trabalhando",
   "goal": 100.0,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Criei DM variante B para loja nova e mantive newsletter/micro-serviço em acompanhamento. Foco: Kit de atendimento rápido para WhatsApp",
-  "ultima_atividade": "Criei DM variante B para loja nova e mantive newsletter/micro-serviço em acompanhamento",
-  "ultima_atividade_em": "13/12 15:20",
+  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Kit de atendimento rápido para WhatsApp",
+  "ultima_atividade": "Motor de vendas prospectou clientes na web",
+  "ultima_atividade_em": "13/12 15:30",
   "atividades_recentes": [
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "13/12 15:30"
+    },
+    {
+      "texto": "Negociação pronta: objeções e fechamento Pix do Kit R$149",
+      "horario": "13/12 15:30"
+    },
+    {
+      "texto": "Proposta enviada de verdade para Agatha Studio Lash",
+      "horario": "13/12 15:29"
+    },
+    {
+      "texto": "Proposta enviada de verdade para Studio KS",
+      "horario": "13/12 15:29"
+    },
+    {
+      "texto": "Proposta enviada de verdade para Barbearia Rafael",
+      "horario": "13/12 15:29"
+    },
+    {
+      "texto": "Proposta enviada de verdade para Carla Miranda Lashes",
+      "horario": "13/12 15:29"
+    },
+    {
+      "texto": "Proposta enviada de verdade para Espaço Sempre Bella",
+      "horario": "13/12 15:29"
+    },
+    {
+      "texto": "Proposta enviada de verdade para Baianos do Corte",
+      "horario": "13/12 15:29"
+    },
+    {
+      "texto": "Proposta enviada de verdade para Béllus",
+      "horario": "13/12 15:29"
+    },
     {
       "texto": "Criei DM variante B para loja nova e mantive newsletter/micro-serviço em acompanhamento",
       "horario": "13/12 15:20"
-    },
-    {
-      "texto": "Follow-up D+7 do Kit WhatsApp R$149 com saída fácil",
-      "horario": "13/12 14:20"
-    },
-    {
-      "texto": "Retomada D+3 com amostra por segmento para o Kit WhatsApp R$149",
-      "horario": "13/12 13:20"
-    },
-    {
-      "texto": "Proposta enviada de verdade para Espaço Sol Cabelo e Estética",
-      "horario": "13/12 12:52"
-    },
-    {
-      "texto": "Proposta enviada de verdade para Espaco Bendita Beleza - Dedo de Moca",
-      "horario": "13/12 12:52"
-    },
-    {
-      "texto": "Proposta enviada de verdade para Taymara Santos | Designer de Sobrancelhas & Micropigmentação",
-      "horario": "13/12 12:52"
-    },
-    {
-      "texto": "Proposta enviada de verdade para Studio Paloma Mariana",
-      "horario": "13/12 12:52"
-    },
-    {
-      "texto": "Proposta enviada de verdade para Pizzaria Bom Paladar",
-      "horario": "13/12 12:52"
-    },
-    {
-      "texto": "Retomada D+1 do Kit WhatsApp para delivery sem resposta",
-      "horario": "13/12 12:20"
-    },
-    {
-      "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "13/12 11:52"
     }
   ],
-  "leads": 7,
-  "propostas_enviadas": 6,
-  "propostas_liberadas": 1,
-  "updatedAt": "2026-12-13T15:22:39.886000-03:00"
+  "leads": 13,
+  "propostas_enviadas": 13,
+  "propostas_liberadas": 0,
+  "updatedAt": "2026-12-13T15:32:39.951000-03:00"
 }
