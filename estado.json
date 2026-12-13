@@ -2,21 +2,25 @@
   "life": 42,
   "balance": 0.0,
   "evolution": 32.5,
-  "learning": 63.3,
+  "learning": 64,
   "state": "Trabalhando",
   "goal": 100.0,
   "executando": true,
   "fazendo_agora": "Acabou de executar: Aprendeu com resultado real de vendas · Kit de atendimento rápido para WhatsApp",
   "ultima_atividade": "Aprendeu com resultado real de vendas",
-  "ultima_atividade_em": "13/12 17:00",
+  "ultima_atividade_em": "13/12 17:10",
   "atividades_recentes": [
     {
       "texto": "Aprendeu com resultado real de vendas",
-      "horario": "13/12 17:00"
+      "horario": "13/12 17:10"
     },
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "13/12 17:00"
+      "horario": "13/12 17:10"
+    },
+    {
+      "texto": "Abordagem Perfil Google R$197 — barbearia (variante B)",
+      "horario": "13/12 17:10"
     },
     {
       "texto": "Proposta pronta para Studio do Prado",
@@ -45,14 +49,10 @@
     {
       "texto": "Proposta enviada de verdade para Fattos Absolut",
       "horario": "13/12 16:43"
-    },
-    {
-      "texto": "Proposta pronta para Gabe Lashes",
-      "horario": "13/12 16:40"
     }
   ],
   "leads": 19,
   "propostas_enviadas": 19,
   "propostas_liberadas": 0,
-  "updatedAt": "2026-12-13T17:02:41.525-03:00"
+  "updatedAt": "2026-12-13T17:12:42.790-03:00"
 }
