@@ -1,21 +1,55 @@
 {
   "life": 42,
   "balance": 0.0,
-  "evolution": 17.5,
-  "learning": 18.0,
-  "state": "Ativo",
+  "evolution": 20,
+  "learning": 20.5,
+  "state": "Trabalhando",
   "goal": 100,
   "executando": true,
-  "fazendo_agora": "Primeira proposta enviada por Instagram para Meu Espaço Beleza e Bem estar; aguardando resposta. Foco: Kit de atendimento rápido para WhatsApp R$149.",
-  "ultima_atividade": "Proposta enviada para Meu Espaço Beleza e Bem estar (Instagram)",
+  "fazendo_agora": "Acabou de executar: Proposta para Pizzaria Bom Paladar LIBERADA para envio no canal autorizado. Ainda não foi enviada nem conta como proposta enviada: depois de enviar de verdade, use \"Marcar como enviada de verdade\". Foco: Kit de atendimento rápido para WhatsApp",
+  "ultima_atividade": "Proposta para Pizzaria Bom Paladar LIBERADA para envio no canal autorizado. Ainda não foi enviada nem conta como proposta enviada: depois de enviar de verdade, use \"Marcar como enviada de verdade\".",
   "ultima_atividade_em": "13/12 04:58",
   "atividades_recentes": [
-    {"texto": "Proposta enviada para Meu Espaço Beleza e Bem estar (Instagram)", "horario": "13/12 04:58"},
-    {"texto": "Proposta pronta para Meu Espaço Beleza e Bem estar", "horario": "13/12 03:58"},
-    {"texto": "Proposta pronta para Béllus", "horario": "13/12 03:58"},
-    {"texto": "Proposta pronta para Pizzaria Bom Paladar", "horario": "13/12 03:58"},
-    {"texto": "Roteiro de objeções pronto para o Kit WhatsApp R$149", "horario": "13/12 03:57"},
-    {"texto": "Motor de vendas prospectou clientes na web", "horario": "13/12 02:58"}
+    {
+      "texto": "Proposta para Pizzaria Bom Paladar LIBERADA para envio no canal autorizado. Ainda não foi enviada nem conta como proposta enviada: depois de enviar de verdade, use \"Marcar como enviada de verdade\".",
+      "horario": "13/12 04:58"
+    },
+    {
+      "texto": "Proposta para Béllus LIBERADA para envio no canal autorizado. Ainda não foi enviada nem conta como proposta enviada: depois de enviar de verdade, use \"Marcar como enviada de verdade\".",
+      "horario": "13/12 04:58"
+    },
+    {
+      "texto": "Proposta enviada de verdade para Meu Espaço Beleza e Bem estar",
+      "horario": "13/12 04:58"
+    },
+    {
+      "texto": "Montei lista de 30 alvos segmentados para abordar hoje",
+      "horario": "13/12 04:57"
+    },
+    {
+      "texto": "Proposta para Meu Espaço Beleza e Bem estar LIBERADA para envio no canal autorizado. Ainda não foi enviada nem conta como proposta enviada: depois de enviar de verdade, use \"Marcar como enviada de verdade\".",
+      "horario": "13/12 04:52"
+    },
+    {
+      "texto": "Proposta pronta para Meu Espaço Beleza e Bem estar",
+      "horario": "13/12 03:58"
+    },
+    {
+      "texto": "Proposta pronta para Béllus",
+      "horario": "13/12 03:58"
+    },
+    {
+      "texto": "Proposta pronta para Pizzaria Bom Paladar",
+      "horario": "13/12 03:58"
+    },
+    {
+      "texto": "Roteiro de objeções pronto para o Kit WhatsApp R$149",
+      "horario": "13/12 03:57"
+    },
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "13/12 02:58"
+    }
   ],
-  "updatedAt": "2026-12-13T04:59:00-03:00"
+  "updatedAt": "2026-12-13T05:02:10-03:00"
 }
