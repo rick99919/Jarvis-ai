@@ -2,6 +2,16 @@ plugins {
     id 'com.android.application'
     id 'org.jetbrains.kotlin.android'
 }
+// Chave fixa de assinatura (app pessoal): a keystore PKCS12 fica versionada
+// em base64 (jarvis.keystore.b64) e é decodificada aqui, para todo build
+// sair assinado com a MESMA chave e instalar por cima sem desinstalar.
+// Trade-off: repo público = qualquer pessoa poderia assinar um APK como se
+// fosse este app; só instale APKs baixados do seu próprio repo/Actions.
+def ksFile = file('jarvis.keystore')
+if (!ksFile.exists()) {
+    def b64 = file('jarvis.keystore.b64').text.replaceAll(/\s/, '')
+    ksFile.bytes = b64.decodeBase64()
+}
 android {
     namespace 'com.ricardo.jarvis'
     compileSdk 34
@@ -9,10 +19,22 @@ android {
         applicationId "com.ricardo.jarvis"
         minSdk 26
         targetSdk 34
-        versionCode 6
-        versionName "1.3.0"
+        versionCode 7
+        versionName "1.3.1"
     }
-    buildTypes { release { minifyEnabled false } }
+    signingConfigs {
+        fixa {
+            storeFile ksFile
+            storeType 'PKCS12'
+            storePassword 'jarvis-assinatura'
+            keyAlias 'jarvis'
+            keyPassword 'jarvis-assinatura'
+        }
+    }
+    buildTypes {
+        debug { signingConfig signingConfigs.fixa }
+        release { minifyEnabled false; signingConfig signingConfigs.fixa }
+    }
     compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
     kotlinOptions { jvmTarget = '17' }
 }
