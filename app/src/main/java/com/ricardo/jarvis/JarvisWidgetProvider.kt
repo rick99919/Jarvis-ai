@@ -14,7 +14,8 @@ import kotlin.random.Random
 class JarvisWidgetProvider : AppWidgetProvider() {
     override fun onUpdate(context: Context, manager: AppWidgetManager, ids: IntArray) {
         thread {
-            val state = JarvisRepository.fetch()
+          try {
+            val state = try { JarvisRepository.fetch() } catch (t: Throwable) { null }
             ids.forEach { id ->
                 val views = RemoteViews(context.packageName, R.layout.widget_jarvis)
                 views.setImageViewBitmap(R.id.widget_brain, drawBrainBitmap(240))
@@ -24,14 +25,15 @@ class JarvisWidgetProvider : AppWidgetProvider() {
                 } else {
                     views.setTextViewText(R.id.widget_status, "${state.state} • Vida ${state.life}%")
                     views.setTextViewText(R.id.widget_metrics,
-                        "R$ %.2f • Evo %.1f%%".format(state.balance, state.evolution))
+                        try { "R$ %.2f \u2022 Evo %.1f%%".format(java.util.Locale("pt","BR"), state.balance, state.evolution) } catch (t: Throwable) { "Toque para abrir" })
                 }
                 val intent = Intent(context, MainActivity::class.java)
                 val pending = PendingIntent.getActivity(context, 0, intent,
                     PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE)
                 views.setOnClickPendingIntent(R.id.widget_root, pending)
-                manager.updateAppWidget(id, views)
+                try { manager.updateAppWidget(id, views) } catch (t: Throwable) { }
             }
+          } catch (t: Throwable) { /* widget nunca derruba nada */ }
         }
     }
 
