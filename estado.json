@@ -3,10 +3,10 @@
   "balance": 0.0,
   "evolution": 32.5,
   "learning": 32.5,
-  "state": "Trabalhando",
+  "state": "Ativo",
   "goal": 100.0,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Proposta enviada de verdade para Espaco Bendita Beleza - Dedo de Moca Foco: Kit de atendimento rápido para WhatsApp",
+  "fazendo_agora": "Monitorando e pronto: próxima ação automática às 12:00 (ele age a cada hora, 24h por dia). Foco: Kit de atendimento rápido para WhatsApp",
   "ultima_atividade": "Proposta enviada de verdade para Espaco Bendita Beleza - Dedo de Moca",
   "ultima_atividade_em": "13/12 10:42",
   "atividades_recentes": [
@@ -54,5 +54,5 @@
   "leads": 7,
   "propostas_enviadas": 3,
   "propostas_liberadas": 2,
-  "updatedAt": "2026-12-13T10:44:22-03:00"
+  "updatedAt": "2026-12-13T11:04:21-03:00"
 }
