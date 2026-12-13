@@ -77,13 +77,13 @@
             android:gravity="center_vertical" android:layout_marginTop="10dp"
             android:layout_width="match_parent" android:layout_height="wrap_content">
             <EditText android:id="@+id/token_input"
-                android:hint="Cole aqui o token da Cloudflare"
+                android:hint="Digite/cole o token (dá pra ver)"
                 android:background="@drawable/input_bg"
                 android:textColor="#F2F5F3" android:textColorHint="#5F7568"
                 android:textSize="14sp" android:fontFamily="sans-serif-light"
                 android:paddingStart="18dp" android:paddingEnd="18dp"
                 android:paddingTop="13dp" android:paddingBottom="13dp"
-                android:maxLines="1" android:inputType="textPassword"
+                android:maxLines="1" android:inputType="textVisiblePassword|textNoSuggestions"
                 android:importantForAutofill="no"
                 android:layout_width="0dp" android:layout_weight="1"
                 android:layout_height="wrap_content"/>

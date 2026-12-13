@@ -342,7 +342,7 @@ class MainActivity : AppCompatActivity() {
     private fun backendPrefs() = getSharedPreferences("sexta_feira_backend", MODE_PRIVATE)
 
     private fun deviceToken(): String = try {
-        backendPrefs().getString("device_token", "") ?: ""
+        BrainClient.normalizeToken(backendPrefs().getString("device_token", ""))
     } catch (t: Throwable) { "" }
 
     private fun setupTokenUi() {
@@ -367,26 +367,35 @@ class MainActivity : AppCompatActivity() {
 
         save?.setOnClickListener {
             try {
-                val token = input?.text?.toString()?.trim().orEmpty()
+                val token = BrainClient.normalizeToken(input?.text?.toString())
                 if (token.isBlank()) {
                     status?.text = "🧠 Cola o token primeiro, Ricardo — o mesmo que você criou na Cloudflare."
                     return@setOnClickListener
                 }
                 backendPrefs().edit().putString("device_token", token).apply()
                 input?.text?.clear()
-                refresh()
-                status?.text = "🧠 Token salvo — conferindo com o servidor..."
+                row?.visibility = View.GONE
+                change?.visibility = View.VISIBLE
+                status?.text = "🧠 Token salvo (${token.length} caracteres, sem espaços) — conferindo com o servidor..."
                 thread {
-                    val ok = try { BrainClient.verifyDeviceToken(token) } catch (t: Throwable) { false }
+                    val result = try { BrainClient.verifyDeviceToken(token) }
+                        catch (t: Throwable) { BrainClient.VerifyResult.NETWORK }
                     runOnUiThread {
                         try {
                             if (isFinishing || isDestroyed) return@runOnUiThread
-                            if (ok) {
-                                status?.text = "🧠 Cérebro conectado ✓ — token aceito e salvo neste celular. Pode falar comigo."
-                                addBubble("Cérebro conectado, Ricardo ✓ Agora eu penso de verdade — pode falar comigo.", false)
-                            } else {
-                                status?.text = "🧠 Token salvo, mas o servidor não aceitou. Confere se colou igualzinho ao da Cloudflare e toca em Trocar token."
-                                change?.visibility = View.VISIBLE
+                            when (result) {
+                                BrainClient.VerifyResult.OK -> {
+                                    status?.text = "🧠 Cérebro conectado ✓ — token aceito e salvo neste celular. Pode falar comigo."
+                                    addBubble("Cérebro conectado, Ricardo ✓ Agora eu penso de verdade — pode falar comigo.", false)
+                                }
+                                BrainClient.VerifyResult.REJECTED -> {
+                                    status?.text = "🧠 O servidor recusou: a senha aqui (${token.length} caracteres) é diferente da que está na Cloudflare. Toca em Trocar token e digita de novo — agora dá pra ver o que você escreve. Use só letras e números, sem espaço."
+                                    change?.visibility = View.VISIBLE
+                                }
+                                BrainClient.VerifyResult.NETWORK -> {
+                                    status?.text = "🧠 Não consegui falar com o servidor (internet). O token ficou salvo — confere a conexão e toca em Trocar token pra tentar de novo."
+                                    change?.visibility = View.VISIBLE
+                                }
                             }
                         } catch (t: Throwable) { }
                     }

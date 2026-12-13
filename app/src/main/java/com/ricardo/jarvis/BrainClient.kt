@@ -14,30 +14,49 @@ import java.net.URL
 object BrainClient {
     fun configured(): Boolean = Config.BACKEND_URL.isNotBlank()
 
-    private fun post(path: String, body: JSONObject, bearer: String?): JSONObject? {
+    /**
+     * Normaliza o token digitado/colado: remove TODO espaço em branco
+     * (começo, meio, fim, quebra de linha) e caracteres invisíveis que o
+     * copiar/colar do celular às vezes traz. O Worker faz a mesma limpeza
+     * no secret, então espaço acidental de um lado não trava o outro.
+     * Por isso o token NÃO deve depender de espaços: use letras/números.
+     */
+    fun normalizeToken(raw: String?): String = raw.orEmpty()
+        .filter { !it.isWhitespace() && it !in "\u200B\u200C\u200D\uFEFF" }
+
+    enum class VerifyResult { OK, REJECTED, NETWORK }
+
+    private fun post(path: String, body: JSONObject, bearer: String?): Pair<Int, JSONObject?> {
         val conn = URL(Config.BACKEND_URL.trimEnd('/') + path).openConnection() as HttpURLConnection
         conn.requestMethod = "POST"; conn.connectTimeout = 8000; conn.readTimeout = 30000
         conn.doOutput = true
         conn.setRequestProperty("Content-Type", "application/json")
-        if (!bearer.isNullOrBlank()) conn.setRequestProperty("Authorization", "Bearer $bearer")
+        val cleanBearer = normalizeToken(bearer)
+        if (cleanBearer.isNotBlank()) conn.setRequestProperty("Authorization", "Bearer $cleanBearer")
         conn.outputStream.use { it.write(body.toString().toByteArray(Charsets.UTF_8)) }
         val code = conn.responseCode
         val text = (if (code in 200..299) conn.inputStream else conn.errorStream)
             ?.bufferedReader(Charsets.UTF_8)?.readText().orEmpty()
-        if (text.isBlank()) return null
-        return try { JSONObject(text) } catch (t: Throwable) { null }
+        val json = if (text.isBlank()) null else try { JSONObject(text) } catch (t: Throwable) { null }
+        return code to json
     }
 
     /**
      * Confere se o token do aparelho (colado pelo Ricardo e salvo só neste
-     * celular) é aceito pelo backend. true = sessão emitida.
+     * celular) é aceito pelo backend, distinguindo senha recusada (401)
+     * de falha de rede — antes os dois viravam a mesma mensagem.
      */
-    fun verifyDeviceToken(deviceToken: String): Boolean {
-        if (!configured() || deviceToken.isBlank()) return false
+    fun verifyDeviceToken(deviceToken: String): VerifyResult {
+        val clean = normalizeToken(deviceToken)
+        if (!configured() || clean.isBlank()) return VerifyResult.REJECTED
         return try {
-            val resp = post("/v1/session", JSONObject().put("device", "jarvis-android"), deviceToken)
-            resp?.optString("token").orEmpty().isNotBlank()
-        } catch (t: Throwable) { false }
+            val (code, resp) = post("/v1/session", JSONObject().put("device", "jarvis-android"), clean)
+            when {
+                code in 200..299 && resp?.optString("token").orEmpty().isNotBlank() -> VerifyResult.OK
+                code == 401 || code == 403 -> VerifyResult.REJECTED
+                else -> VerifyResult.NETWORK
+            }
+        } catch (t: Throwable) { VerifyResult.NETWORK }
     }
 
     /** Pergunta ao cérebro; null = backend indisponível/sem token (fallback local). */
@@ -45,7 +64,7 @@ object BrainClient {
         if (!configured() || deviceToken.isBlank()) return null
         return try {
             // 1) token efêmero (curta duração), emitido pelo backend
-            val tokenResp = post("/v1/session", JSONObject().put("device", "jarvis-android"), deviceToken)
+            val tokenResp = post("/v1/session", JSONObject().put("device", "jarvis-android"), deviceToken).second
             val ephemeral = tokenResp?.optString("token").orEmpty()
             if (ephemeral.isBlank()) return null
             // 2) conversa com personalidade + memórias relevantes + estado real
@@ -54,7 +73,7 @@ object BrainClient {
                 .put("personality", Personality.SYSTEM_PROMPT)
                 .put("personalityVersion", Personality.VERSION)
                 .put("memories", JSONArray(memories))
-                .put("state", stateSummary), ephemeral)
+                .put("state", stateSummary), ephemeral).second
             resp?.optString("reply")?.takeIf { it.isNotBlank() }
         } catch (t: Throwable) { null }
     }
