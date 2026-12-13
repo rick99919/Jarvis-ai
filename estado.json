@@ -2,17 +2,21 @@
   "life": 42,
   "balance": 0.0,
   "evolution": 27.8,
-  "learning": 51.1,
+  "learning": 51.4,
   "state": "Trabalhando",
   "goal": 100.0,
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Kit de atendimento rápido para WhatsApp",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "13/12 18:00",
+  "ultima_atividade_em": "13/12 18:10",
   "atividades_recentes": [
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "13/12 18:00"
+      "horario": "13/12 18:10"
+    },
+    {
+      "texto": "Mensagem pronta variante A — Freela textos comerciais R$97 para prestador local",
+      "horario": "13/12 18:10"
     },
     {
       "texto": "Próximos alvos + DM variante A — Mini identidade R$197 para salões",
@@ -45,14 +49,10 @@
     {
       "texto": "Roteiro pós-resposta Kit R$149 — objeções e fechamento Pix para beleza",
       "horario": "13/12 17:30"
-    },
-    {
-      "texto": "Proposta enviada de verdade para Studio Marilia Pontes",
-      "horario": "13/12 17:23"
     }
   ],
   "leads": 22,
   "propostas_enviadas": 21,
   "propostas_liberadas": 1,
-  "updatedAt": "2026-12-13T18:02:42.369-03:00"
+  "updatedAt": "2026-12-13T18:12:40.824-03:00"
 }
