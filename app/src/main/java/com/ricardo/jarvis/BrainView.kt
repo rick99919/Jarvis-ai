@@ -17,6 +17,9 @@ class BrainView(context: Context, attrs: AttributeSet? = null) : View(context, a
                Triple(it.first/n, it.second/n, it.third/n) }
     private var angle = 0f
     var intensity: Float = 0.6f // 0..1, sobe quando ela pesquisa
+    enum class Mode { IDLE, LISTENING, THINKING, SPEAKING }
+    var mode: Mode = Mode.IDLE
+        set(value) { field = value; intensity = when(value){ Mode.THINKING->1f; Mode.SPEAKING->0.85f; Mode.LISTENING->0.55f; Mode.IDLE->0.6f } }
 
     override fun onDraw(canvas: Canvas) {
         super.onDraw(canvas)
@@ -52,7 +55,9 @@ class BrainView(context: Context, attrs: AttributeSet? = null) : View(context, a
             canvas.drawCircle(p.first, p.second, 2f + 3f * pulse * intensity, dot)
         }
         // núcleo pulsante
-        val coreR = r * 0.16f * (1f + 0.15f * sin(t * 4).toFloat())
+        val corePulse = when(mode){ Mode.SPEAKING->0.28f; Mode.THINKING->0.22f; Mode.LISTENING->0.10f; Mode.IDLE->0.15f }
+        val coreSpeed = when(mode){ Mode.SPEAKING->9.0; Mode.THINKING->7.0; Mode.LISTENING->2.5; Mode.IDLE->4.0 }
+        val coreR = r * 0.16f * (1f + corePulse * sin(t * coreSpeed).toFloat())
         dot.alpha = 255; canvas.drawCircle(cx, cy, coreR, dot)
         gold.alpha = 220; canvas.drawCircle(cx, cy, coreR * 1.8f, gold)
         postInvalidateDelayed(33) // ~30fps
