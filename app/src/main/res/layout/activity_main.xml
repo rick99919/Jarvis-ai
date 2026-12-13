@@ -66,6 +66,44 @@
             android:gravity="center" android:layout_marginTop="5dp"
             android:layout_width="wrap_content" android:layout_height="wrap_content"/>
 
+        <!-- Cérebro: token do aparelho colado uma vez, salvo só neste celular -->
+        <TextView android:id="@+id/token_status" android:text=""
+            android:textColor="#F5D67B" android:textSize="13.5sp"
+            android:fontFamily="sans-serif-light" android:lineSpacingMultiplier="1.35"
+            android:gravity="center" android:layout_marginTop="16dp"
+            android:layout_width="match_parent" android:layout_height="wrap_content"/>
+
+        <LinearLayout android:id="@+id/token_row" android:orientation="horizontal"
+            android:gravity="center_vertical" android:layout_marginTop="10dp"
+            android:layout_width="match_parent" android:layout_height="wrap_content">
+            <EditText android:id="@+id/token_input"
+                android:hint="Cole aqui o token da Cloudflare"
+                android:background="@drawable/input_bg"
+                android:textColor="#F2F5F3" android:textColorHint="#5F7568"
+                android:textSize="14sp" android:fontFamily="sans-serif-light"
+                android:paddingStart="18dp" android:paddingEnd="18dp"
+                android:paddingTop="13dp" android:paddingBottom="13dp"
+                android:maxLines="1" android:inputType="textPassword"
+                android:importantForAutofill="no"
+                android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="wrap_content"/>
+            <Button android:id="@+id/token_save" android:text="Salvar"
+                android:background="@drawable/btn_gold"
+                android:textColor="#1A1405" android:textSize="14sp"
+                android:layout_marginStart="10dp"
+                android:paddingStart="18dp" android:paddingEnd="18dp"
+                android:layout_width="wrap_content" android:layout_height="52dp"/>
+        </LinearLayout>
+
+        <Button android:id="@+id/token_change" android:text="Trocar token"
+            android:background="@drawable/chip_bg"
+            android:textColor="#9FB3A8" android:textSize="12sp"
+            android:fontFamily="sans-serif-light"
+            android:paddingStart="14dp" android:paddingEnd="14dp"
+            android:paddingTop="6dp" android:paddingBottom="6dp"
+            android:layout_marginTop="8dp" android:visibility="gone"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+
         <!-- Conversa discreta -->
         <LinearLayout android:id="@+id/chat_history" android:orientation="vertical"
             android:layout_marginTop="30dp"

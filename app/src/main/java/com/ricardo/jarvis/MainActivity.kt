@@ -110,12 +110,13 @@ class MainActivity : AppCompatActivity() {
             }
         } catch (t: Throwable) { /* memória nunca derruba a conversa */ }
         Personality.objection(question, currentState)?.let { return it }
-        if (BrainClient.configured()) {
+        val deviceToken = deviceToken()
+        if (BrainClient.configured() && deviceToken.isNotBlank()) {
             val mems = try { memoryStore.all(20).map { it.text } } catch (t: Throwable) { emptyList() }
             val s = currentState
             val summary = if (s == null) "estado indisponível" else
                 "vida ${s.life}%, saldo R$ ${s.balance}, leads ${s.leads}, propostas enviadas ${s.propostasEnviadas}, fazendo: ${s.fazendoAgora}"
-            BrainClient.ask(question, mems, summary)?.let { return it }
+            BrainClient.ask(question, mems, summary, deviceToken)?.let { return it }
         }
         return ChatEngine.reply(question, currentState)
     }
@@ -162,7 +163,8 @@ class MainActivity : AppCompatActivity() {
         voiceAlert = findViewById(R.id.voice_alert)
         voiceLogView = findViewById(R.id.voice_log)
         try { refreshLogView() } catch (t: Throwable) { }
-        setDiag("app v1.4.0 pronto — toque na esfera pra falar")
+        try { setupTokenUi() } catch (t: Throwable) { }
+        setDiag("app v1.4.1 pronto — toque na esfera pra falar")
 
         try {
             voice = VoiceManager(this,
@@ -336,6 +338,72 @@ class MainActivity : AppCompatActivity() {
         try { WidgetUpdateWorker.schedule(this) } catch (t: Throwable) { /* widget é opcional */ }
     }
 
+    // ---- Cérebro: token do aparelho (colado uma vez, salvo só neste celular) ----
+    private fun backendPrefs() = getSharedPreferences("sexta_feira_backend", MODE_PRIVATE)
+
+    private fun deviceToken(): String = try {
+        backendPrefs().getString("device_token", "") ?: ""
+    } catch (t: Throwable) { "" }
+
+    private fun setupTokenUi() {
+        val status = findViewById<TextView?>(R.id.token_status)
+        val row = findViewById<View?>(R.id.token_row)
+        val input = findViewById<EditText?>(R.id.token_input)
+        val save = findViewById<Button?>(R.id.token_save)
+        val change = findViewById<Button?>(R.id.token_change)
+
+        fun refresh() {
+            if (deviceToken().isBlank()) {
+                status?.text = "🧠 Cérebro pronto — cole aqui o token que você criou na Cloudflare.\nÉ uma vez só: fica salvo neste celular."
+                row?.visibility = View.VISIBLE
+                change?.visibility = View.GONE
+            } else {
+                status?.text = "🧠 Cérebro conectado — token salvo neste celular."
+                row?.visibility = View.GONE
+                change?.visibility = View.VISIBLE
+            }
+        }
+        refresh()
+
+        save?.setOnClickListener {
+            try {
+                val token = input?.text?.toString()?.trim().orEmpty()
+                if (token.isBlank()) {
+                    status?.text = "🧠 Cola o token primeiro, Ricardo — o mesmo que você criou na Cloudflare."
+                    return@setOnClickListener
+                }
+                backendPrefs().edit().putString("device_token", token).apply()
+                input?.text?.clear()
+                refresh()
+                status?.text = "🧠 Token salvo — conferindo com o servidor..."
+                thread {
+                    val ok = try { BrainClient.verifyDeviceToken(token) } catch (t: Throwable) { false }
+                    runOnUiThread {
+                        try {
+                            if (isFinishing || isDestroyed) return@runOnUiThread
+                            if (ok) {
+                                status?.text = "🧠 Cérebro conectado ✓ — token aceito e salvo neste celular. Pode falar comigo."
+                                addBubble("Cérebro conectado, Ricardo ✓ Agora eu penso de verdade — pode falar comigo.", false)
+                            } else {
+                                status?.text = "🧠 Token salvo, mas o servidor não aceitou. Confere se colou igualzinho ao da Cloudflare e toca em Trocar token."
+                                change?.visibility = View.VISIBLE
+                            }
+                        } catch (t: Throwable) { }
+                    }
+                }
+            } catch (t: Throwable) { }
+        }
+
+        change?.setOnClickListener {
+            try {
+                input?.text?.clear()
+                row?.visibility = View.VISIBLE
+                change.visibility = View.GONE
+                status?.text = "🧠 Cola o novo token e toca em Salvar."
+            } catch (t: Throwable) { }
+        }
+    }
+
     private fun fmt2(v: Double): String =
         try { String.format(Locale("pt", "BR"), "%.2f", v) } catch (t: Throwable) { v.toString() }
 
@@ -443,7 +511,7 @@ class MainActivity : AppCompatActivity() {
     private fun setDiag(text: String) {
         try {
             if (text.isBlank()) return
-            voiceDiag?.text = "VOZ v1.4.0\n" + text
+            voiceDiag?.text = "VOZ v1.4.1\n" + text
             appendVoiceLog(text)
         } catch (t: Throwable) { }
     }

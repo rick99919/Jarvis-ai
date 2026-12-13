@@ -28,12 +28,24 @@ object BrainClient {
         return try { JSONObject(text) } catch (t: Throwable) { null }
     }
 
-    /** Pergunta ao cérebro; null = backend indisponível/não configurado (fallback local). */
-    fun ask(question: String, memories: List<String>, stateSummary: String): String? {
-        if (!configured()) return null
+    /**
+     * Confere se o token do aparelho (colado pelo Ricardo e salvo só neste
+     * celular) é aceito pelo backend. true = sessão emitida.
+     */
+    fun verifyDeviceToken(deviceToken: String): Boolean {
+        if (!configured() || deviceToken.isBlank()) return false
+        return try {
+            val resp = post("/v1/session", JSONObject().put("device", "jarvis-android"), deviceToken)
+            resp?.optString("token").orEmpty().isNotBlank()
+        } catch (t: Throwable) { false }
+    }
+
+    /** Pergunta ao cérebro; null = backend indisponível/sem token (fallback local). */
+    fun ask(question: String, memories: List<String>, stateSummary: String, deviceToken: String): String? {
+        if (!configured() || deviceToken.isBlank()) return null
         return try {
             // 1) token efêmero (curta duração), emitido pelo backend
-            val tokenResp = post("/v1/session", JSONObject().put("device", "jarvis-android"), Config.DEVICE_TOKEN)
+            val tokenResp = post("/v1/session", JSONObject().put("device", "jarvis-android"), deviceToken)
             val ephemeral = tokenResp?.optString("token").orEmpty()
             if (ephemeral.isBlank()) return null
             // 2) conversa com personalidade + memórias relevantes + estado real
