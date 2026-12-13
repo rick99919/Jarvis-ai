@@ -68,6 +68,57 @@ class MainActivity : AppCompatActivity() {
     private var restartRunnable: Runnable? = null
     private var watchdogRunnable: Runnable? = null
     private var askToken = 0
+    // Módulo Backend + Cérebro: memória permanente local + personalidade.
+    private val memoryStore by lazy { MemoryStore(this) }
+
+    /**
+     * Cérebro: 1) comandos de memória (lembrar/consultar/esquecer);
+     * 2) discordância fundamentada; 3) backend por API se configurado;
+     * 4) ChatEngine determinístico com estado real (comercial preservado).
+     */
+    private fun brainReply(question: String): String {
+        val q = question.trim()
+        val low = q.lowercase()
+        try {
+            when {
+                low.startsWith("lembra que ") || low.startsWith("lembre que ") ||
+                low.startsWith("guarda isso") || low.startsWith("anota que ") -> {
+                    val fact = q.substringAfter("que ", q).trim()
+                    if (fact.isNotBlank() && fact != q) {
+                        memoryStore.remember(fact)
+                        return "Guardei na minha memória permanente, Ricardo: \"$fact\". Pode fechar o app que eu lembro. Pra ver tudo, pergunta \"o que você lembra de mim?\"."
+                    }
+                }
+                low.contains("o que voce lembra") || low.contains("o que você lembra") ||
+                low.contains("suas memorias") || low.contains("suas memórias") -> {
+                    val mems = memoryStore.all(30)
+                    return if (mems.isEmpty())
+                        "Ainda não tenho memórias guardadas, Ricardo. Me fala \"lembra que...\" que eu guardo pra sempre neste celular."
+                    else "Tenho ${memoryStore.count()} memória(s) guardada(s):\n" +
+                        mems.joinToString("\n") { "• " + it.text }
+                }
+                low.startsWith("esquece ") || low.startsWith("esqueca ") || low.startsWith("apaga a memoria") -> {
+                    if (low.contains("tudo") || low.contains("todas")) {
+                        val n = memoryStore.forgetAll()
+                        return "Apaguei todas as $n memória(s), Ricardo. Começando do zero nessa parte."
+                    }
+                    val term = q.substringAfter(" ").trim()
+                    val n = if (term.isBlank()) 0 else memoryStore.forget(term)
+                    return if (n > 0) "Esqueci $n memória(s) sobre \"$term\", Ricardo."
+                           else "Não achei memória sobre \"$term\" pra esquecer, Ricardo."
+                }
+            }
+        } catch (t: Throwable) { /* memória nunca derruba a conversa */ }
+        Personality.objection(question, currentState)?.let { return it }
+        if (BrainClient.configured()) {
+            val mems = try { memoryStore.all(20).map { it.text } } catch (t: Throwable) { emptyList() }
+            val s = currentState
+            val summary = if (s == null) "estado indisponível" else
+                "vida ${s.life}%, saldo R$ ${s.balance}, leads ${s.leads}, propostas enviadas ${s.propostasEnviadas}, fazendo: ${s.fazendoAgora}"
+            BrainClient.ask(question, mems, summary)?.let { return it }
+        }
+        return ChatEngine.reply(question, currentState)
+    }
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -111,7 +162,7 @@ class MainActivity : AppCompatActivity() {
         voiceAlert = findViewById(R.id.voice_alert)
         voiceLogView = findViewById(R.id.voice_log)
         try { refreshLogView() } catch (t: Throwable) { }
-        setDiag("app v1.3.5 pronto — toque na esfera pra falar")
+        setDiag("app v1.4.0 pronto — toque na esfera pra falar")
 
         try {
             voice = VoiceManager(this,
@@ -332,7 +383,7 @@ class MainActivity : AppCompatActivity() {
             val answer = try {
                 val fresh = try { JarvisRepository.fetch() } catch (t: Throwable) { null }
                 if (fresh != null) currentState = fresh
-                ChatEngine.reply(question, currentState)
+                brainReply(question)
             } catch (t: Throwable) {
                 "Ricardo, tive uma falha aqui e não vou inventar resposta. Tenta de novo em instantes."
             }
@@ -392,7 +443,7 @@ class MainActivity : AppCompatActivity() {
     private fun setDiag(text: String) {
         try {
             if (text.isBlank()) return
-            voiceDiag?.text = "VOZ v1.3.5\n" + text
+            voiceDiag?.text = "VOZ v1.4.0\n" + text
             appendVoiceLog(text)
         } catch (t: Throwable) { }
     }
