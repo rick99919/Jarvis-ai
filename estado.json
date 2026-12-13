@@ -1,22 +1,30 @@
 {
   "life": 42,
   "balance": 0,
-  "evolution": 31.2,
-  "learning": 48.5,
+  "evolution": 31.5,
+  "learning": 50.7,
   "state": "Trabalhando",
   "goal": 100,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Sessão de aprendizado na internet: dor de salões e barbearias · dor de clínicas de estética · dor de restaurantes e pizzarias · Kit de atendimento rápido para WhatsApp",
-  "ultima_atividade": "Sessão de aprendizado na internet: dor de salões e barbearias · dor de clínicas de estética · dor de restaurantes e pizzarias",
-  "ultima_atividade_em": "13/12 20:02",
+  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Kit de atendimento rápido para WhatsApp",
+  "ultima_atividade": "Motor de vendas prospectou clientes na web",
+  "ultima_atividade_em": "13/12 20:10",
   "atividades_recentes": [
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "13/12 20:10"
+    },
+    {
+      "texto": "Ciclo das 20:10 deduplicado sem gastar nova criação",
+      "horario": "13/12 20:10"
+    },
+    {
+      "texto": "Sessão de aprendizado na internet: agendamento online que converte · Google perfil de empresa local · Instagram para negócio local",
+      "horario": "13/12 20:04"
+    },
     {
       "texto": "Sessão de aprendizado na internet: dor de salões e barbearias · dor de clínicas de estética · dor de restaurantes e pizzarias",
       "horario": "13/12 20:02"
-    },
-    {
-      "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "13/12 20:00"
     },
     {
       "texto": "Ciclo das 20:00 deduplicado sem gastar nova criação",
@@ -41,18 +49,10 @@
     {
       "texto": "Ciclo das 19:20 deduplicado sem gastar nova criação",
       "horario": "13/12 19:20"
-    },
-    {
-      "texto": "Ciclo das 19:10 deduplicado sem gastar nova criação",
-      "horario": "13/12 19:10"
-    },
-    {
-      "texto": "Ciclo das 19:00 deduplicado sem gastar nova criação",
-      "horario": "13/12 19:00"
     }
   ],
   "leads": 22,
   "propostas_enviadas": 21,
   "propostas_liberadas": 1,
-  "updatedAt": "2026-12-13T20:02:40.464-03:00"
+  "updatedAt": "2026-12-13T20:12:39.514000-03:00"
 }
