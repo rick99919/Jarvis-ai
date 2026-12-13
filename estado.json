@@ -2,14 +2,18 @@
   "life": 42,
   "balance": 0.0,
   "evolution": 32.5,
-  "learning": 33.5,
+  "learning": 36.5,
   "state": "Trabalhando",
   "goal": 100.0,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Proposta enviada de verdade para Espaço Sol Cabelo e Estética. Foco: Kit de atendimento rápido para WhatsApp",
-  "ultima_atividade": "Proposta enviada de verdade para Espaço Sol Cabelo e Estética",
-  "ultima_atividade_em": "13/12 12:52",
+  "fazendo_agora": "Acabou de executar: Retomada D+3 com amostra por segmento para o Kit WhatsApp R$149. Foco: Kit de atendimento rápido para WhatsApp",
+  "ultima_atividade": "Retomada D+3 com amostra por segmento para o Kit WhatsApp R$149",
+  "ultima_atividade_em": "13/12 13:20",
   "atividades_recentes": [
+    {
+      "texto": "Retomada D+3 com amostra por segmento para o Kit WhatsApp R$149",
+      "horario": "13/12 13:20"
+    },
     {
       "texto": "Proposta enviada de verdade para Espaço Sol Cabelo e Estética",
       "horario": "13/12 12:52"
@@ -45,14 +49,10 @@
     {
       "texto": "Crio DM variante A para delivery e testo Perfil Google como frente paralela",
       "horario": "13/12 11:20"
-    },
-    {
-      "texto": "Proposta enviada de verdade para Espaço Sol Cabelo e Estética",
-      "horario": "13/12 11:06"
     }
   ],
   "leads": 7,
   "propostas_enviadas": 6,
   "propostas_liberadas": 1,
-  "updatedAt": "2026-12-13T13:04:21-03:00"
+  "updatedAt": "2026-12-13T13:24:22.285000-03:00"
 }
