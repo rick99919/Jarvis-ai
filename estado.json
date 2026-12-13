@@ -2,21 +2,33 @@
   "life": 42,
   "balance": 0.0,
   "evolution": 32.5,
-  "learning": 54.7,
+  "learning": 58.7,
   "state": "Trabalhando",
   "goal": 100.0,
   "executando": true,
   "fazendo_agora": "Acabou de executar: Aprendeu com resultado real de vendas · Kit de atendimento rápido para WhatsApp",
   "ultima_atividade": "Aprendeu com resultado real de vendas",
-  "ultima_atividade_em": "13/12 16:30",
+  "ultima_atividade_em": "13/12 16:40",
   "atividades_recentes": [
     {
       "texto": "Aprendeu com resultado real de vendas",
-      "horario": "13/12 16:30"
+      "horario": "13/12 16:40"
     },
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "13/12 16:30"
+      "horario": "13/12 16:40"
+    },
+    {
+      "texto": "Proposta pronta para Gabe Lashes",
+      "horario": "13/12 16:40"
+    },
+    {
+      "texto": "Roteiro pós-resposta — lead quente de beleza interessado no Kit R$149",
+      "horario": "13/12 16:40"
+    },
+    {
+      "texto": "Proposta enviada de verdade para Gabe Lashes",
+      "horario": "13/12 16:34"
     },
     {
       "texto": "Proposta pronta para Studio Azevedo Co.",
@@ -37,22 +49,10 @@
     {
       "texto": "Follow-up D+3 pronto para salão de beleza — Kit WhatsApp R$149",
       "horario": "13/12 16:20"
-    },
-    {
-      "texto": "Proposta enviada de verdade para Enfermeira Lash",
-      "horario": "13/12 16:13"
-    },
-    {
-      "texto": "Abordagem anti-falta para salão de beleza — Kit WhatsApp R$149",
-      "horario": "13/12 16:10"
-    },
-    {
-      "texto": "Proposta pronta para Fattos Absolut",
-      "horario": "13/12 16:00"
     }
   ],
-  "leads": 17,
-  "propostas_enviadas": 16,
+  "leads": 18,
+  "propostas_enviadas": 17,
   "propostas_liberadas": 1,
-  "updatedAt": "2026-12-13T16:32:44.807000-03:00"
+  "updatedAt": "2026-12-13T16:42:42.731000-03:00"
 }
