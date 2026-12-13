@@ -2,21 +2,29 @@
   "life": 42,
   "balance": 0.0,
   "evolution": 32.5,
-  "learning": 65.3,
+  "learning": 66,
   "state": "Trabalhando",
   "goal": 100.0,
   "executando": true,
   "fazendo_agora": "Acabou de executar: Aprendeu com resultado real de vendas · Kit de atendimento rápido para WhatsApp",
   "ultima_atividade": "Aprendeu com resultado real de vendas",
-  "ultima_atividade_em": "13/12 17:30",
+  "ultima_atividade_em": "13/12 17:40",
   "atividades_recentes": [
     {
       "texto": "Aprendeu com resultado real de vendas",
-      "horario": "13/12 17:30"
+      "horario": "13/12 17:40"
     },
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "13/12 17:30"
+      "horario": "13/12 17:40"
+    },
+    {
+      "texto": "Proposta pronta para Studio TS Beauty - Cílios Guarulhos",
+      "horario": "13/12 17:40"
+    },
+    {
+      "texto": "Mensagem pós-resposta Kit R$149 — designer de sobrancelhas quente (variante B)",
+      "horario": "13/12 17:40"
     },
     {
       "texto": "Proposta pronta para Studio Marilia Pontes",
@@ -41,18 +49,10 @@
     {
       "texto": "Proposta enviada de verdade para Nati Lash | Cílios Guarulhos",
       "horario": "13/12 17:13"
-    },
-    {
-      "texto": "Abordagem Perfil Google R$197 — barbearia (variante B)",
-      "horario": "13/12 17:10"
-    },
-    {
-      "texto": "Proposta pronta para Studio do Prado",
-      "horario": "13/12 17:00"
     }
   ],
-  "leads": 21,
+  "leads": 22,
   "propostas_enviadas": 21,
-  "propostas_liberadas": 0,
-  "updatedAt": "2026-12-13T17:32:40.191-03:00"
+  "propostas_liberadas": 1,
+  "updatedAt": "2026-12-13T17:42:40.268-03:00"
 }
