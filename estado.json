@@ -2,21 +2,33 @@
   "life": 42,
   "balance": 0.0,
   "evolution": 32.5,
-  "learning": 64,
+  "learning": 64.7,
   "state": "Trabalhando",
   "goal": 100.0,
   "executando": true,
   "fazendo_agora": "Acabou de executar: Aprendeu com resultado real de vendas · Kit de atendimento rápido para WhatsApp",
   "ultima_atividade": "Aprendeu com resultado real de vendas",
-  "ultima_atividade_em": "13/12 17:10",
+  "ultima_atividade_em": "13/12 17:20",
   "atividades_recentes": [
     {
       "texto": "Aprendeu com resultado real de vendas",
-      "horario": "13/12 17:10"
+      "horario": "13/12 17:20"
     },
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "13/12 17:10"
+      "horario": "13/12 17:20"
+    },
+    {
+      "texto": "Proposta pronta para Nati Lash | Cílios Guarulhos",
+      "horario": "13/12 17:20"
+    },
+    {
+      "texto": "Follow-up D+1 Perfil Google R$197 — salão de beleza sem resposta",
+      "horario": "13/12 17:20"
+    },
+    {
+      "texto": "Proposta enviada de verdade para Nati Lash | Cílios Guarulhos",
+      "horario": "13/12 17:13"
     },
     {
       "texto": "Abordagem Perfil Google R$197 — barbearia (variante B)",
@@ -37,22 +49,10 @@
     {
       "texto": "Aprendeu com resultado real de vendas",
       "horario": "13/12 16:50"
-    },
-    {
-      "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "13/12 16:50"
-    },
-    {
-      "texto": "Pesquisa agentes de IA sem novo experimento; plano Perfil Google R$197 pronto para testar",
-      "horario": "13/12 16:50"
-    },
-    {
-      "texto": "Proposta enviada de verdade para Fattos Absolut",
-      "horario": "13/12 16:43"
     }
   ],
-  "leads": 19,
-  "propostas_enviadas": 19,
+  "leads": 20,
+  "propostas_enviadas": 20,
   "propostas_liberadas": 0,
-  "updatedAt": "2026-12-13T17:12:42.790-03:00"
+  "updatedAt": "2026-12-13T17:22:41.552-03:00"
 }
