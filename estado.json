@@ -1,58 +1,58 @@
 {
-  "life": 42,
-  "balance": 0,
-  "evolution": 31.5,
-  "learning": 50.9,
-  "state": "Trabalhando",
-  "goal": 100,
-  "executando": true,
-  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Kit de atendimento rápido para WhatsApp",
-  "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "13/12 20:20",
   "atividades_recentes": [
     {
-      "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "13/12 20:20"
+      "horario": "13/12 20:30",
+      "texto": "Motor de vendas prospectou clientes na web"
     },
     {
-      "texto": "Ciclo das 20:20 deduplicado sem gastar nova criação",
-      "horario": "13/12 20:20"
+      "horario": "13/12 20:30",
+      "texto": "Ciclo das 20:30 deduplicado sem gastar nova criação"
     },
     {
-      "texto": "Ciclo das 20:10 deduplicado sem gastar nova criação",
-      "horario": "13/12 20:10"
+      "horario": "13/12 20:24",
+      "texto": "Sessão de aprendizado na internet: reativação de cliente sumido · venda consultiva descoberta · negociação sem baixar preço"
     },
     {
-      "texto": "Sessão de aprendizado na internet: agendamento online que converte · Google perfil de empresa local · Instagram para negócio local",
-      "horario": "13/12 20:04"
+      "horario": "13/12 20:20",
+      "texto": "Ciclo das 20:20 deduplicado sem gastar nova criação"
     },
     {
-      "texto": "Sessão de aprendizado na internet: dor de salões e barbearias · dor de clínicas de estética · dor de restaurantes e pizzarias",
-      "horario": "13/12 20:02"
+      "horario": "13/12 20:10",
+      "texto": "Ciclo das 20:10 deduplicado sem gastar nova criação"
     },
     {
-      "texto": "Ciclo das 20:00 deduplicado sem gastar nova criação",
-      "horario": "13/12 20:00"
+      "horario": "13/12 20:04",
+      "texto": "Sessão de aprendizado na internet: agendamento online que converte · Google perfil de empresa local · Instagram para negócio local"
     },
     {
-      "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "13/12 19:50"
+      "horario": "13/12 20:02",
+      "texto": "Sessão de aprendizado na internet: dor de salões e barbearias · dor de clínicas de estética · dor de restaurantes e pizzarias"
     },
     {
-      "texto": "Pesquisa automação WhatsApp para beleza e roteiro de qualificação pós-resposta para studio de cílios",
-      "horario": "13/12 19:50"
+      "horario": "13/12 20:00",
+      "texto": "Ciclo das 20:00 deduplicado sem gastar nova criação"
     },
     {
-      "texto": "Ciclo das 19:40 deduplicado sem gastar nova criação",
-      "horario": "13/12 19:40"
+      "horario": "13/12 19:50",
+      "texto": "Motor de vendas prospectou clientes na web"
     },
     {
-      "texto": "Ciclo das 19:30 deduplicado sem gastar nova criação",
-      "horario": "13/12 19:30"
+      "horario": "13/12 19:50",
+      "texto": "Pesquisa automação WhatsApp para beleza e roteiro de qualificação pós-resposta para studio de cílios"
     }
   ],
+  "balance": 0,
+  "evolution": 31.7,
+  "executando": true,
+  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Kit de atendimento rápido para WhatsApp",
+  "goal": 100,
   "leads": 22,
+  "learning": 56.2,
+  "life": 42,
   "propostas_enviadas": 21,
   "propostas_liberadas": 1,
-  "updatedAt": "2026-12-13T20:22:42.018000-03:00"
+  "state": "Trabalhando",
+  "ultima_atividade": "Motor de vendas prospectou clientes na web",
+  "ultima_atividade_em": "13/12 20:30",
+  "updatedAt": "2026-12-13T20:32:40.732000-03:00"
 }
