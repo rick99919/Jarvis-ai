@@ -40,7 +40,7 @@ class MainActivity : AppCompatActivity() {
 
         loadHistory()
         brain.setOnClickListener {
-            setBrainMode(BrainView.Mode.LISTENING, "● Ouvindo você... escreva sua pergunta abaixo")
+            setBrainMode(BrainView.Mode.LISTENING, "ouvindo você...")
             chatInput.requestFocus()
         }
         findViewById<Button>(R.id.chat_send).setOnClickListener { sendChat() }
@@ -53,22 +53,22 @@ class MainActivity : AppCompatActivity() {
             runOnUiThread {
                 currentState = s
                 if (s == null) {
-                    status.text = "Sem conexão com o servidor do Jarvis"
-                    metrics.text = "Verifique sua internet e reabra o app"
-                    reportStatus.text = "● Sem conexão"
+                    status.text = "sem conexão"
+                    metrics.text = "verifique sua internet e reabra o app"
+                    reportStatus.text = "● sem conexão"
                     reportStatus.setTextColor(Color.rgb(255, 82, 82))
                     reportNow.text = "Não consegui ler o relatório dela agora."
                     reportList.text = ""
                     brain.intensity = 0.3f
                 } else {
-                    status.text = "${s.state} • Vida ${s.life}%"
-                    metrics.text = "Saldo R$ %.2f\nEvolução %.1f%% • Aprendizado %.1f%%"
-                        .format(s.balance, s.evolution, s.learning)
+                    status.text = s.state.lowercase()
+                    metrics.text = "vida ${s.life}%  ·  saldo R$ %.2f  ·  evolução %.1f%%"
+                        .format(s.balance, s.evolution)
                     if (s.executando) {
-                        reportStatus.text = "● EXECUTANDO — ela está trabalhando"
-                        reportStatus.setTextColor(Color.rgb(0, 230, 118))
+                        reportStatus.text = "● executando"
+                        reportStatus.setTextColor(Color.rgb(126, 148, 136))
                     } else {
-                        reportStatus.text = "● PARADA — operações pausadas"
+                        reportStatus.text = "● parada"
                         reportStatus.setTextColor(Color.rgb(255, 82, 82))
                     }
                     val agora = StringBuilder()
@@ -113,18 +113,18 @@ class MainActivity : AppCompatActivity() {
     private fun ask(question: String) {
         addBubble(question, true)
         saveMessage(question, true)
-        setBrainMode(BrainView.Mode.THINKING, "● Pensando...")
+        setBrainMode(BrainView.Mode.THINKING, "pensando...")
         thread {
             val fresh = JarvisRepository.fetch()
             if (fresh != null) currentState = fresh
             val answer = ChatEngine.reply(question, currentState)
             runOnUiThread {
                 handler.postDelayed({
-                    setBrainMode(BrainView.Mode.SPEAKING, "● Falando...")
+                    setBrainMode(BrainView.Mode.SPEAKING, "falando...")
                     addBubble(answer, false)
                     saveMessage(answer, false)
                     handler.postDelayed({
-                        setBrainMode(BrainView.Mode.LISTENING, "● Ouvindo você... escreva sua pergunta abaixo")
+                        setBrainMode(BrainView.Mode.LISTENING, "ouvindo você...")
                     }, 1800)
                 }, 700)
             }
@@ -132,17 +132,23 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun addBubble(text: String, fromUser: Boolean) {
+        val density = resources.displayMetrics.density
+        fun dp(v: Int) = (v * density).toInt()
         val bubble = TextView(this).apply {
-            this.text = if (fromUser) "Você: $text" else "Ela: $text"
+            this.text = text
             textSize = 15f
-            setTextColor(if (fromUser) Color.WHITE else Color.rgb(255, 213, 79))
-            setBackgroundColor(if (fromUser) Color.rgb(18, 36, 26) else Color.rgb(36, 28, 8))
-            setPadding(24, 16, 24, 16)
-            gravity = if (fromUser) Gravity.END else Gravity.START
+            typeface = android.graphics.Typeface.create("sans-serif-light", android.graphics.Typeface.NORMAL)
+            setLineSpacing(0f, 1.35f)
+            setTextColor(if (fromUser) Color.rgb(234, 242, 237) else Color.rgb(245, 230, 196))
+            setBackgroundResource(if (fromUser) R.drawable.bubble_user else R.drawable.bubble_her)
+            setPadding(dp(18), dp(13), dp(18), dp(13))
+            maxWidth = (resources.displayMetrics.widthPixels * 0.78).toInt()
         }
         val params = LinearLayout.LayoutParams(
-            LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT)
-        params.topMargin = 10
+            LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.WRAP_CONTENT)
+        params.topMargin = dp(10)
+        params.gravity = if (fromUser) Gravity.END else Gravity.START
+        if (fromUser) params.marginStart = dp(48) else params.marginEnd = dp(48)
         bubble.layoutParams = params
         chatHistory.addView(bubble)
         rootScroll.post { rootScroll.fullScroll(ScrollView.FOCUS_DOWN) }
