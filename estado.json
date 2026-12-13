@@ -1,15 +1,19 @@
 {
   "life": 42,
-  "balance": 0.0,
-  "evolution": 20,
-  "learning": 20.5,
+  "balance": 0,
+  "evolution": 22.5,
+  "learning": 24,
   "state": "Trabalhando",
   "goal": 100,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Proposta para Pizzaria Bom Paladar LIBERADA para envio no canal autorizado. Ainda não foi enviada nem conta como proposta enviada: depois de enviar de verdade, use \"Marcar como enviada de verdade\". Foco: Kit de atendimento rápido para WhatsApp",
-  "ultima_atividade": "Proposta para Pizzaria Bom Paladar LIBERADA para envio no canal autorizado. Ainda não foi enviada nem conta como proposta enviada: depois de enviar de verdade, use \"Marcar como enviada de verdade\".",
-  "ultima_atividade_em": "13/12 04:58",
+  "fazendo_agora": "Acabou de executar: Sequência de fechamento do Kit WhatsApp R$149 para pedir o Pix de entrada Foco: Kit de atendimento rápido para WhatsApp",
+  "ultima_atividade": "Sequência de fechamento do Kit WhatsApp R$149 para pedir o Pix de entrada",
+  "ultima_atividade_em": "13/12 05:57",
   "atividades_recentes": [
+    {
+      "texto": "Sequência de fechamento do Kit WhatsApp R$149 para pedir o Pix de entrada",
+      "horario": "13/12 05:57"
+    },
     {
       "texto": "Proposta para Pizzaria Bom Paladar LIBERADA para envio no canal autorizado. Ainda não foi enviada nem conta como proposta enviada: depois de enviar de verdade, use \"Marcar como enviada de verdade\".",
       "horario": "13/12 04:58"
@@ -45,13 +49,9 @@
     {
       "texto": "Roteiro de objeções pronto para o Kit WhatsApp R$149",
       "horario": "13/12 03:57"
-    },
-    {
-      "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "13/12 02:58"
     }
   ],
-  "updatedAt": "2026-12-13T05:02:10-03:00",
+  "updatedAt": "2026-12-13T06:02:10-03:00",
   "leads": 7,
   "propostas_enviadas": 1,
   "propostas_liberadas": 2
