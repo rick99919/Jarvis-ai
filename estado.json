@@ -2,17 +2,21 @@
   "life": 42,
   "balance": 0,
   "evolution": 27.8,
-  "learning": 52.6,
+  "learning": 52.9,
   "state": "Trabalhando",
   "goal": 100,
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Kit de atendimento rápido para WhatsApp",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "13/12 19:00",
+  "ultima_atividade_em": "13/12 19:10",
   "atividades_recentes": [
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "13/12 19:00"
+      "horario": "13/12 19:10"
+    },
+    {
+      "texto": "Ciclo das 19:10 deduplicado sem gastar nova criação",
+      "horario": "13/12 19:10"
     },
     {
       "texto": "Ciclo das 19:00 deduplicado sem gastar nova criação",
@@ -45,14 +49,10 @@
     {
       "texto": "Mensagem pronta variante A — Freela textos comerciais R$97 para prestador local",
       "horario": "13/12 18:10"
-    },
-    {
-      "texto": "Próximos alvos + DM variante A — Mini identidade R$197 para salões",
-      "horario": "13/12 18:00"
     }
   ],
   "leads": 22,
   "propostas_enviadas": 21,
   "propostas_liberadas": 1,
-  "updatedAt": "2026-12-13T19:02:42.481-03:00"
+  "updatedAt": "2026-12-13T19:12:41.188-03:00"
 }
