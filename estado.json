@@ -2,17 +2,29 @@
   "life": 42,
   "balance": 0.0,
   "evolution": 32.5,
-  "learning": 38,
+  "learning": 38.5,
   "state": "Trabalhando",
   "goal": 100.0,
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Kit de atendimento rápido para WhatsApp",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "13/12 15:30",
+  "ultima_atividade_em": "13/12 15:40",
   "atividades_recentes": [
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "13/12 15:30"
+      "horario": "13/12 15:40"
+    },
+    {
+      "texto": "Proposta pronta para Studio Cleo Moreira",
+      "horario": "13/12 15:40"
+    },
+    {
+      "texto": "DM variante B para prestador de serviço — Kit WhatsApp R$149",
+      "horario": "13/12 15:40"
+    },
+    {
+      "texto": "Proposta enviada de verdade para Studio Cleo Moreira",
+      "horario": "13/12 15:33"
     },
     {
       "texto": "Negociação pronta: objeções e fechamento Pix do Kit R$149",
@@ -37,22 +49,10 @@
     {
       "texto": "Proposta enviada de verdade para Espaço Sempre Bella",
       "horario": "13/12 15:29"
-    },
-    {
-      "texto": "Proposta enviada de verdade para Baianos do Corte",
-      "horario": "13/12 15:29"
-    },
-    {
-      "texto": "Proposta enviada de verdade para Béllus",
-      "horario": "13/12 15:29"
-    },
-    {
-      "texto": "Criei DM variante B para loja nova e mantive newsletter/micro-serviço em acompanhamento",
-      "horario": "13/12 15:20"
     }
   ],
-  "leads": 13,
-  "propostas_enviadas": 13,
+  "leads": 14,
+  "propostas_enviadas": 14,
   "propostas_liberadas": 0,
-  "updatedAt": "2026-12-13T15:32:39.951000-03:00"
+  "updatedAt": "2026-12-13T15:42:42.940000-03:00"
 }
