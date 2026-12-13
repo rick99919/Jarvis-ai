@@ -2,14 +2,18 @@
   "life": 42,
   "balance": 0.0,
   "evolution": 32.5,
-  "learning": 33,
+  "learning": 33.5,
   "state": "Trabalhando",
   "goal": 100.0,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Kit de atendimento rápido para WhatsApp",
-  "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "13/12 11:52",
+  "fazendo_agora": "Acabou de executar: Retomada D+1 do Kit WhatsApp para delivery sem resposta. Foco: Kit de atendimento rápido para WhatsApp",
+  "ultima_atividade": "Retomada D+1 do Kit WhatsApp para delivery sem resposta",
+  "ultima_atividade_em": "13/12 12:20",
   "atividades_recentes": [
+    {
+      "texto": "Retomada D+1 do Kit WhatsApp para delivery sem resposta",
+      "horario": "13/12 12:20"
+    },
     {
       "texto": "Motor de vendas prospectou clientes na web",
       "horario": "13/12 11:52"
@@ -45,14 +49,10 @@
     {
       "texto": "Qualificação na DM em 2 minutos para gerar a primeira conversa do Kit R$149",
       "horario": "13/12 08:20"
-    },
-    {
-      "texto": "Demonstração por segmento para testar variante B do Kit WhatsApp",
-      "horario": "13/12 07:20"
     }
   ],
   "leads": 7,
   "propostas_enviadas": 5,
   "propostas_liberadas": 2,
-  "updatedAt": "2026-12-13T12:04:22-03:00"
+  "updatedAt": "2026-12-13T12:24:20-03:00"
 }
