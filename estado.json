@@ -6,10 +6,30 @@
   "state": "Trabalhando",
   "goal": 100.0,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Retomada D+1 do Kit WhatsApp para delivery sem resposta. Foco: Kit de atendimento rápido para WhatsApp",
-  "ultima_atividade": "Retomada D+1 do Kit WhatsApp para delivery sem resposta",
-  "ultima_atividade_em": "13/12 12:20",
+  "fazendo_agora": "Acabou de executar: Proposta enviada de verdade para Espaço Sol Cabelo e Estética. Foco: Kit de atendimento rápido para WhatsApp",
+  "ultima_atividade": "Proposta enviada de verdade para Espaço Sol Cabelo e Estética",
+  "ultima_atividade_em": "13/12 12:52",
   "atividades_recentes": [
+    {
+      "texto": "Proposta enviada de verdade para Espaço Sol Cabelo e Estética",
+      "horario": "13/12 12:52"
+    },
+    {
+      "texto": "Proposta enviada de verdade para Espaco Bendita Beleza - Dedo de Moca",
+      "horario": "13/12 12:52"
+    },
+    {
+      "texto": "Proposta enviada de verdade para Taymara Santos | Designer de Sobrancelhas & Micropigmentação",
+      "horario": "13/12 12:52"
+    },
+    {
+      "texto": "Proposta enviada de verdade para Studio Paloma Mariana",
+      "horario": "13/12 12:52"
+    },
+    {
+      "texto": "Proposta enviada de verdade para Pizzaria Bom Paladar",
+      "horario": "13/12 12:52"
+    },
     {
       "texto": "Retomada D+1 do Kit WhatsApp para delivery sem resposta",
       "horario": "13/12 12:20"
@@ -29,30 +49,10 @@
     {
       "texto": "Proposta enviada de verdade para Espaço Sol Cabelo e Estética",
       "horario": "13/12 11:06"
-    },
-    {
-      "texto": "Proposta enviada de verdade para Espaco Bendita Beleza - Dedo de Moca",
-      "horario": "13/12 10:42"
-    },
-    {
-      "texto": "Proposta enviada de verdade para Studio Paloma Mariana",
-      "horario": "13/12 10:42"
-    },
-    {
-      "texto": "Criei amostra com 3 respostas reais do Kit WhatsApp para gerar conversa na DM",
-      "horario": "13/12 10:20"
-    },
-    {
-      "texto": "Mensagem variante B para salões: mostrar o Kit WhatsApp em ação",
-      "horario": "13/12 09:20"
-    },
-    {
-      "texto": "Qualificação na DM em 2 minutos para gerar a primeira conversa do Kit R$149",
-      "horario": "13/12 08:20"
     }
   ],
   "leads": 7,
-  "propostas_enviadas": 5,
-  "propostas_liberadas": 2,
-  "updatedAt": "2026-12-13T12:24:20-03:00"
+  "propostas_enviadas": 6,
+  "propostas_liberadas": 1,
+  "updatedAt": "2026-12-13T13:04:21-03:00"
 }
