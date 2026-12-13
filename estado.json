@@ -1,15 +1,23 @@
 {
   "life": 42,
-  "balance": 0,
-  "evolution": 23.8,
-  "learning": 25,
-  "state": "Ativo",
-  "goal": 100,
+  "balance": 0.0,
+  "evolution": 32.5,
+  "learning": 30.5,
+  "state": "Trabalhando",
+  "goal": 100.0,
   "executando": true,
-  "fazendo_agora": "Monitorando e pronto: próxima ação automática às 07:00 (ele age a cada hora, 24h por dia). Foco: Kit de atendimento rápido para WhatsApp",
-  "ultima_atividade": "Sequência de fechamento do Kit WhatsApp R$149 para pedir o Pix de entrada",
-  "ultima_atividade_em": "13/12 05:57",
+  "fazendo_agora": "Acabou de executar: Ela ficou mais inteligente em vendas: versão v1.2. Foco: Kit de atendimento rápido para WhatsApp",
+  "ultima_atividade": "Ela ficou mais inteligente em vendas: versão v1.2",
+  "ultima_atividade_em": "13/12 06:58",
   "atividades_recentes": [
+    {
+      "texto": "Ela ficou mais inteligente em vendas: versão v1.2",
+      "horario": "13/12 06:58"
+    },
+    {
+      "texto": "Post vitrine das 12h no Instagram para gerar conversas qualificadas do Kit R$149",
+      "horario": "13/12 06:58"
+    },
     {
       "texto": "Sequência de fechamento do Kit WhatsApp R$149 para pedir o Pix de entrada",
       "horario": "13/12 05:57"
@@ -41,17 +49,9 @@
     {
       "texto": "Proposta pronta para Béllus",
       "horario": "13/12 03:58"
-    },
-    {
-      "texto": "Proposta pronta para Pizzaria Bom Paladar",
-      "horario": "13/12 03:58"
-    },
-    {
-      "texto": "Roteiro de objeções pronto para o Kit WhatsApp R$149",
-      "horario": "13/12 03:57"
     }
   ],
-  "updatedAt": "2026-12-13T06:44:20-03:00",
+  "updatedAt": "2026-12-13T07:04:20-03:00",
   "leads": 7,
   "propostas_enviadas": 1,
   "propostas_liberadas": 2
