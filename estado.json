@@ -1,12 +1,12 @@
 {
   "life": 42,
   "balance": 0,
-  "evolution": 22.5,
-  "learning": 24,
-  "state": "Trabalhando",
+  "evolution": 23.8,
+  "learning": 25,
+  "state": "Ativo",
   "goal": 100,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Sequência de fechamento do Kit WhatsApp R$149 para pedir o Pix de entrada Foco: Kit de atendimento rápido para WhatsApp",
+  "fazendo_agora": "Monitorando e pronto: próxima ação automática às 07:00 (ele age a cada hora, 24h por dia). Foco: Kit de atendimento rápido para WhatsApp",
   "ultima_atividade": "Sequência de fechamento do Kit WhatsApp R$149 para pedir o Pix de entrada",
   "ultima_atividade_em": "13/12 05:57",
   "atividades_recentes": [
@@ -51,7 +51,7 @@
       "horario": "13/12 03:57"
     }
   ],
-  "updatedAt": "2026-12-13T06:02:10-03:00",
+  "updatedAt": "2026-12-13T06:44:20-03:00",
   "leads": 7,
   "propostas_enviadas": 1,
   "propostas_liberadas": 2
