@@ -1,5 +1,7 @@
 package com.ricardo.jarvis
 
+import android.Manifest
+import android.content.pm.PackageManager
 import android.graphics.Color
 import android.os.Bundle
 import android.os.Handler
@@ -34,6 +36,7 @@ class MainActivity : AppCompatActivity() {
     private var chatInput: EditText? = null
     private var rootScroll: ScrollView? = null
     private val handler = Handler(Looper.getMainLooper())
+    private var voice: VoiceManager? = null
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -73,12 +76,30 @@ class MainActivity : AppCompatActivity() {
         chatInput = findViewById(R.id.chat_input)
         rootScroll = findViewById(R.id.root_scroll)
 
+        try {
+            voice = VoiceManager(this,
+                onSpeechStart = { setBrainMode(BrainView.Mode.SPEAKING, "falando...") },
+                onSpeechDone = { setBrainMode(BrainView.Mode.LISTENING, "toque na esfera para falar comigo") },
+                onHeard = { heard -> try { ask(heard) } catch (t: Throwable) { } },
+                onListenError = { msg ->
+                    try {
+                        setBrainMode(BrainView.Mode.LISTENING, "toque na esfera para falar comigo")
+                        addBubble(msg, false)
+                    } catch (t: Throwable) { }
+                })
+        } catch (t: Throwable) { voice = null }
         try { loadHistory() } catch (t: Throwable) { }
         try {
             brain?.setOnClickListener {
                 try {
-                    setBrainMode(BrainView.Mode.LISTENING, "ouvindo você...")
-                    chatInput?.requestFocus()
+                    setBrainMode(BrainView.Mode.LISTENING, "ouvindo você... pode falar")
+                    startListening()
+                } catch (t: Throwable) { }
+            }
+            findViewById<Button?>(R.id.chat_mic)?.setOnClickListener {
+                try {
+                    setBrainMode(BrainView.Mode.LISTENING, "ouvindo você... pode falar")
+                    startListening()
                 } catch (t: Throwable) { }
             }
             findViewById<Button?>(R.id.chat_send)?.setOnClickListener { safeSend() }
@@ -187,14 +208,47 @@ class MainActivity : AppCompatActivity() {
                             setBrainMode(BrainView.Mode.SPEAKING, "falando...")
                             addBubble(answer, false)
                             saveMessage(answer, false)
+                            try { voice?.speak(answer) } catch (t: Throwable) { }
                             handler.postDelayed({
-                                setBrainMode(BrainView.Mode.LISTENING, "ouvindo você...")
-                            }, 1800)
+                                setBrainMode(BrainView.Mode.LISTENING, "toque na esfera para falar comigo")
+                            }, 6000)
                         } catch (t: Throwable) { }
                     }, 700)
                 } catch (t: Throwable) { }
             }
         }
+    }
+
+    private fun startListening() {
+        try {
+            if (checkSelfPermission(Manifest.permission.RECORD_AUDIO) != PackageManager.PERMISSION_GRANTED) {
+                try { requestPermissions(arrayOf(Manifest.permission.RECORD_AUDIO), 77) } catch (t: Throwable) { }
+                addBubble("Ricardo, libera o microfone pra eu te ouvir. Toque em Permitir e depois toque na esfera de novo.", false)
+                return
+            }
+            voice?.listen()
+        } catch (t: Throwable) { }
+    }
+
+    override fun onRequestPermissionsResult(requestCode: Int, permissions: Array<out String>, grantResults: IntArray) {
+        try {
+            super.onRequestPermissionsResult(requestCode, permissions, grantResults)
+            if (requestCode == 77 && grantResults.isNotEmpty() && grantResults[0] == PackageManager.PERMISSION_GRANTED) {
+                setBrainMode(BrainView.Mode.LISTENING, "ouvindo você... pode falar")
+                try { voice?.listen() } catch (t: Throwable) { }
+            }
+        } catch (t: Throwable) { }
+    }
+
+    override fun onPause() {
+        try { voice?.stopSpeaking() } catch (t: Throwable) { }
+        super.onPause()
+    }
+
+    override fun onDestroy() {
+        try { voice?.release() } catch (t: Throwable) { }
+        voice = null
+        super.onDestroy()
     }
 
     private fun addBubble(text: String, fromUser: Boolean) {
