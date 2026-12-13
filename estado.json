@@ -51,5 +51,8 @@
       "horario": "13/12 02:58"
     }
   ],
-  "updatedAt": "2026-12-13T05:02:10-03:00"
+  "updatedAt": "2026-12-13T05:02:10-03:00",
+  "leads": 7,
+  "propostas_enviadas": 1,
+  "propostas_liberadas": 2
 }
