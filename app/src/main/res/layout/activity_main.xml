@@ -1,16 +1,48 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    android:orientation="vertical" android:gravity="center_horizontal"
-    android:padding="24dp" android:background="#000000"
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="#000000"
     android:layout_width="match_parent" android:layout_height="match_parent">
-    <TextView android:text="JARVIS" android:textColor="#00E676" android:textSize="28sp"
-        android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
-    <com.ricardo.jarvis.BrainView android:id="@+id/brain"
-        android:layout_width="320dp" android:layout_height="320dp"/>
-    <TextView android:id="@+id/status" android:text="Conectando..."
-        android:textColor="#FFFFFF" android:textSize="16sp" android:gravity="center"
-        android:layout_width="match_parent" android:layout_height="wrap_content"/>
-    <TextView android:id="@+id/metrics" android:text=""
-        android:textColor="#FFB300" android:textSize="18sp" android:gravity="center"
-        android:layout_width="match_parent" android:layout_height="wrap_content"/>
-</LinearLayout>
+    <LinearLayout
+        android:orientation="vertical" android:gravity="center_horizontal"
+        android:padding="24dp"
+        android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:text="JARVIS" android:textColor="#00E676" android:textSize="28sp"
+            android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <com.ricardo.jarvis.BrainView android:id="@+id/brain"
+            android:layout_width="320dp" android:layout_height="320dp"/>
+        <TextView android:id="@+id/status" android:text="Conectando..."
+            android:textColor="#FFFFFF" android:textSize="16sp" android:gravity="center"
+            android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <TextView android:id="@+id/metrics" android:text=""
+            android:textColor="#FFB300" android:textSize="18sp" android:gravity="center"
+            android:layout_width="match_parent" android:layout_height="wrap_content"/>
+
+        <!-- Janela de relatório -->
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_marginTop="28dp"
+            android:padding="16dp"
+            android:background="#0A1A12"
+            android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:text="RELATÓRIO — O QUE ELA ESTÁ FAZENDO"
+                android:textColor="#00E676" android:textSize="15sp" android:textStyle="bold"
+                android:layout_width="match_parent" android:layout_height="wrap_content"/>
+            <TextView android:id="@+id/report_status" android:text="● Verificando..."
+                android:textColor="#FFFFFF" android:textSize="17sp" android:textStyle="bold"
+                android:layout_marginTop="10dp"
+                android:layout_width="match_parent" android:layout_height="wrap_content"/>
+            <TextView android:id="@+id/report_now" android:text=""
+                android:textColor="#FFFFFF" android:textSize="15sp"
+                android:layout_marginTop="8dp"
+                android:layout_width="match_parent" android:layout_height="wrap_content"/>
+            <TextView android:text="ATIVIDADES RECENTES"
+                android:textColor="#FFB300" android:textSize="13sp" android:textStyle="bold"
+                android:layout_marginTop="16dp"
+                android:layout_width="match_parent" android:layout_height="wrap_content"/>
+            <TextView android:id="@+id/report_list" android:text=""
+                android:textColor="#E0E0E0" android:textSize="14sp"
+                android:layout_marginTop="8dp"
+                android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
