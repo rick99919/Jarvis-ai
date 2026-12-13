@@ -2,17 +2,21 @@
   "life": 42,
   "balance": 0,
   "evolution": 27.8,
-  "learning": 52.1,
+  "learning": 52.4,
   "state": "Trabalhando",
   "goal": 100,
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Kit de atendimento rápido para WhatsApp",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "13/12 18:40",
+  "ultima_atividade_em": "13/12 18:50",
   "atividades_recentes": [
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "13/12 18:40"
+      "horario": "13/12 18:50"
+    },
+    {
+      "texto": "Pesquisa revenda e automação: sem experimento novo, Kit só pós-resposta",
+      "horario": "13/12 18:50"
     },
     {
       "texto": "DM variante B pronta — Freela textos R$97 para prestador local",
@@ -45,14 +49,10 @@
     {
       "texto": "Pesquisa e-book/POD descartada por prazo + DM mini identidade R$197",
       "horario": "13/12 17:50"
-    },
-    {
-      "texto": "Aprendeu com resultado real de vendas",
-      "horario": "13/12 17:40"
     }
   ],
   "leads": 22,
   "propostas_enviadas": 21,
   "propostas_liberadas": 1,
-  "updatedAt": "2026-12-13T18:43:24.885000-03:00"
+  "updatedAt": "2026-12-13T18:52:42.648000-03:00"
 }
