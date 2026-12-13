@@ -1,15 +1,27 @@
 {
   "life": 42,
   "balance": 0,
-  "evolution": 27.8,
-  "learning": 53.9,
+  "evolution": 31.2,
+  "learning": 48.5,
   "state": "Trabalhando",
   "goal": 100,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Kit de atendimento rápido para WhatsApp",
-  "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "13/12 19:50",
+  "fazendo_agora": "Acabou de executar: Sessão de aprendizado na internet: dor de salões e barbearias · dor de clínicas de estética · dor de restaurantes e pizzarias · Kit de atendimento rápido para WhatsApp",
+  "ultima_atividade": "Sessão de aprendizado na internet: dor de salões e barbearias · dor de clínicas de estética · dor de restaurantes e pizzarias",
+  "ultima_atividade_em": "13/12 20:02",
   "atividades_recentes": [
+    {
+      "texto": "Sessão de aprendizado na internet: dor de salões e barbearias · dor de clínicas de estética · dor de restaurantes e pizzarias",
+      "horario": "13/12 20:02"
+    },
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "13/12 20:00"
+    },
+    {
+      "texto": "Ciclo das 20:00 deduplicado sem gastar nova criação",
+      "horario": "13/12 20:00"
+    },
     {
       "texto": "Motor de vendas prospectou clientes na web",
       "horario": "13/12 19:50"
@@ -37,22 +49,10 @@
     {
       "texto": "Ciclo das 19:00 deduplicado sem gastar nova criação",
       "horario": "13/12 19:00"
-    },
-    {
-      "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "13/12 18:50"
-    },
-    {
-      "texto": "Pesquisa revenda e automação: sem experimento novo, Kit só pós-resposta",
-      "horario": "13/12 18:50"
-    },
-    {
-      "texto": "DM variante B pronta — Freela textos R$97 para prestador local",
-      "horario": "13/12 18:40"
     }
   ],
   "leads": 22,
   "propostas_enviadas": 21,
   "propostas_liberadas": 1,
-  "updatedAt": "2026-12-13T19:52:39.971-03:00"
+  "updatedAt": "2026-12-13T20:02:40.464-03:00"
 }
