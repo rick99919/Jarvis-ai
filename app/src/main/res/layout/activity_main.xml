@@ -28,6 +28,13 @@
             android:gravity="center"
             android:layout_width="wrap_content" android:layout_height="wrap_content"/>
 
+        <TextView android:id="@+id/voice_diag" android:text=""
+            android:textColor="#8A6D2F" android:textSize="11.5sp"
+            android:fontFamily="sans-serif-light"
+            android:gravity="center" android:layout_marginTop="6dp"
+            android:paddingStart="10dp" android:paddingEnd="10dp"
+            android:layout_width="match_parent" android:layout_height="wrap_content"/>
+
         <TextView android:id="@+id/status" android:text=""
             android:textColor="#7E9488" android:textSize="12.5sp"
             android:fontFamily="sans-serif-light" android:letterSpacing="0.1"
