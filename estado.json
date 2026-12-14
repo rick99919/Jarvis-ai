@@ -6,10 +6,26 @@
   "state": "Trabalhando",
   "goal": 97,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Aprendeu com resultado real de vendas · Freela textos comerciais 24h — primeiro Pix em 24h",
-  "ultima_atividade": "Aprendeu com resultado real de vendas",
-  "ultima_atividade_em": "14/12 14:20",
+  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Freela textos comerciais 24h — primeiro Pix em 24h",
+  "ultima_atividade": "Motor de vendas prospectou clientes na web",
+  "ultima_atividade_em": "14/12 14:30",
   "atividades_recentes": [
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "14/12 14:30"
+    },
+    {
+      "texto": "Ciclo das 14:30 deduplicado sem gastar nova criação",
+      "horario": "14/12 14:30"
+    },
+    {
+      "texto": "Proposta enviada de verdade para Barbearia Lavigne - Guarulhos",
+      "horario": "14/12 14:25"
+    },
+    {
+      "texto": "Sessão de aprendizado na internet: Instagram para negócio local · reativação de cliente sumido · venda consultiva descoberta",
+      "horario": "14/12 14:24"
+    },
     {
       "texto": "Aprendeu com resultado real de vendas",
       "horario": "14/12 14:20"
@@ -33,26 +49,10 @@
     {
       "texto": "Ciclo das 14:10 deduplicado sem gastar nova criação",
       "horario": "14/12 14:10"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: dor de restaurantes e pizzarias · agendamento online que converte · Google perfil de empresa local",
-      "horario": "14/12 14:04"
-    },
-    {
-      "texto": "Proposta pronta para Studio Elienai Ribeiro - Cílios Guarulhos",
-      "horario": "14/12 14:00"
-    },
-    {
-      "texto": "Proposta pronta para Studio ByPedroso - Cílios Guarulhos",
-      "horario": "14/12 14:00"
-    },
-    {
-      "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "14/12 14:00"
     }
   ],
   "leads": 34,
-  "propostas_enviadas": 31,
-  "propostas_liberadas": 3,
-  "updatedAt": "2026-12-14T14:22:41.982000-03:00"
+  "propostas_enviadas": 32,
+  "propostas_liberadas": 2,
+  "updatedAt": "2026-12-14T14:32:40.831000-03:00"
 }
