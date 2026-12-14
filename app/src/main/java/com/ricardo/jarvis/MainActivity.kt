@@ -178,7 +178,7 @@ class MainActivity : AppCompatActivity() {
         voiceLogView = findViewById(R.id.voice_log)
         try { refreshLogView() } catch (t: Throwable) { }
         try { setupTokenUi() } catch (t: Throwable) { }
-        setDiag("app v1.4.3 pronto — toque na esfera pra falar")
+        setDiag("app v1.4.4 pronto — toque na esfera pra falar")
 
         try {
             voice = VoiceManager(this,
@@ -368,7 +368,7 @@ class MainActivity : AppCompatActivity() {
 
         fun refresh() {
             if (deviceToken().isBlank()) {
-                status?.text = "🧠 Cérebro pronto — cole aqui o token que você criou na Cloudflare.\nÉ uma vez só: fica salvo neste celular."
+                status?.text = "🧠 Cérebro pronto — digite aqui o código de 6 dígitos que o Jarvis te passou.\nÉ uma vez só: fica salvo neste celular."
                 row?.visibility = View.VISIBLE
                 change?.visibility = View.GONE
             } else if (backendPrefs().getBoolean("device_token_verified", false)) {
@@ -389,6 +389,33 @@ class MainActivity : AppCompatActivity() {
                 val token = BrainClient.normalizeToken(input?.text?.toString())
                 if (token.isBlank()) {
                     status?.text = "🧠 Cola o token primeiro, Ricardo — o mesmo que você criou na Cloudflare."
+                    return@setOnClickListener
+                }
+                // Código de pareamento: 6 dígitos trocam pelo token no servidor.
+                if (token.length == 6 && token.all { it.isDigit() }) {
+                    input?.text?.clear()
+                    status?.text = "🧠 Código recebido — pareando com o servidor..."
+                    thread {
+                        val received = try { BrainClient.pairWithCode(token) } catch (t: Throwable) { null }
+                        val result = if (received.isNullOrBlank()) BrainClient.VerifyResult.REJECTED
+                            else try { BrainClient.verifyDeviceToken(received) }
+                                catch (t: Throwable) { BrainClient.VerifyResult.NETWORK }
+                        runOnUiThread {
+                            try {
+                                if (isFinishing || isDestroyed) return@runOnUiThread
+                                if (!received.isNullOrBlank() && result == BrainClient.VerifyResult.OK) {
+                                    backendPrefs().edit().putString("device_token", received)
+                                        .putBoolean("device_token_verified", true).apply()
+                                    row?.visibility = View.GONE
+                                    change?.visibility = View.VISIBLE
+                                    status?.text = "🧠 Cérebro conectado ✓ — pareado pelo código e salvo neste celular. Pode falar comigo."
+                                    addBubble("Cérebro conectado, Ricardo ✓ Agora eu penso de verdade — pode falar comigo.", false)
+                                } else {
+                                    status?.text = "🧠 O código não foi aceito (errado ou vencido). Confere os 6 dígitos e tenta de novo."
+                                }
+                            } catch (t: Throwable) { }
+                        }
+                    }
                     return@setOnClickListener
                 }
                 backendPrefs().edit().putString("device_token", token).putBoolean("device_token_verified", false).apply()
@@ -540,7 +567,7 @@ class MainActivity : AppCompatActivity() {
     private fun setDiag(text: String) {
         try {
             if (text.isBlank()) return
-            voiceDiag?.text = "VOZ v1.4.3\n" + text
+            voiceDiag?.text = "VOZ v1.4.4\n" + text
             appendVoiceLog(text)
         } catch (t: Throwable) { }
     }

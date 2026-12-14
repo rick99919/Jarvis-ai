@@ -63,6 +63,22 @@ object BrainClient {
         } catch (t: Throwable) { VerifyResult.NETWORK }
     }
 
+    /**
+     * Pareamento por código curto (6 dígitos, validade curta, uso único):
+     * troca o código pelo token do aparelho no servidor. Retorna o token
+     * recebido ou null (código errado/expirado/sem rede). O token nunca
+     * vem embutido no APK — só chega por esta troca, uma vez.
+     */
+    fun pairWithCode(code: String): String? {
+        val clean = code.filter { it.isDigit() }
+        if (!configured() || clean.length != 6) return null
+        return try {
+            val (httpCode, resp) = post("/v1/pair", JSONObject().put("code", clean), null)
+            if (httpCode in 200..299) normalizeToken(resp?.optString("deviceToken")).takeIf { it.isNotBlank() }
+            else null
+        } catch (t: Throwable) { null }
+    }
+
     /** Pergunta ao cérebro; null = backend indisponível/sem token (fallback local). */
     fun ask(question: String, memories: List<String>, stateSummary: String, deviceToken: String): String? {
         if (!configured() || deviceToken.isBlank()) return null

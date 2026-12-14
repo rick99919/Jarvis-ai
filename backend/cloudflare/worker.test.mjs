@@ -146,3 +146,21 @@ test('Fase1: corpo gigante = 413', async () => {
   }), env);
   assert.equal(r.status, 413);
 });
+
+test('pair: código certo devolve device token uma vez; errado/expirado/reuso = 401', async () => {
+  const env = { JARVIS_DEVICE_TOKEN: 'token-falso-pair', GEMINI_API_KEY: 'k',
+    PAIR_CODE: '123456', PAIR_EXPIRES: String(Date.now() + 3600000) };
+  const pair = (code, e = env) => worker.fetch(new Request('https://x/v1/pair', {
+    method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ code }),
+  }), e);
+  assert.equal((await pair('000000')).status, 401);
+  const ok = await pair('123456');
+  assert.equal(ok.status, 200);
+  assert.equal((await ok.json()).deviceToken, 'token-falso-pair');
+  assert.equal((await pair('123456')).status, 401); // reuso
+  const expired = { ...env, PAIR_CODE: '654321', PAIR_EXPIRES: String(Date.now() - 1000) };
+  assert.equal((await pair('654321', expired)).status, 401);
+  const health = await worker.fetch(new Request('https://x/health'), env);
+  assert.equal((await health.json()).pairConfigured, true);
+});

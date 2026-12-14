@@ -1,6 +1,11 @@
 // Sexta-Feira backend — Cloudflare Worker (plano gratuito, HTTPS, sem dormir).
 // Mesmos endpoints do server.js: GET /health, POST /v1/session, POST /v1/chat.
 // Segredos (wrangler secret / dashboard): GEMINI_API_KEY, JARVIS_DEVICE_TOKEN.
+// Pareamento (14/12/2026): PAIR_CODE (6 dígitos) + PAIR_EXPIRES (epoch ms).
+// POST /v1/pair {code} devolve o device token UMA vez dentro da validade.
+// Limite honesto: sem storage, "uso único" é por isolate (memória do Worker)
+// + expiração curta + freio de tentativas por IP; após parear, apague
+// PAIR_CODE/PAIR_EXPIRES do dashboard para fechar a porta de vez.
 // Opcional: GEMINI_API_KEY_2 (segunda chave gratuita; entra sozinha se a
 // primeira bater no limite). Nunca cole chave nenhuma neste arquivo.
 // Token de sessão é stateless: expira-em + HMAC-SHA256 com o token do aparelho,
@@ -62,6 +67,17 @@ function cleanMemories(v) {
   return v.filter((m) => typeof m === 'string').slice(0, 20)
     .map((m) => m.slice(0, 500)).filter(Boolean);
 }
+// Freio extra do pareamento: máx. 5 tentativas por IP a cada 10 min
+// (best-effort por isolate, igual ao rate limit geral).
+const pairHits = new Map();
+const usedPairCodes = new Set();
+function pairRateLimited(ip) {
+  const now = Date.now();
+  const arr = (pairHits.get(ip) || []).filter((t) => now - t < 10 * 60000);
+  arr.push(now); pairHits.set(ip, arr);
+  if (pairHits.size > 5000) pairHits.clear();
+  return arr.length > 5;
+}
 function apiKeys(env) {
   return [...new Set([env.GEMINI_API_KEY, env.GEMINI_API_KEY_2]
     .map((k) => String(k || '').trim()).filter(Boolean))];
@@ -84,7 +100,22 @@ export default {
       return json(200, {
         ok: true, provider: 'gemini', brainConfigured: keys.length > 0,
         model: models[0], models, keysConfigured: keys.length, autoFallback: true,
+        pairConfigured: String(env.PAIR_CODE || '').replace(/\D/g, '').length === 6 &&
+          Number(env.PAIR_EXPIRES || 0) > Date.now(),
       });
+    }
+    if (req.method === 'POST' && url.pathname === '/v1/pair') {
+      if (pairRateLimited(ip)) return json(429, { error: 'rate_limited' });
+      if (Number(req.headers.get('content-length') || 0) > 4096) return json(413, { error: 'body_too_large' });
+      const body = await req.json().catch(() => ({}));
+      const code = String(body.code || '').replace(/\D/g, '');
+      const pairCode = String(env.PAIR_CODE || '').replace(/\D/g, '');
+      const pairExpires = Number(env.PAIR_EXPIRES || 0);
+      const valid = deviceToken && pairCode.length === 6 && code.length === 6 &&
+        pairExpires > Date.now() && safeEqual(code, pairCode) && !usedPairCodes.has(code);
+      if (!valid) return json(401, { error: 'unauthorized' });
+      usedPairCodes.add(code);
+      return json(200, { deviceToken });
     }
     if (req.method === 'POST' && url.pathname === '/v1/session') {
       if (!deviceToken || !safeEqual(auth, deviceToken)) return json(401, { error: 'unauthorized' });
