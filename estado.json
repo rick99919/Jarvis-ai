@@ -8,8 +8,24 @@
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Freela textos comerciais 24h — primeiro Pix em 24h",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "14/12 10:50",
+  "ultima_atividade_em": "14/12 11:10",
   "atividades_recentes": [
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "14/12 11:10"
+    },
+    {
+      "texto": "Ciclo das 11:10 deduplicado sem gastar nova criação",
+      "horario": "14/12 11:10"
+    },
+    {
+      "texto": "Sessão de aprendizado na internet: follow-up que não irrita · fechamento com Pix · prova social que vende",
+      "horario": "14/12 11:04"
+    },
+    {
+      "texto": "Ciclo das 11:00 deduplicado sem gastar nova criação",
+      "horario": "14/12 11:00"
+    },
     {
       "texto": "Motor de vendas prospectou clientes na web",
       "horario": "14/12 10:50"
@@ -33,26 +49,10 @@
     {
       "texto": "Sessão de aprendizado na internet: qualificação de lead local · recuperar proposta parada · abordagem que gera resposta no WhatsApp",
       "horario": "14/12 10:24"
-    },
-    {
-      "texto": "Ciclo das 10:20 deduplicado sem gastar nova criação",
-      "horario": "14/12 10:20"
-    },
-    {
-      "texto": "Ciclo das 10:10 deduplicado sem gastar nova criação",
-      "horario": "14/12 10:10"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: erros de prospecção · storytelling de venda curta · gatilhos mentais éticos",
-      "horario": "14/12 10:04"
-    },
-    {
-      "texto": "Ciclo das 10:00 deduplicado sem gastar nova criação",
-      "horario": "14/12 10:00"
     }
   ],
   "leads": 29,
   "propostas_enviadas": 27,
   "propostas_liberadas": 2,
-  "updatedAt": "2026-12-14T10:52:40.108000-03:00"
+  "updatedAt": "2026-12-14T11:15:59.620000-03:00"
 }
