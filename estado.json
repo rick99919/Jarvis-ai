@@ -8,11 +8,19 @@
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web — Freela textos comerciais 24h — primeiro Pix em 24h",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "14/12 20:20",
+  "ultima_atividade_em": "14/12 20:30",
   "atividades_recentes": [
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "14/12 20:20"
+      "horario": "14/12 20:30"
+    },
+    {
+      "texto": "Ciclo das 20:30 deduplicado sem gastar nova criação",
+      "horario": "14/12 20:30"
+    },
+    {
+      "texto": "Sessão de aprendizado na internet: qualificação de lead local · recuperar proposta parada · abordagem que gera resposta no WhatsApp",
+      "horario": "14/12 20:24"
     },
     {
       "texto": "Ciclo das 20:20 deduplicado sem gastar nova criação",
@@ -41,18 +49,10 @@
     {
       "texto": "Sessão de aprendizado na internet: recorrência e assinatura local · indicação e boca a boca · atendimento rápido converte",
       "horario": "14/12 19:44"
-    },
-    {
-      "texto": "Ciclo das 19:40 deduplicado sem gastar nova criação",
-      "horario": "14/12 19:40"
-    },
-    {
-      "texto": "Ciclo das 19:30 deduplicado sem gastar nova criação",
-      "horario": "14/12 19:30"
     }
   ],
   "leads": 48,
   "propostas_enviadas": 45,
   "propostas_liberadas": 2,
-  "updatedAt": "2026-12-14T20:22:40.626000-03:00"
+  "updatedAt": "2026-12-14T20:32:41.791000-03:00"
 }
