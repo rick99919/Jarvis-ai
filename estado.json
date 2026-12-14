@@ -8,11 +8,23 @@
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Freela textos comerciais 24h — primeiro Pix em 24h",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "14/12 17:20",
+  "ultima_atividade_em": "14/12 17:30",
   "atividades_recentes": [
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "14/12 17:20"
+      "horario": "14/12 17:30"
+    },
+    {
+      "texto": "Ciclo das 17:30 deduplicado sem gastar nova criação",
+      "horario": "14/12 17:30"
+    },
+    {
+      "texto": "Proposta enviada de verdade para Studio Lorenzato - Cabeleireiro & Estética",
+      "horario": "14/12 17:25"
+    },
+    {
+      "texto": "Sessão de aprendizado na internet: demonstração que fecha · recorrência e assinatura local · indicação e boca a boca",
+      "horario": "14/12 17:24"
     },
     {
       "texto": "Ciclo das 17:20 deduplicado sem gastar nova criação",
@@ -37,22 +49,10 @@
     {
       "texto": "Motor de vendas prospectou clientes na web",
       "horario": "14/12 16:50"
-    },
-    {
-      "texto": "Pesquisei e-books e objeção de sócio; criei roteiro para destravar decisão sem baixar R$97",
-      "horario": "14/12 16:50"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: reativação de cliente sumido · venda consultiva descoberta · negociação sem baixar preço",
-      "horario": "14/12 16:44"
-    },
-    {
-      "texto": "Ciclo das 16:40 deduplicado sem gastar nova criação",
-      "horario": "14/12 16:40"
     }
   ],
-  "leads": 42,
-  "propostas_enviadas": 40,
+  "leads": 43,
+  "propostas_enviadas": 41,
   "propostas_liberadas": 2,
-  "updatedAt": "2026-12-14T17:22:43.500000-03:00"
+  "updatedAt": "2026-12-14T17:32:41.035000-03:00"
 }
