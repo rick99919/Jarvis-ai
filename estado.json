@@ -1,58 +1,58 @@
 {
+  "life": 35,
+  "balance": 0,
+  "evolution": 42.7,
+  "learning": 77.2,
+  "state": "Trabalhando",
+  "goal": 97,
+  "executando": true,
+  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Freela textos comerciais 24h — primeiro Pix em 24h",
+  "ultima_atividade": "Motor de vendas prospectou clientes na web",
+  "ultima_atividade_em": "14/12 00:30",
   "atividades_recentes": [
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "13/12 23:00"
+      "horario": "14/12 00:30"
     },
     {
-      "texto": "Ciclo das 23:00 deduplicado sem gastar nova criação",
-      "horario": "13/12 23:00"
+      "texto": "Roteiro de negociação pronto — textos R$97: objeções e fechamento Pix",
+      "horario": "14/12 00:30"
     },
     {
-      "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "13/12 22:50"
+      "texto": "Sessão de aprendizado na internet: abordagem que gera resposta no WhatsApp · abordagem no Instagram DM · objeção de preço",
+      "horario": "14/12 00:24"
     },
     {
-      "texto": "Pesquisa saúde valida âncora do Kit R$149; roteiro pós-resposta para bem-estar criado",
-      "horario": "13/12 22:50"
+      "texto": "Follow-up D+3 textos R$97 — exemplo pronto e saída fácil para quem não respondeu",
+      "horario": "14/12 00:20"
     },
     {
-      "texto": "Sessão de aprendizado na internet: prova social que vende · precificação de serviço local · copy curta que vende",
-      "horario": "13/12 22:44"
+      "texto": "DM variante B pronta — textos comerciais para salão que agenda pelo direct",
+      "horario": "14/12 00:10"
     },
     {
-      "texto": "Follow-up D+1 com motivo novo para designer de sobrancelhas — Kit R$149 pós-resposta",
-      "horario": "13/12 22:40"
+      "texto": "Sessão de aprendizado na internet: gatilhos mentais éticos · qualificação de lead local · recuperar proposta parada",
+      "horario": "14/12 00:04"
     },
     {
-      "texto": "Negociação pós-resposta do Kit R$149 com fechamento Pix pronta",
-      "horario": "13/12 22:30"
+      "texto": "Próxima ação programada",
+      "horario": "14/12 00:01"
     },
     {
-      "texto": "Sessão de aprendizado na internet: objeção já tenho · follow-up que não irrita · fechamento com Pix",
-      "horario": "13/12 22:24"
+      "texto": "Ele se atualizou sozinho: agora é v1.4",
+      "horario": "14/12 00:01"
     },
     {
-      "texto": "Follow-up D+3 — Otimização Perfil Google R$197 com valor e saída fácil",
-      "horario": "13/12 22:20"
+      "texto": "Aprendizado do dia: o que testei e o que muda",
+      "horario": "14/12 00:01"
     },
     {
-      "texto": "Abordagem variante A — Mini identidade R$197 para designer de sobrancelhas",
-      "horario": "13/12 22:10"
+      "texto": "Executou dentro do app",
+      "horario": "14/12 00:01"
     }
   ],
-  "balance": 0,
-  "evolution": 34.1,
-  "executando": true,
-  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Kit de atendimento rápido para WhatsApp",
-  "goal": 100,
   "leads": 22,
-  "learning": 73.4,
-  "life": 42,
   "propostas_enviadas": 21,
   "propostas_liberadas": 1,
-  "state": "Trabalhando",
-  "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "13/12 23:00",
-  "updatedAt": "2026-12-13T23:02:09.614000-03:00"
+  "updatedAt": "2026-12-14T00:31:23.762000-03:00"
 }
