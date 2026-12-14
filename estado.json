@@ -1,21 +1,37 @@
 {
   "life": 35,
-  "balance": 0,
+  "balance": 0.0,
   "evolution": 45.5,
   "learning": 77.2,
   "state": "Trabalhando",
-  "goal": 97,
+  "goal": 97.0,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Proposta pronta para Paulynha Cabeleireira Estética · Freela textos comerciais 24h — primeiro Pix em 24h",
-  "ultima_atividade": "Proposta pronta para Paulynha Cabeleireira Estética",
-  "ultima_atividade_em": "14/12 15:20",
+  "fazendo_agora": "Acabou de executar: Proposta pronta para Na Régua Barbearia · Freela textos comerciais 24h — primeiro Pix em 24h",
+  "ultima_atividade": "Proposta pronta para Na Régua Barbearia",
+  "ultima_atividade_em": "14/12 15:30",
   "atividades_recentes": [
     {
-      "texto": "Proposta pronta para Paulynha Cabeleireira Estética",
-      "horario": "14/12 15:20"
+      "texto": "Proposta pronta para Na Régua Barbearia",
+      "horario": "14/12 15:30"
     },
     {
       "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "14/12 15:30"
+    },
+    {
+      "texto": "Ciclo das 15:30 deduplicado sem gastar nova criação",
+      "horario": "14/12 15:30"
+    },
+    {
+      "texto": "Proposta enviada de verdade para Na Régua Barbearia",
+      "horario": "14/12 15:25"
+    },
+    {
+      "texto": "Sessão de aprendizado na internet: indicação e boca a boca · atendimento rápido converte · erros de prospecção",
+      "horario": "14/12 15:24"
+    },
+    {
+      "texto": "Proposta pronta para Paulynha Cabeleireira Estética",
       "horario": "14/12 15:20"
     },
     {
@@ -33,26 +49,10 @@
     {
       "texto": "Ciclo das 15:10 deduplicado sem gastar nova criação",
       "horario": "14/12 15:10"
-    },
-    {
-      "texto": "Proposta enviada de verdade para Isabela Silva • Cílios&Sobrancelhas",
-      "horario": "14/12 15:05"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: oferta irresistível enxuta · demonstração que fecha · recorrência e assinatura local",
-      "horario": "14/12 15:04"
-    },
-    {
-      "texto": "Ciclo das 15:00 deduplicado sem gastar nova criação",
-      "horario": "14/12 15:00"
-    },
-    {
-      "texto": "Proposta enviada de verdade para Studio Mayara Santos - Cílios Guarulhos",
-      "horario": "14/12 14:54"
     }
   ],
-  "leads": 37,
-  "propostas_enviadas": 35,
+  "leads": 38,
+  "propostas_enviadas": 36,
   "propostas_liberadas": 2,
-  "updatedAt": "2026-12-14T15:22:42.383000-03:00"
+  "updatedAt": "2026-12-14T15:32:42.725000-03:00"
 }
