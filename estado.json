@@ -6,16 +6,32 @@
   "state": "Trabalhando",
   "goal": 97.0,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Proposta pronta para Barbearia The Rock · Freela textos comerciais 24h — primeiro Pix em 24h",
-  "ultima_atividade": "Proposta pronta para Barbearia The Rock",
-  "ultima_atividade_em": "14/12 17:40",
+  "fazendo_agora": "Acabou de executar: Proposta enviada de verdade para Lua Melo Beauty · Freela textos comerciais 24h — primeiro Pix em 24h",
+  "ultima_atividade": "Proposta enviada de verdade para Lua Melo Beauty",
+  "ultima_atividade_em": "14/12 17:55",
   "atividades_recentes": [
     {
-      "texto": "Proposta pronta para Barbearia The Rock",
-      "horario": "14/12 17:40"
+      "texto": "Proposta enviada de verdade para Lua Melo Beauty",
+      "horario": "14/12 17:55"
     },
     {
       "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "14/12 17:50"
+    },
+    {
+      "texto": "Pesquisa POD em acompanhamento e roteiro de tempo pronto para textos R$97",
+      "horario": "14/12 17:50"
+    },
+    {
+      "texto": "Sessão de aprendizado na internet: atendimento rápido converte · erros de prospecção · storytelling de venda curta",
+      "horario": "14/12 17:44"
+    },
+    {
+      "texto": "Proposta enviada de verdade para Barbearia The Rock",
+      "horario": "14/12 17:44"
+    },
+    {
+      "texto": "Proposta pronta para Barbearia The Rock",
       "horario": "14/12 17:40"
     },
     {
@@ -33,26 +49,10 @@
     {
       "texto": "Proposta enviada de verdade para Studio Lorenzato - Cabeleireiro & Estética",
       "horario": "14/12 17:25"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: demonstração que fecha · recorrência e assinatura local · indicação e boca a boca",
-      "horario": "14/12 17:24"
-    },
-    {
-      "texto": "Ciclo das 17:20 deduplicado sem gastar nova criação",
-      "horario": "14/12 17:20"
-    },
-    {
-      "texto": "Proposta enviada de verdade para Salão de Beleza Cheia de Charme - Guarulhos",
-      "horario": "14/12 17:16"
-    },
-    {
-      "texto": "Ciclo das 17:10 deduplicado sem gastar nova criação",
-      "horario": "14/12 17:10"
     }
   ],
-  "leads": 44,
-  "propostas_enviadas": 42,
+  "leads": 45,
+  "propostas_enviadas": 43,
   "propostas_liberadas": 2,
-  "updatedAt": "2026-12-14T17:42:40.860000-03:00"
+  "updatedAt": "2026-12-14T17:57:56.649000-03:00"
 }
