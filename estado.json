@@ -6,53 +6,23 @@
   "state": "Trabalhando",
   "goal": 97.0,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Proposta pronta para Na Régua Barbearia · Freela textos comerciais 24h — primeiro Pix em 24h",
-  "ultima_atividade": "Proposta pronta para Na Régua Barbearia",
-  "ultima_atividade_em": "14/12 15:30",
+  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Freela textos comerciais 24h — primeiro Pix em 24h",
+  "ultima_atividade": "Motor de vendas prospectou clientes na web",
+  "ultima_atividade_em": "14/12 15:40",
   "atividades_recentes": [
-    {
-      "texto": "Proposta pronta para Na Régua Barbearia",
-      "horario": "14/12 15:30"
-    },
-    {
-      "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "14/12 15:30"
-    },
-    {
-      "texto": "Ciclo das 15:30 deduplicado sem gastar nova criação",
-      "horario": "14/12 15:30"
-    },
-    {
-      "texto": "Proposta enviada de verdade para Na Régua Barbearia",
-      "horario": "14/12 15:25"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: indicação e boca a boca · atendimento rápido converte · erros de prospecção",
-      "horario": "14/12 15:24"
-    },
-    {
-      "texto": "Proposta pronta para Paulynha Cabeleireira Estética",
-      "horario": "14/12 15:20"
-    },
-    {
-      "texto": "Ciclo das 15:20 deduplicado sem gastar nova criação",
-      "horario": "14/12 15:20"
-    },
-    {
-      "texto": "Proposta enviada de verdade para Paulynha Cabeleireira Estética",
-      "horario": "14/12 15:14"
-    },
-    {
-      "texto": "Proposta pronta para Isabela Silva • Cílios&Sobrancelhas",
-      "horario": "14/12 15:10"
-    },
-    {
-      "texto": "Ciclo das 15:10 deduplicado sem gastar nova criação",
-      "horario": "14/12 15:10"
-    }
+    {"texto": "Motor de vendas prospectou clientes na web", "horario": "14/12 15:40"},
+    {"texto": "Ciclo das 15:40 deduplicado sem gastar nova criação", "horario": "14/12 15:40"},
+    {"texto": "Proposta pronta para Na Régua Barbearia", "horario": "14/12 15:30"},
+    {"texto": "Ciclo das 15:30 deduplicado sem gastar nova criação", "horario": "14/12 15:30"},
+    {"texto": "Proposta enviada de verdade para Na Régua Barbearia", "horario": "14/12 15:25"},
+    {"texto": "Sessão de aprendizado na internet: indicação e boca a boca · atendimento rápido converte · erros de prospecção", "horario": "14/12 15:24"},
+    {"texto": "Proposta pronta para Paulynha Cabeleireira Estética", "horario": "14/12 15:20"},
+    {"texto": "Ciclo das 15:20 deduplicado sem gastar nova criação", "horario": "14/12 15:20"},
+    {"texto": "Proposta enviada de verdade para Paulynha Cabeleireira Estética", "horario": "14/12 15:14"},
+    {"texto": "Proposta pronta para Isabela Silva • Cílios&Sobrancelhas", "horario": "14/12 15:10"}
   ],
   "leads": 38,
   "propostas_enviadas": 36,
   "propostas_liberadas": 2,
-  "updatedAt": "2026-12-14T15:32:42.725000-03:00"
+  "updatedAt": "2026-12-14T15:42:39.725000-03:00"
 }
