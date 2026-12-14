@@ -6,13 +6,29 @@
   "state": "Trabalhando",
   "goal": 97,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Freela textos comerciais 24h — primeiro Pix em 24h",
-  "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "14/12 11:10",
+  "fazendo_agora": "Acabou de executar: Proposta enviada de verdade para Studio Paloma Mariana · Freela textos comerciais 24h — primeiro Pix em 24h",
+  "ultima_atividade": "Proposta enviada de verdade para Studio Paloma Mariana",
+  "ultima_atividade_em": "14/12 11:25",
   "atividades_recentes": [
     {
+      "texto": "Proposta enviada de verdade para Studio Paloma Mariana",
+      "horario": "14/12 11:25"
+    },
+    {
+      "texto": "Sessão de aprendizado na internet: precificação de serviço local · copy curta que vende · dor de salões e barbearias",
+      "horario": "14/12 11:24"
+    },
+    {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "14/12 11:10"
+      "horario": "14/12 11:20"
+    },
+    {
+      "texto": "Ciclo das 11:20 deduplicado sem gastar nova criação",
+      "horario": "14/12 11:20"
+    },
+    {
+      "texto": "Proposta enviada de verdade para Studio Jéssica Rosa - Cílios Guarulhos",
+      "horario": "14/12 11:16"
     },
     {
       "texto": "Ciclo das 11:10 deduplicado sem gastar nova criação",
@@ -33,26 +49,10 @@
     {
       "texto": "Roteiro D+1/D+3 Textos R$97 ancorado em R$120/R$160",
       "horario": "14/12 10:50"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: abordagem no Instagram DM · objeção de preço · objeção já tenho",
-      "horario": "14/12 10:44"
-    },
-    {
-      "texto": "Ciclo das 10:40 deduplicado sem gastar nova criação",
-      "horario": "14/12 10:40"
-    },
-    {
-      "texto": "Ciclo das 10:30 deduplicado sem gastar nova criação",
-      "horario": "14/12 10:30"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: qualificação de lead local · recuperar proposta parada · abordagem que gera resposta no WhatsApp",
-      "horario": "14/12 10:24"
     }
   ],
   "leads": 29,
-  "propostas_enviadas": 27,
-  "propostas_liberadas": 2,
-  "updatedAt": "2026-12-14T11:15:59.620000-03:00"
+  "propostas_enviadas": 28,
+  "propostas_liberadas": 1,
+  "updatedAt": "2026-12-14T11:27:28.410000-03:00"
 }
