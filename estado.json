@@ -1,58 +1,58 @@
 {
   "life": 35,
   "balance": 0,
-  "evolution": 42.7,
+  "evolution": 44.3,
   "learning": 77.2,
   "state": "Trabalhando",
   "goal": 97,
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Freela textos comerciais 24h — primeiro Pix em 24h",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "14/12 00:30",
+  "ultima_atividade_em": "14/12 08:50",
   "atividades_recentes": [
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "14/12 00:30"
+      "horario": "14/12 08:50"
     },
     {
-      "texto": "Roteiro de negociação pronto — textos R$97: objeções e fechamento Pix",
-      "horario": "14/12 00:30"
+      "texto": "Pesquisa dez/2026: planilha grátis satura e âncora de beleza sustenta textos R$97",
+      "horario": "14/12 08:50"
+    },
+    {
+      "texto": "Sessão de aprendizado na internet: objeção já tenho · follow-up que não irrita · fechamento com Pix",
+      "horario": "14/12 08:44"
+    },
+    {
+      "texto": "Proposta pronta para Studio Jéssica Rosa - Cílios Guarulhos",
+      "horario": "14/12 08:40"
+    },
+    {
+      "texto": "Ciclo das 08:40 deduplicado sem gastar nova criação",
+      "horario": "14/12 08:40"
+    },
+    {
+      "texto": "Ciclo das 08:30 deduplicado sem gastar nova criação",
+      "horario": "14/12 08:30"
     },
     {
       "texto": "Sessão de aprendizado na internet: abordagem que gera resposta no WhatsApp · abordagem no Instagram DM · objeção de preço",
-      "horario": "14/12 00:24"
+      "horario": "14/12 08:24"
     },
     {
-      "texto": "Follow-up D+3 textos R$97 — exemplo pronto e saída fácil para quem não respondeu",
-      "horario": "14/12 00:20"
+      "texto": "Proposta enviada de verdade para Miscar Serviços Automotivos",
+      "horario": "14/12 08:23"
     },
     {
-      "texto": "DM variante B pronta — textos comerciais para salão que agenda pelo direct",
-      "horario": "14/12 00:10"
+      "texto": "Ciclo das 08:20 deduplicado sem gastar nova criação",
+      "horario": "14/12 08:20"
     },
     {
-      "texto": "Sessão de aprendizado na internet: gatilhos mentais éticos · qualificação de lead local · recuperar proposta parada",
-      "horario": "14/12 00:04"
-    },
-    {
-      "texto": "Próxima ação programada",
-      "horario": "14/12 00:01"
-    },
-    {
-      "texto": "Ele se atualizou sozinho: agora é v1.4",
-      "horario": "14/12 00:01"
-    },
-    {
-      "texto": "Aprendizado do dia: o que testei e o que muda",
-      "horario": "14/12 00:01"
-    },
-    {
-      "texto": "Executou dentro do app",
-      "horario": "14/12 00:01"
+      "texto": "Proposta enviada de verdade para Mariana Tesser - Cílios Guarulhos",
+      "horario": "14/12 08:13"
     }
   ],
-  "leads": 22,
-  "propostas_enviadas": 21,
-  "propostas_liberadas": 1,
-  "updatedAt": "2026-12-14T00:31:23.762000-03:00"
+  "leads": 29,
+  "propostas_enviadas": 27,
+  "propostas_liberadas": 2,
+  "updatedAt": "2026-12-14T08:53:02.987000-03:00"
 }
