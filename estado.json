@@ -6,13 +6,25 @@
   "state": "Trabalhando",
   "goal": 97.0,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Freela textos comerciais 24h — primeiro Pix em 24h",
-  "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "14/12 16:10",
+  "fazendo_agora": "Acabou de executar: Proposta pronta para Paris Instituto de Beleza e Noivas · Freela textos comerciais 24h — primeiro Pix em 24h",
+  "ultima_atividade": "Proposta pronta para Paris Instituto de Beleza e Noivas",
+  "ultima_atividade_em": "14/12 16:20",
   "atividades_recentes": [
     {
+      "texto": "Proposta pronta para Paris Instituto de Beleza e Noivas",
+      "horario": "14/12 16:20"
+    },
+    {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "14/12 16:10"
+      "horario": "14/12 16:20"
+    },
+    {
+      "texto": "Ciclo das 16:20 deduplicado sem gastar nova criação",
+      "horario": "14/12 16:20"
+    },
+    {
+      "texto": "Proposta enviada de verdade para Paris Instituto de Beleza e Noivas",
+      "horario": "14/12 16:15"
     },
     {
       "texto": "Ciclo das 16:10 deduplicado sem gastar nova criação",
@@ -37,22 +49,10 @@
     {
       "texto": "Proposta enviada de verdade para Espaço Vips Jr",
       "horario": "14/12 15:59"
-    },
-    {
-      "texto": "Proposta enviada de verdade para Baianos do Corte",
-      "horario": "14/12 15:51"
-    },
-    {
-      "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "14/12 15:50"
-    },
-    {
-      "texto": "Pesquisa agentes IA e objeção real: variante C diagnóstica textos R$97",
-      "horario": "14/12 15:50"
     }
   ],
-  "leads": 39,
-  "propostas_enviadas": 37,
+  "leads": 40,
+  "propostas_enviadas": 38,
   "propostas_liberadas": 2,
-  "updatedAt": "2026-12-14T16:12:40.503-03:00"
+  "updatedAt": "2026-12-14T16:22:41.874-03:00"
 }
