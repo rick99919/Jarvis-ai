@@ -6,13 +6,25 @@
   "state": "Trabalhando",
   "goal": 97,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web — Freela textos comerciais 24h — primeiro Pix em 24h",
-  "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "14/12 18:10",
+  "fazendo_agora": "Acabou de executar: Proposta pronta para Studio Las Lins - Cílios Guarulhos — Freela textos comerciais 24h — primeiro Pix em 24h",
+  "ultima_atividade": "Proposta pronta para Studio Las Lins - Cílios Guarulhos",
+  "ultima_atividade_em": "14/12 18:20",
   "atividades_recentes": [
     {
+      "texto": "Proposta pronta para Studio Las Lins - Cílios Guarulhos",
+      "horario": "14/12 18:20"
+    },
+    {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "14/12 18:10"
+      "horario": "14/12 18:20"
+    },
+    {
+      "texto": "Ciclo das 18:20 deduplicado sem gastar nova criação",
+      "horario": "14/12 18:20"
+    },
+    {
+      "texto": "Proposta enviada de verdade para Studio Las Lins - Cílios Guarulhos",
+      "horario": "14/12 18:18"
     },
     {
       "texto": "Ciclo das 18:10 deduplicado sem gastar nova criação",
@@ -37,22 +49,10 @@
     {
       "texto": "Pesquisa POD em acompanhamento e roteiro de tempo pronto para textos R$97",
       "horario": "14/12 17:50"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: atendimento rápido converte · erros de prospecção · storytelling de venda curta",
-      "horario": "14/12 17:44"
-    },
-    {
-      "texto": "Proposta enviada de verdade para Barbearia The Rock",
-      "horario": "14/12 17:44"
-    },
-    {
-      "texto": "Proposta pronta para Barbearia The Rock",
-      "horario": "14/12 17:40"
     }
   ],
-  "leads": 46,
-  "propostas_enviadas": 43,
+  "leads": 47,
+  "propostas_enviadas": 44,
   "propostas_liberadas": 2,
-  "updatedAt": "2026-12-14T18:12:43.624-03:00"
+  "updatedAt": "2026-12-14T18:22:40.825-03:00"
 }
