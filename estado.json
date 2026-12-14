@@ -8,11 +8,19 @@
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Freela textos comerciais 24h — primeiro Pix em 24h",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "14/12 13:10",
+  "ultima_atividade_em": "14/12 13:20",
   "atividades_recentes": [
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "14/12 13:10"
+      "horario": "14/12 13:20"
+    },
+    {
+      "texto": "Ciclo das 13:20 deduplicado sem gastar nova criação",
+      "horario": "14/12 13:20"
+    },
+    {
+      "texto": "Proposta enviada de verdade para Studio KS",
+      "horario": "14/12 13:15"
     },
     {
       "texto": "Ciclo das 13:10 deduplicado sem gastar nova criação",
@@ -41,18 +49,10 @@
     {
       "texto": "Proposta enviada de verdade para Carla Miranda Lashes",
       "horario": "14/12 12:45"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: recuperar proposta parada · abordagem que gera resposta no WhatsApp · abordagem no Instagram DM",
-      "horario": "14/12 12:44"
-    },
-    {
-      "texto": "Ciclo das 12:40 deduplicado sem gastar nova criação",
-      "horario": "14/12 12:40"
     }
   ],
   "leads": 29,
   "propostas_enviadas": 28,
   "propostas_liberadas": 1,
-  "updatedAt": "2026-12-14T13:12:39.895000-03:00"
+  "updatedAt": "2026-12-14T13:22:40.376000-03:00"
 }
