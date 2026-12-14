@@ -8,11 +8,23 @@
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Freela textos comerciais 24h — primeiro Pix em 24h",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "14/12 13:40",
+  "ultima_atividade_em": "14/12 13:50",
   "atividades_recentes": [
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "14/12 13:40"
+      "horario": "14/12 13:50"
+    },
+    {
+      "texto": "Pesquisa objeção 'está caro': roteiro R$97 sem baixar preço",
+      "horario": "14/12 13:50"
+    },
+    {
+      "texto": "Sessão de aprendizado na internet: copy curta que vende · dor de salões e barbearias · dor de clínicas de estética",
+      "horario": "14/12 13:44"
+    },
+    {
+      "texto": "Proposta enviada de verdade para Espaço Sol Cabelo e Estética",
+      "horario": "14/12 13:44"
     },
     {
       "texto": "Ciclo das 13:40 deduplicado sem gastar nova criação",
@@ -37,22 +49,10 @@
     {
       "texto": "Ciclo das 13:20 deduplicado sem gastar nova criação",
       "horario": "14/12 13:20"
-    },
-    {
-      "texto": "Proposta enviada de verdade para Studio KS",
-      "horario": "14/12 13:15"
-    },
-    {
-      "texto": "Ciclo das 13:10 deduplicado sem gastar nova criação",
-      "horario": "14/12 13:10"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: objeção de preço · objeção já tenho · follow-up que não irrita",
-      "horario": "14/12 13:04"
     }
   ],
   "leads": 30,
   "propostas_enviadas": 29,
   "propostas_liberadas": 1,
-  "updatedAt": "2026-12-14T13:42:40.627000-03:00"
+  "updatedAt": "2026-12-14T13:52:40.495000-03:00"
 }
