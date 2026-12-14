@@ -6,10 +6,26 @@
   "state": "Trabalhando",
   "goal": 97,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Proposta pronta para Barbearia Lavigne - Guarulhos · Freela textos comerciais 24h — primeiro Pix em 24h",
-  "ultima_atividade": "Proposta pronta para Barbearia Lavigne - Guarulhos",
-  "ultima_atividade_em": "14/12 14:10",
+  "fazendo_agora": "Acabou de executar: Aprendeu com resultado real de vendas · Freela textos comerciais 24h — primeiro Pix em 24h",
+  "ultima_atividade": "Aprendeu com resultado real de vendas",
+  "ultima_atividade_em": "14/12 14:20",
   "atividades_recentes": [
+    {
+      "texto": "Aprendeu com resultado real de vendas",
+      "horario": "14/12 14:20"
+    },
+    {
+      "texto": "Proposta pronta para Estética S2B",
+      "horario": "14/12 14:20"
+    },
+    {
+      "texto": "Ciclo das 14:20 deduplicado sem gastar nova criação",
+      "horario": "14/12 14:20"
+    },
+    {
+      "texto": "Proposta enviada de verdade para Estética S2B",
+      "horario": "14/12 14:16"
+    },
     {
       "texto": "Proposta pronta para Barbearia Lavigne - Guarulhos",
       "horario": "14/12 14:10"
@@ -33,26 +49,10 @@
     {
       "texto": "Motor de vendas prospectou clientes na web",
       "horario": "14/12 14:00"
-    },
-    {
-      "texto": "Ciclo das 14:00 deduplicado sem gastar nova criação",
-      "horario": "14/12 14:00"
-    },
-    {
-      "texto": "Proposta enviada de verdade para Studio Elienai Ribeiro - Cílios Guarulhos",
-      "horario": "14/12 13:55"
-    },
-    {
-      "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "14/12 13:50"
-    },
-    {
-      "texto": "Pesquisa objeção 'está caro': roteiro R$97 sem baixar preço",
-      "horario": "14/12 13:50"
     }
   ],
-  "leads": 33,
-  "propostas_enviadas": 30,
+  "leads": 34,
+  "propostas_enviadas": 31,
   "propostas_liberadas": 3,
-  "updatedAt": "2026-12-14T14:12:41.445000-03:00"
+  "updatedAt": "2026-12-14T14:22:41.982000-03:00"
 }
