@@ -1,22 +1,26 @@
 {
   "life": 35,
-  "balance": 0.0,
+  "balance": 0,
   "evolution": 45.5,
   "learning": 77.2,
   "state": "Trabalhando",
-  "goal": 97.0,
+  "goal": 97,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Sessão de aprendizado na internet: gatilhos mentais éticos · qualificação de lead local · recuperar proposta parada · Freela textos comerciais 24h — primeiro Pix em 24h",
-  "ultima_atividade": "Sessão de aprendizado na internet: gatilhos mentais éticos · qualificação de lead local · recuperar proposta parada",
-  "ultima_atividade_em": "14/12 18:04",
+  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web — Freela textos comerciais 24h — primeiro Pix em 24h",
+  "ultima_atividade": "Motor de vendas prospectou clientes na web",
+  "ultima_atividade_em": "14/12 18:10",
   "atividades_recentes": [
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "14/12 18:10"
+    },
+    {
+      "texto": "Ciclo das 18:10 deduplicado sem gastar nova criação",
+      "horario": "14/12 18:10"
+    },
     {
       "texto": "Sessão de aprendizado na internet: gatilhos mentais éticos · qualificação de lead local · recuperar proposta parada",
       "horario": "14/12 18:04"
-    },
-    {
-      "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "14/12 18:00"
     },
     {
       "texto": "Ciclo das 18:00 deduplicado sem gastar nova criação",
@@ -45,14 +49,10 @@
     {
       "texto": "Proposta pronta para Barbearia The Rock",
       "horario": "14/12 17:40"
-    },
-    {
-      "texto": "Ciclo das 17:40 deduplicado sem gastar nova criação",
-      "horario": "14/12 17:40"
     }
   ],
   "leads": 46,
   "propostas_enviadas": 43,
   "propostas_liberadas": 2,
-  "updatedAt": "2026-12-14T18:08:29.339000-03:00"
+  "updatedAt": "2026-12-14T18:12:43.624-03:00"
 }
