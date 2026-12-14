@@ -1,18 +1,30 @@
 {
   "life": 35,
   "balance": 0,
-  "evolution": 44.3,
+  "evolution": 45.5,
   "learning": 77.2,
   "state": "Trabalhando",
   "goal": 97,
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Freela textos comerciais 24h — primeiro Pix em 24h",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "14/12 12:20",
+  "ultima_atividade_em": "14/12 12:30",
   "atividades_recentes": [
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "14/12 12:20"
+      "horario": "14/12 12:30"
+    },
+    {
+      "texto": "Ciclo das 12:30 deduplicado sem gastar nova criação",
+      "horario": "14/12 12:30"
+    },
+    {
+      "texto": "Sessão de aprendizado na internet: venda consultiva descoberta · negociação sem baixar preço · primeira mensagem personalizada",
+      "horario": "14/12 12:24"
+    },
+    {
+      "texto": "Proposta enviada de verdade para Barbearia Rafael",
+      "horario": "14/12 12:23"
     },
     {
       "texto": "Ciclo das 12:20 deduplicado sem gastar nova criação",
@@ -37,22 +49,10 @@
     {
       "texto": "Motor de vendas prospectou clientes na web",
       "horario": "14/12 11:50"
-    },
-    {
-      "texto": "Âncora R$120/R$160 confirmada vira roteiro D+1/D+3 do pacote R$97",
-      "horario": "14/12 11:50"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: dor de clínicas de estética · dor de restaurantes e pizzarias · agendamento online que converte",
-      "horario": "14/12 11:44"
-    },
-    {
-      "texto": "Ciclo das 11:40 deduplicado sem gastar nova criação",
-      "horario": "14/12 11:40"
     }
   ],
   "leads": 29,
   "propostas_enviadas": 28,
   "propostas_liberadas": 1,
-  "updatedAt": "2026-12-14T12:22:40.879000-03:00"
+  "updatedAt": "2026-12-14T12:32:40.263000-03:00"
 }
