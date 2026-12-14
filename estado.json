@@ -6,10 +6,18 @@
   "state": "Trabalhando",
   "goal": 97,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Proposta enviada de verdade para Carla Miranda Lashes · Freela textos comerciais 24h — primeiro Pix em 24h",
-  "ultima_atividade": "Proposta enviada de verdade para Carla Miranda Lashes",
-  "ultima_atividade_em": "14/12 12:45",
+  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Freela textos comerciais 24h — primeiro Pix em 24h",
+  "ultima_atividade": "Motor de vendas prospectou clientes na web",
+  "ultima_atividade_em": "14/12 12:50",
   "atividades_recentes": [
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "14/12 12:50"
+    },
+    {
+      "texto": "Pesquisa afiliados e objeções: roteiro de 5 passos para textos R$97 sem baixar preço",
+      "horario": "14/12 12:50"
+    },
     {
       "texto": "Proposta enviada de verdade para Carla Miranda Lashes",
       "horario": "14/12 12:45"
@@ -17,10 +25,6 @@
     {
       "texto": "Sessão de aprendizado na internet: recuperar proposta parada · abordagem que gera resposta no WhatsApp · abordagem no Instagram DM",
       "horario": "14/12 12:44"
-    },
-    {
-      "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "14/12 12:40"
     },
     {
       "texto": "Ciclo das 12:40 deduplicado sem gastar nova criação",
@@ -45,14 +49,10 @@
     {
       "texto": "Ciclo das 12:10 deduplicado sem gastar nova criação",
       "horario": "14/12 12:10"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: Google perfil de empresa local · Instagram para negócio local · reativação de cliente sumido",
-      "horario": "14/12 12:04"
     }
   ],
   "leads": 29,
   "propostas_enviadas": 28,
   "propostas_liberadas": 1,
-  "updatedAt": "2026-12-14T12:46:07.324000-03:00"
+  "updatedAt": "2026-12-14T12:52:41.653000-03:00"
 }
