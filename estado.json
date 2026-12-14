@@ -6,13 +6,29 @@
   "state": "Trabalhando",
   "goal": 97,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Freela textos comerciais 24h — primeiro Pix em 24h",
-  "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "14/12 15:00",
+  "fazendo_agora": "Acabou de executar: Proposta pronta para Isabela Silva • Cílios&Sobrancelhas · Freela textos comerciais 24h — primeiro Pix em 24h",
+  "ultima_atividade": "Proposta pronta para Isabela Silva • Cílios&Sobrancelhas",
+  "ultima_atividade_em": "14/12 15:10",
   "atividades_recentes": [
     {
+      "texto": "Proposta pronta para Isabela Silva • Cílios&Sobrancelhas",
+      "horario": "14/12 15:10"
+    },
+    {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "14/12 15:00"
+      "horario": "14/12 15:10"
+    },
+    {
+      "texto": "Ciclo das 15:10 deduplicado sem gastar nova criação",
+      "horario": "14/12 15:10"
+    },
+    {
+      "texto": "Proposta enviada de verdade para Isabela Silva • Cílios&Sobrancelhas",
+      "horario": "14/12 15:05"
+    },
+    {
+      "texto": "Sessão de aprendizado na internet: oferta irresistível enxuta · demonstração que fecha · recorrência e assinatura local",
+      "horario": "14/12 15:04"
     },
     {
       "texto": "Ciclo das 15:00 deduplicado sem gastar nova criação",
@@ -33,26 +49,10 @@
     {
       "texto": "Roteiro diagnóstico de objeção R$97 — causa antes do preço, sem nova frente de audiência",
       "horario": "14/12 14:50"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: negociação sem baixar preço · primeira mensagem personalizada · horário e cadência de contato",
-      "horario": "14/12 14:44"
-    },
-    {
-      "texto": "Ciclo das 14:40 deduplicado sem gastar nova criação",
-      "horario": "14/12 14:40"
-    },
-    {
-      "texto": "Ciclo das 14:30 deduplicado sem gastar nova criação",
-      "horario": "14/12 14:30"
-    },
-    {
-      "texto": "Proposta enviada de verdade para Barbearia Lavigne - Guarulhos",
-      "horario": "14/12 14:25"
     }
   ],
-  "leads": 35,
-  "propostas_enviadas": 33,
+  "leads": 36,
+  "propostas_enviadas": 34,
   "propostas_liberadas": 2,
-  "updatedAt": "2026-12-14T15:02:43.729000-03:00"
+  "updatedAt": "2026-12-14T15:12:44.783000-03:00"
 }
