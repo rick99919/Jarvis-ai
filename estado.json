@@ -6,10 +6,22 @@
   "state": "Trabalhando",
   "goal": 97,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Proposta pronta para Day Instituto de Beleza - Guarulhos — Freela textos comerciais 24h — primeiro Pix em 24h",
-  "ultima_atividade": "Proposta pronta para Day Instituto de Beleza - Guarulhos",
-  "ultima_atividade_em": "14/12 18:50",
+  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web — Freela textos comerciais 24h — primeiro Pix em 24h",
+  "ultima_atividade": "Motor de vendas prospectou clientes na web",
+  "ultima_atividade_em": "14/12 19:00",
   "atividades_recentes": [
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "14/12 19:00"
+    },
+    {
+      "texto": "Ciclo das 19:00 deduplicado sem gastar nova criação",
+      "horario": "14/12 19:00"
+    },
+    {
+      "texto": "Proposta enviada de verdade para Day Instituto de Beleza - Guarulhos",
+      "horario": "14/12 18:57"
+    },
     {
       "texto": "Proposta pronta para Day Instituto de Beleza - Guarulhos",
       "horario": "14/12 18:50"
@@ -37,22 +49,10 @@
     {
       "texto": "Ciclo das 18:40 deduplicado sem gastar nova criação",
       "horario": "14/12 18:40"
-    },
-    {
-      "texto": "Ciclo das 18:30 deduplicado sem gastar nova criação",
-      "horario": "14/12 18:30"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: abordagem que gera resposta no WhatsApp · abordagem no Instagram DM · objeção de preço",
-      "horario": "14/12 18:24"
-    },
-    {
-      "texto": "Proposta enviada de verdade para Studio Las Lins - Cílios Guarulhos",
-      "horario": "14/12 18:24"
     }
   ],
   "leads": 48,
   "propostas_enviadas": 45,
   "propostas_liberadas": 2,
-  "updatedAt": "2026-12-14T18:52:42.523000-03:00"
+  "updatedAt": "2026-12-14T19:02:41.905000-03:00"
 }
