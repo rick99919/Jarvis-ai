@@ -8,11 +8,19 @@
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web — Freela textos comerciais 24h — primeiro Pix em 24h",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "14/12 19:20",
+  "ultima_atividade_em": "14/12 19:30",
   "atividades_recentes": [
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "14/12 19:20"
+      "horario": "14/12 19:30"
+    },
+    {
+      "texto": "Ciclo das 19:30 deduplicado sem gastar nova criação",
+      "horario": "14/12 19:30"
+    },
+    {
+      "texto": "Sessão de aprendizado na internet: horário e cadência de contato · oferta irresistível enxuta · demonstração que fecha",
+      "horario": "14/12 19:24"
     },
     {
       "texto": "Ciclo das 19:20 deduplicado sem gastar nova criação",
@@ -41,18 +49,10 @@
     {
       "texto": "Motor de vendas prospectou clientes na web",
       "horario": "14/12 18:50"
-    },
-    {
-      "texto": "Pesquisei micro-SaaS e criei roteiro para objeção sócio nos textos R$97",
-      "horario": "14/12 18:50"
-    },
-    {
-      "texto": "Proposta enviada de verdade para Day Instituto de Beleza - Guarulhos",
-      "horario": "14/12 18:47"
     }
   ],
   "leads": 48,
   "propostas_enviadas": 45,
   "propostas_liberadas": 2,
-  "updatedAt": "2026-12-14T19:22:42.181000-03:00"
+  "updatedAt": "2026-12-14T19:32:40.572000-03:00"
 }
