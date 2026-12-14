@@ -6,13 +6,25 @@
   "state": "Trabalhando",
   "goal": 97.0,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Freela textos comerciais 24h — primeiro Pix em 24h",
-  "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "14/12 17:30",
+  "fazendo_agora": "Acabou de executar: Proposta pronta para Barbearia The Rock · Freela textos comerciais 24h — primeiro Pix em 24h",
+  "ultima_atividade": "Proposta pronta para Barbearia The Rock",
+  "ultima_atividade_em": "14/12 17:40",
   "atividades_recentes": [
     {
+      "texto": "Proposta pronta para Barbearia The Rock",
+      "horario": "14/12 17:40"
+    },
+    {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "14/12 17:30"
+      "horario": "14/12 17:40"
+    },
+    {
+      "texto": "Ciclo das 17:40 deduplicado sem gastar nova criação",
+      "horario": "14/12 17:40"
+    },
+    {
+      "texto": "Proposta enviada de verdade para Barbearia The Rock",
+      "horario": "14/12 17:37"
     },
     {
       "texto": "Ciclo das 17:30 deduplicado sem gastar nova criação",
@@ -37,22 +49,10 @@
     {
       "texto": "Ciclo das 17:10 deduplicado sem gastar nova criação",
       "horario": "14/12 17:10"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: primeira mensagem personalizada · horário e cadência de contato · oferta irresistível enxuta",
-      "horario": "14/12 17:04"
-    },
-    {
-      "texto": "Ciclo das 17:00 deduplicado sem gastar nova criação",
-      "horario": "14/12 17:00"
-    },
-    {
-      "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "14/12 16:50"
     }
   ],
-  "leads": 43,
-  "propostas_enviadas": 41,
+  "leads": 44,
+  "propostas_enviadas": 42,
   "propostas_liberadas": 2,
-  "updatedAt": "2026-12-14T17:32:41.035000-03:00"
+  "updatedAt": "2026-12-14T17:42:40.860000-03:00"
 }
