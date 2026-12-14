@@ -6,23 +6,53 @@
   "state": "Trabalhando",
   "goal": 97.0,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Freela textos comerciais 24h — primeiro Pix em 24h",
-  "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "14/12 15:40",
+  "fazendo_agora": "Acabou de executar: Proposta enviada de verdade para Baianos do Corte · Freela textos comerciais 24h — primeiro Pix em 24h",
+  "ultima_atividade": "Proposta enviada de verdade para Baianos do Corte",
+  "ultima_atividade_em": "14/12 15:51",
   "atividades_recentes": [
-    {"texto": "Motor de vendas prospectou clientes na web", "horario": "14/12 15:40"},
-    {"texto": "Ciclo das 15:40 deduplicado sem gastar nova criação", "horario": "14/12 15:40"},
-    {"texto": "Proposta pronta para Na Régua Barbearia", "horario": "14/12 15:30"},
-    {"texto": "Ciclo das 15:30 deduplicado sem gastar nova criação", "horario": "14/12 15:30"},
-    {"texto": "Proposta enviada de verdade para Na Régua Barbearia", "horario": "14/12 15:25"},
-    {"texto": "Sessão de aprendizado na internet: indicação e boca a boca · atendimento rápido converte · erros de prospecção", "horario": "14/12 15:24"},
-    {"texto": "Proposta pronta para Paulynha Cabeleireira Estética", "horario": "14/12 15:20"},
-    {"texto": "Ciclo das 15:20 deduplicado sem gastar nova criação", "horario": "14/12 15:20"},
-    {"texto": "Proposta enviada de verdade para Paulynha Cabeleireira Estética", "horario": "14/12 15:14"},
-    {"texto": "Proposta pronta para Isabela Silva • Cílios&Sobrancelhas", "horario": "14/12 15:10"}
+    {
+      "texto": "Proposta enviada de verdade para Baianos do Corte",
+      "horario": "14/12 15:51"
+    },
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "14/12 15:50"
+    },
+    {
+      "texto": "Pesquisa agentes IA e objeção real: variante C diagnóstica textos R$97",
+      "horario": "14/12 15:50"
+    },
+    {
+      "texto": "Sessão de aprendizado na internet: storytelling de venda curta · gatilhos mentais éticos · qualificação de lead local",
+      "horario": "14/12 15:44"
+    },
+    {
+      "texto": "Ciclo das 15:40 deduplicado sem gastar nova criação",
+      "horario": "14/12 15:40"
+    },
+    {
+      "texto": "Proposta pronta para Na Régua Barbearia",
+      "horario": "14/12 15:30"
+    },
+    {
+      "texto": "Ciclo das 15:30 deduplicado sem gastar nova criação",
+      "horario": "14/12 15:30"
+    },
+    {
+      "texto": "Proposta enviada de verdade para Na Régua Barbearia",
+      "horario": "14/12 15:25"
+    },
+    {
+      "texto": "Sessão de aprendizado na internet: indicação e boca a boca · atendimento rápido converte · erros de prospecção",
+      "horario": "14/12 15:24"
+    },
+    {
+      "texto": "Proposta pronta para Paulynha Cabeleireira Estética",
+      "horario": "14/12 15:20"
+    }
   ],
   "leads": 38,
   "propostas_enviadas": 36,
   "propostas_liberadas": 2,
-  "updatedAt": "2026-12-14T15:42:39.725000-03:00"
+  "updatedAt": "2026-12-14T15:52:43.134000-03:00"
 }
