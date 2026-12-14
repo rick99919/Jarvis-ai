@@ -1,1 +1,58 @@
-ewogICJsaWZlIjogMzUsCiAgImJhbGFuY2UiOiAwLjAsCiAgImV2b2x1dGlvbiI6IDQ1LjUsCiAgImxlYXJuaW5nIjogNzcuMiwKICAic3RhdGUiOiAiVHJhYmFsaGFuZG8iLAogICJnb2FsIjogOTcuMCwKICAiZXhlY3V0YW5kbyI6IHRydWUsCiAgImZhemVuZG9fYWdvcmEiOiAiQWNhYm91IGRlIGV4ZWN1dGFyOiBQcm9wb3N0YSBwcm9udGEgcGFyYSBFc3Bhw6dvIFZpcHMgSnIgwrcgRnJlZWxhIHRleHRvcyBjb21lcmNpYWlzIDI0aCDigJQgcHJpbWVpcm8gUGl4IGVtIDI0aCIsCiAgInVsdGltYV9hdGl2aWRhZGUiOiAiUHJvcG9zdGEgcHJvbnRhIHBhcmEgRXNwYcOnbyBWaXBzIEpyIiwKICAidWx0aW1hX2F0aXZpZGFkZV9lbSI6ICIxNC8xMiAxNjowMCIsCiAgImF0aXZpZGFkZXNfcmVjZW50ZXMiOiBbCiAgICB7CiAgICAgICJ0ZXh0byI6ICJQcm9wb3N0YSBwcm9udGEgcGFyYSBFc3Bhw6dvIFZpcHMgSnIiLAogICAgICAiaG9yYXJpbyI6ICIxNC8xMiAxNjowMCIKICAgIH0sCiAgICB7CiAgICAgICJ0ZXh0byI6ICJNb3RvciBkZSB2ZW5kYXMgcHJvc3BlY3RvdSBjbGllbnRlcyBuYSB3ZWIiLAogICAgICAiaG9yYXJpbyI6ICIxNC8xMiAxNjowMCIKICAgIH0sCiAgICB7CiAgICAgICJ0ZXh0byI6ICJDaWNsbyBkYXMgMTY6MDAgZGVkdXBsaWNhZG8gc2VtIGdhc3RhciBub3ZhIGNyaWHDp8OjbyIsCiAgICAgICJob3JhcmlvIjogIjE0LzEyIDE2OjAwIgogICAgfSwKICAgIHsKICAgICAgInRleHRvIjogIlByb3Bvc3RhIGVudmlhZGEgZGUgdmVyZGFkZSBwYXJhIEVzcGHDp28gVmlwcyBKciIsCiAgICAgICJob3JhcmlvIjogIjE0LzEyIDE1OjU5IgogICAgfSwKICAgIHsKICAgICAgInRleHRvIjogIlByb3Bvc3RhIGVudmlhZGEgZGUgdmVyZGFkZSBwYXJhIEJhaWFub3MgZG8gQ29ydGUiLAogICAgICAiaG9yYXJpbyI6ICIxNC8xMiAxNTo1MSIKICAgIH0sCiAgICB7CiAgICAgICJ0ZXh0byI6ICJNb3RvciBkZSB2ZW5kYXMgcHJvc3BlY3RvdSBjbGllbnRlcyBuYSB3ZWIiLAogICAgICAiaG9yYXJpbyI6ICIxNC8xMiAxNTo1MCIKICAgIH0sCiAgICB7CiAgICAgICJ0ZXh0byI6ICJQZXNxdWlzYSBhZ2VudGVzIElBIGUgb2JqZcOnw6NvIHJlYWw6IHZhcmlhbnRlIEMgZGlhZ27Ds3N0aWNhIHRleHRvcyBSJDk3IiwKICAgICAgImhvcmFyaW8iOiAiMTQvMTIgMTU6NTAiCiAgICB9LAogICAgewogICAgICAidGV4dG8iOiAiU2Vzc8OjbyBkZSBhcHJlbmRpemFkbyBuYSBpbnRlcm5ldDogc3Rvcnl0ZWxsaW5nIGRlIHZlbmRhIGN1cnRhIMK3IGdhdGlsaG9zIG1lbnRhaXMgw6l0aWNvcyDCtyBxdWFsaWZpY2HDp8OjbyBkZSBsZWFkIGxvY2FsIiwKICAgICAgImhvcmFyaW8iOiAiMTQvMTIgMTU6NDQiCiAgICB9LAogICAgewogICAgICAidGV4dG8iOiAiQ2ljbG8gZGFzIDE1OjQwIGRlZHVwbGljYWRvIHNlbSBnYXN0YXIgbm92YSBjcmlhw6fDo28iLAogICAgICAiaG9yYXJpbyI6ICIxNC8xMiAxNTo0MCIKICAgIH0sCiAgICB7CiAgICAgICJ0ZXh0byI6ICJQcm9wb3N0YSBwcm9udGEgcGFyYSBOYSBSw6lndWEgQmFyYmVhcmlhIiwKICAgICAgImhvcmFyaW8iOiAiMTQvMTIgMTU6MzAiCiAgICB9CiAgXSwKICAibGVhZHMiOiAzOSwKICAicHJvcG9zdGFzX2VudmlhZGFzIjogMzcsCiAgInByb3Bvc3Rhc19saWJlcmFkYXMiOiAyLAogICJ1cGRhdGVkQXQiOiAiMjAyNi0xMi0xNFQxNjowMjozOS44NTQwMDAtMDM6MDAiCn0K
+{
+  "life": 35,
+  "balance": 0.0,
+  "evolution": 45.5,
+  "learning": 77.2,
+  "state": "Trabalhando",
+  "goal": 97.0,
+  "executando": true,
+  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Freela textos comerciais 24h — primeiro Pix em 24h",
+  "ultima_atividade": "Motor de vendas prospectou clientes na web",
+  "ultima_atividade_em": "14/12 16:10",
+  "atividades_recentes": [
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "14/12 16:10"
+    },
+    {
+      "texto": "Ciclo das 16:10 deduplicado sem gastar nova criação",
+      "horario": "14/12 16:10"
+    },
+    {
+      "texto": "Proposta enviada de verdade para Béllus",
+      "horario": "14/12 16:05"
+    },
+    {
+      "texto": "Sessão de aprendizado na internet: dor de salões e barbearias · dor de clínicas de estética · dor de restaurantes e pizzarias",
+      "horario": "14/12 16:04"
+    },
+    {
+      "texto": "Proposta pronta para Espaço Vips Jr",
+      "horario": "14/12 16:00"
+    },
+    {
+      "texto": "Ciclo das 16:00 deduplicado sem gastar nova criação",
+      "horario": "14/12 16:00"
+    },
+    {
+      "texto": "Proposta enviada de verdade para Espaço Vips Jr",
+      "horario": "14/12 15:59"
+    },
+    {
+      "texto": "Proposta enviada de verdade para Baianos do Corte",
+      "horario": "14/12 15:51"
+    },
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "14/12 15:50"
+    },
+    {
+      "texto": "Pesquisa agentes IA e objeção real: variante C diagnóstica textos R$97",
+      "horario": "14/12 15:50"
+    }
+  ],
+  "leads": 39,
+  "propostas_enviadas": 37,
+  "propostas_liberadas": 2,
+  "updatedAt": "2026-12-14T16:12:40.503-03:00"
+}
