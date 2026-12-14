@@ -6,10 +6,30 @@
   "state": "Trabalhando",
   "goal": 97,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Freela textos comerciais 24h — primeiro Pix em 24h",
-  "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "14/12 13:50",
+  "fazendo_agora": "Acabou de executar: Proposta pronta para Studio Elienai Ribeiro - Cílios Guarulhos · Freela textos comerciais 24h — primeiro Pix em 24h",
+  "ultima_atividade": "Proposta pronta para Studio Elienai Ribeiro - Cílios Guarulhos",
+  "ultima_atividade_em": "14/12 14:00",
   "atividades_recentes": [
+    {
+      "texto": "Proposta pronta para Studio Elienai Ribeiro - Cílios Guarulhos",
+      "horario": "14/12 14:00"
+    },
+    {
+      "texto": "Proposta pronta para Studio ByPedroso - Cílios Guarulhos",
+      "horario": "14/12 14:00"
+    },
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "14/12 14:00"
+    },
+    {
+      "texto": "Ciclo das 14:00 deduplicado sem gastar nova criação",
+      "horario": "14/12 14:00"
+    },
+    {
+      "texto": "Proposta enviada de verdade para Studio Elienai Ribeiro - Cílios Guarulhos",
+      "horario": "14/12 13:55"
+    },
     {
       "texto": "Motor de vendas prospectou clientes na web",
       "horario": "14/12 13:50"
@@ -29,30 +49,10 @@
     {
       "texto": "Ciclo das 13:40 deduplicado sem gastar nova criação",
       "horario": "14/12 13:40"
-    },
-    {
-      "texto": "Proposta pronta para Studio Solar - Cílios Guarulhos",
-      "horario": "14/12 13:30"
-    },
-    {
-      "texto": "Ciclo das 13:30 deduplicado sem gastar nova criação",
-      "horario": "14/12 13:30"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: fechamento com Pix · prova social que vende · precificação de serviço local",
-      "horario": "14/12 13:24"
-    },
-    {
-      "texto": "Proposta enviada de verdade para Studio Solar - Cílios Guarulhos",
-      "horario": "14/12 13:24"
-    },
-    {
-      "texto": "Ciclo das 13:20 deduplicado sem gastar nova criação",
-      "horario": "14/12 13:20"
     }
   ],
-  "leads": 30,
-  "propostas_enviadas": 29,
-  "propostas_liberadas": 1,
-  "updatedAt": "2026-12-14T13:52:40.495000-03:00"
+  "leads": 32,
+  "propostas_enviadas": 30,
+  "propostas_liberadas": 2,
+  "updatedAt": "2026-12-14T14:02:41.954000-03:00"
 }
