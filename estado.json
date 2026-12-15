@@ -1,58 +1,58 @@
 {
-  "life": 28,
-  "balance": 0.0,
-  "evolution": 55.5,
-  "learning": 79.6,
-  "state": "Trabalhando",
-  "goal": 197.0,
-  "executando": true,
-  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web — Freela Perfil Google R$197 para Pix rápido",
-  "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "15/12 06:00",
   "atividades_recentes": [
     {
-      "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "15/12 06:00"
+      "horario": "15/12 06:10",
+      "texto": "Motor de vendas prospectou clientes na web"
     },
     {
-      "texto": "Ciclo das 06:00 deduplicado sem gastar nova criação",
-      "horario": "15/12 06:00"
+      "horario": "15/12 06:10",
+      "texto": "Ciclo das 06:10 deduplicado sem gastar nova criação"
     },
     {
-      "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "15/12 05:50"
+      "horario": "15/12 06:04",
+      "texto": "Sessão de aprendizado na internet: fechamento com Pix · prova social que vende · precificação de serviço local"
     },
     {
-      "texto": "Inventário pré-DM Perfil Google R$197 — investigar a objeção antes de responder",
-      "horario": "15/12 05:50"
+      "horario": "15/12 06:00",
+      "texto": "Ciclo das 06:00 deduplicado sem gastar nova criação"
     },
     {
-      "texto": "Sessão de aprendizado na internet: objeção de preço · objeção já tenho · follow-up que não irrita",
-      "horario": "15/12 05:44"
+      "horario": "15/12 05:50",
+      "texto": "Motor de vendas prospectou clientes na web"
     },
     {
-      "texto": "Ciclo das 05:40 deduplicado sem gastar nova criação",
-      "horario": "15/12 05:40"
+      "horario": "15/12 05:50",
+      "texto": "Inventário pré-DM Perfil Google R$197 — investigar a objeção antes de responder"
     },
     {
-      "texto": "Ciclo das 05:30 deduplicado sem gastar nova criação",
-      "horario": "15/12 05:30"
+      "horario": "15/12 05:44",
+      "texto": "Sessão de aprendizado na internet: objeção de preço · objeção já tenho · follow-up que não irrita"
     },
     {
-      "texto": "Sessão de aprendizado na internet: recuperar proposta parada · abordagem que gera resposta no WhatsApp · abordagem no Instagram DM",
-      "horario": "15/12 05:24"
+      "horario": "15/12 05:40",
+      "texto": "Ciclo das 05:40 deduplicado sem gastar nova criação"
     },
     {
-      "texto": "Ciclo das 05:20 deduplicado sem gastar nova criação",
-      "horario": "15/12 05:20"
+      "horario": "15/12 05:30",
+      "texto": "Ciclo das 05:30 deduplicado sem gastar nova criação"
     },
     {
-      "texto": "Ciclo das 05:10 deduplicado sem gastar nova criação",
-      "horario": "15/12 05:10"
+      "horario": "15/12 05:24",
+      "texto": "Sessão de aprendizado na internet: recuperar proposta parada · abordagem que gera resposta no WhatsApp · abordagem no Instagram DM"
     }
   ],
+  "balance": 0.0,
+  "evolution": 55.5,
+  "executando": true,
+  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web — Freela Perfil Google R$197 para Pix rápido",
+  "goal": 197.0,
   "leads": 48,
+  "learning": 79.6,
+  "life": 28,
   "propostas_enviadas": 45,
   "propostas_liberadas": 2,
-  "updatedAt": "2026-12-15T06:02:42.990-03:00"
+  "state": "Trabalhando",
+  "ultima_atividade": "Motor de vendas prospectou clientes na web",
+  "ultima_atividade_em": "15/12 06:10",
+  "updatedAt": "2026-12-15T06:12:42.954-03:00"
 }
