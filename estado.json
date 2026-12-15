@@ -1,8 +1,16 @@
 {
   "atividades_recentes": [
     {
-      "horario": "15/12 16:41",
+      "horario": "15/12 16:51",
       "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "15/12 16:51",
+      "texto": "Pesquisei micro-SaaS e a objeção do sócio e criei roteiro sem desconto para o Perfil Google R$197"
+    },
+    {
+      "horario": "15/12 16:46",
+      "texto": "Sessão de aprendizado na internet: horário e cadência de contato · oferta irresistível enxuta · demonstração que fecha"
     },
     {
       "horario": "15/12 16:40",
@@ -31,14 +39,6 @@
     {
       "horario": "15/12 16:05",
       "texto": "Sessão de aprendizado na internet: objeção já tenho · follow-up que não irrita · fechamento com Pix"
-    },
-    {
-      "horario": "15/12 16:00",
-      "texto": "Ciclo das 16:00 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "15/12 15:59",
-      "texto": "Proposta enviada de verdade para Estética Avançada Castro e Studio Zanny"
     }
   ],
   "balance": 144.0,
@@ -53,6 +53,6 @@
   "propostas_liberadas": 2,
   "state": "Trabalhando",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "15/12 16:41",
-  "updatedAt": "2026-12-15T16:42:43.746000-03:00"
+  "ultima_atividade_em": "15/12 16:51",
+  "updatedAt": "2026-12-15T16:52:45.822000-03:00"
 }
