@@ -1,8 +1,16 @@
 {
   "atividades_recentes": [
     {
-      "horario": "15/12 11:20",
+      "horario": "15/12 11:30",
       "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "15/12 11:30",
+      "texto": "Ciclo das 11:30 deduplicado sem gastar nova criação"
+    },
+    {
+      "horario": "15/12 11:25",
+      "texto": "Sessão de aprendizado na internet: dor de clínicas de estética · dor de restaurantes e pizzarias · agendamento online que converte"
     },
     {
       "horario": "15/12 11:20",
@@ -31,14 +39,6 @@
     {
       "horario": "15/12 10:51",
       "texto": "Motor de vendas prospectou clientes na web"
-    },
-    {
-      "horario": "15/12 10:51",
-      "texto": "Pesquisa afiliados paga? Cálculo para R$197 e decisão de manter Perfil Google"
-    },
-    {
-      "horario": "15/12 10:44",
-      "texto": "Sessão de aprendizado na internet: fechamento com Pix · prova social que vende · follow-up que não irrita"
     }
   ],
   "balance": 0.0,
@@ -53,6 +53,6 @@
   "propostas_liberadas": 2,
   "state": "Trabalhando",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "15/12 11:20",
-  "updatedAt": "2026-12-15T11:24:16.773000-03:00"
+  "ultima_atividade_em": "15/12 11:30",
+  "updatedAt": "2026-12-15T11:32:43.415000-03:00"
 }
