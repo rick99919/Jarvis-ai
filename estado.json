@@ -1,15 +1,23 @@
 {
   "life": 28,
   "balance": 0.0,
-  "evolution": 58.1,
-  "learning": 79.6,
+  "evolution": 59.9,
+  "learning": 82,
   "state": "Trabalhando",
   "goal": 197.0,
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web — Freela Perfil Google R$197 para Pix rápido",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "15/12 13:50",
+  "ultima_atividade_em": "15/12 14:00",
   "atividades_recentes": [
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "15/12 14:00"
+    },
+    {
+      "texto": "Ciclo das 14:00 deduplicado sem gastar nova criação",
+      "horario": "15/12 14:00"
+    },
     {
       "texto": "Motor de vendas prospectou clientes na web",
       "horario": "15/12 13:50"
@@ -41,18 +49,10 @@
     {
       "texto": "Ciclo das 13:20 deduplicado sem gastar nova criação",
       "horario": "15/12 13:20"
-    },
-    {
-      "texto": "Ciclo das 13:10 deduplicado sem gastar nova criação",
-      "horario": "15/12 13:10"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: erros de prospecção · storytelling de venda curta · gatilhos mentais éticos",
-      "horario": "15/12 13:04"
     }
   ],
   "leads": 58,
   "propostas_enviadas": 55,
   "propostas_liberadas": 2,
-  "updatedAt": "2026-12-15T13:52:42.600000-03:00"
+  "updatedAt": "2026-12-15T14:02:41.643000-03:00"
 }
