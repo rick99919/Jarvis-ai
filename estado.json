@@ -1,15 +1,23 @@
 {
   "life": 28,
-  "balance": 0.0,
+  "balance": 0,
   "evolution": 55.5,
   "learning": 79.6,
   "state": "Trabalhando",
-  "goal": 197.0,
+  "goal": 197,
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web — Freela Perfil Google R$197 para Pix rápido",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "15/12 00:50",
+  "ultima_atividade_em": "15/12 01:00",
   "atividades_recentes": [
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "15/12 01:00"
+    },
+    {
+      "texto": "Alvos Perfil Google R$197: barbearias e salões com fato verificável + DM pronta",
+      "horario": "15/12 01:00"
+    },
     {
       "texto": "Motor de vendas prospectou clientes na web",
       "horario": "15/12 00:50"
@@ -41,18 +49,10 @@
     {
       "texto": "DM pronta Perfil Google R$197 — primeira abordagem para negócio local novo",
       "horario": "15/12 00:10"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: dor de restaurantes e pizzarias · agendamento online que converte · Google perfil de empresa local",
-      "horario": "15/12 00:04"
-    },
-    {
-      "texto": "Memória consolidada sem perder o importante",
-      "horario": "15/12 00:01"
     }
   ],
   "leads": 48,
   "propostas_enviadas": 45,
   "propostas_liberadas": 2,
-  "updatedAt": "2026-12-15T00:52:39.522000-03:00"
+  "updatedAt": "2026-12-15T01:02:40.148000-03:00"
 }
