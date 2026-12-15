@@ -1,8 +1,16 @@
 {
   "atividades_recentes": [
     {
-      "horario": "15/12 12:00",
+      "horario": "15/12 12:10",
       "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "15/12 12:10",
+      "texto": "Ciclo das 12:10 deduplicado sem gastar nova criação"
+    },
+    {
+      "horario": "15/12 12:05",
+      "texto": "Sessão de aprendizado na internet: venda consultiva descoberta · negociação sem baixar preço · primeira mensagem personalizada"
     },
     {
       "horario": "15/12 12:00",
@@ -31,14 +39,6 @@
     {
       "horario": "15/12 11:39",
       "texto": "Proposta enviada de verdade para Fly Clínica Médica e Estética"
-    },
-    {
-      "horario": "15/12 11:30",
-      "texto": "Ciclo das 11:30 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "15/12 11:25",
-      "texto": "Sessão de aprendizado na internet: dor de clínicas de estética · dor de restaurantes e pizzarias · agendamento online que converte"
     }
   ],
   "balance": 0.0,
@@ -53,6 +53,6 @@
   "propostas_liberadas": 2,
   "state": "Trabalhando",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "15/12 12:00",
-  "updatedAt": "2026-12-15T12:02:44.295000-03:00"
+  "ultima_atividade_em": "15/12 12:10",
+  "updatedAt": "2026-12-15T12:12:42.849000-03:00"
 }
