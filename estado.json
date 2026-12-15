@@ -1,8 +1,16 @@
 {
   "atividades_recentes": [
     {
-      "horario": "15/12 17:01",
+      "horario": "15/12 17:11",
       "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "15/12 17:11",
+      "texto": "DM pronta Perfil Google R$197 — próximo lead de beleza com lacuna conferida"
+    },
+    {
+      "horario": "15/12 17:05",
+      "texto": "Sessão de aprendizado na internet: atendimento rápido converte · recorrência e assinatura local · indicação e boca a boca"
     },
     {
       "horario": "15/12 17:00",
@@ -31,14 +39,6 @@
     {
       "horario": "15/12 16:25",
       "texto": "Sessão de aprendizado na internet: prova social que vende · precificação de serviço local · copy curta que vende"
-    },
-    {
-      "horario": "15/12 16:20",
-      "texto": "Preparei follow-up D+3 com saída fácil para retomar quem não respondeu"
-    },
-    {
-      "horario": "15/12 16:10",
-      "texto": "Abordagem Perfil Google R$197 para salão sem serviços listados"
     }
   ],
   "balance": 144.0,
@@ -53,6 +53,6 @@
   "propostas_liberadas": 2,
   "state": "Trabalhando",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "15/12 17:01",
-  "updatedAt": "2026-12-15T17:02:43.234000-03:00"
+  "ultima_atividade_em": "15/12 17:11",
+  "updatedAt": "2026-12-15T17:12:45.602000-03:00"
 }
