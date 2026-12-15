@@ -1,58 +1,58 @@
 {
-  "atividades_recentes": [
-    {
-      "horario": "15/12 12:20",
-      "texto": "Motor de vendas prospectou clientes na web"
-    },
-    {
-      "horario": "15/12 12:20",
-      "texto": "Ciclo das 12:20 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "15/12 12:10",
-      "texto": "Ciclo das 12:10 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "15/12 12:05",
-      "texto": "Sessão de aprendizado na internet: venda consultiva descoberta · negociação sem baixar preço · primeira mensagem personalizada"
-    },
-    {
-      "horario": "15/12 12:00",
-      "texto": "Ciclo das 12:00 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "15/12 11:57",
-      "texto": "Proposta enviada de verdade para Zuccaro Imóveis"
-    },
-    {
-      "horario": "15/12 11:51",
-      "texto": "Motor de vendas prospectou clientes na web"
-    },
-    {
-      "horario": "15/12 11:51",
-      "texto": "Pesquisa tendências e objeção sócio filtrada para Perfil Google R$197"
-    },
-    {
-      "horario": "15/12 11:45",
-      "texto": "Sessão de aprendizado na internet: Google perfil de empresa local · Instagram para negócio local · reativação de cliente sumido"
-    },
-    {
-      "horario": "15/12 11:40",
-      "texto": "Ciclo das 11:40 deduplicado sem gastar nova criação"
-    }
-  ],
+  "life": 28,
   "balance": 0.0,
-  "evolution": 56.8,
+  "evolution": 58.1,
+  "learning": 79.6,
+  "state": "Trabalhando",
+  "goal": 197.0,
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web — Freela Perfil Google R$197 para Pix rápido",
-  "goal": 197.0,
+  "ultima_atividade": "Motor de vendas prospectou clientes na web",
+  "ultima_atividade_em": "15/12 12:30",
+  "atividades_recentes": [
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "15/12 12:30"
+    },
+    {
+      "texto": "Ciclo das 12:30 deduplicado sem gastar nova criação",
+      "horario": "15/12 12:30"
+    },
+    {
+      "texto": "Sessão de aprendizado na internet: horário e cadência de contato · oferta irresistível enxuta · demonstração que fecha",
+      "horario": "15/12 12:24"
+    },
+    {
+      "texto": "Ciclo das 12:20 deduplicado sem gastar nova criação",
+      "horario": "15/12 12:20"
+    },
+    {
+      "texto": "Ciclo das 12:10 deduplicado sem gastar nova criação",
+      "horario": "15/12 12:10"
+    },
+    {
+      "texto": "Sessão de aprendizado na internet: venda consultiva descoberta · negociação sem baixar preço · primeira mensagem personalizada",
+      "horario": "15/12 12:05"
+    },
+    {
+      "texto": "Ciclo das 12:00 deduplicado sem gastar nova criação",
+      "horario": "15/12 12:00"
+    },
+    {
+      "texto": "Proposta enviada de verdade para Zuccaro Imóveis",
+      "horario": "15/12 11:57"
+    },
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "15/12 11:51"
+    },
+    {
+      "texto": "Pesquisa tendências e objeção sócio filtrada para Perfil Google R$197",
+      "horario": "15/12 11:51"
+    }
+  ],
   "leads": 57,
-  "learning": 79.6,
-  "life": 28,
   "propostas_enviadas": 54,
   "propostas_liberadas": 2,
-  "state": "Trabalhando",
-  "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "15/12 12:20",
-  "updatedAt": "2026-12-15T12:22:42.117000-03:00"
+  "updatedAt": "2026-12-15T12:32:45.518000-03:00"
 }
