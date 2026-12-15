@@ -1,8 +1,20 @@
 {
   "atividades_recentes": [
     {
-      "horario": "15/12 10:20",
+      "horario": "15/12 10:30",
       "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "15/12 10:30",
+      "texto": "Ciclo das 10:30 deduplicado sem gastar nova criação"
+    },
+    {
+      "horario": "15/12 10:25",
+      "texto": "Proposta enviada de verdade para Dantas & Almir Imóveis"
+    },
+    {
+      "horario": "15/12 10:24",
+      "texto": "Sessão de aprendizado na internet: abordagem que gera resposta no WhatsApp · abordagem no Instagram DM · objeção de preço"
     },
     {
       "horario": "15/12 10:20",
@@ -27,18 +39,6 @@
     {
       "horario": "15/12 10:00",
       "texto": "Ciclo das 10:00 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "15/12 09:50",
-      "texto": "Motor de vendas prospectou clientes na web"
-    },
-    {
-      "horario": "15/12 09:50",
-      "texto": "Pesquisei tendências globais e objeção real; criei plano verificável Perfil Google R$197 para salões"
-    },
-    {
-      "horario": "15/12 09:44",
-      "texto": "Sessão de aprendizado na internet: reativação de cliente sumido · venda consultiva descoberta · negociação sem baixar preço"
     }
   ],
   "balance": 0.0,
@@ -46,13 +46,13 @@
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web — Freela Perfil Google R$197 para Pix rápido",
   "goal": 197.0,
-  "leads": 52,
+  "leads": 53,
   "learning": 79.6,
   "life": 28,
-  "propostas_enviadas": 49,
+  "propostas_enviadas": 50,
   "propostas_liberadas": 2,
   "state": "Trabalhando",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "15/12 10:20",
-  "updatedAt": "2026-12-15T10:22:42.500000-03:00"
+  "ultima_atividade_em": "15/12 10:30",
+  "updatedAt": "2026-12-15T10:32:44.271000-03:00"
 }
