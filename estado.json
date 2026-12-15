@@ -1,6 +1,18 @@
 {
   "atividades_recentes": [
     {
+      "horario": "15/12 16:00",
+      "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "15/12 16:00",
+      "texto": "Ciclo das 16:00 deduplicado sem gastar nova criação"
+    },
+    {
+      "horario": "15/12 15:59",
+      "texto": "Proposta enviada de verdade para Estética Avançada Castro e Studio Zanny"
+    },
+    {
       "horario": "15/12 15:51",
       "texto": "Motor de vendas prospectou clientes na web"
     },
@@ -27,18 +39,6 @@
     {
       "horario": "15/12 15:25",
       "texto": "Sessão de aprendizado na internet: gatilhos mentais éticos · qualificação de lead local · recuperar proposta parada"
-    },
-    {
-      "horario": "15/12 15:20",
-      "texto": "Ciclo das 15:20 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "15/12 15:10",
-      "texto": "Ciclo das 15:10 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "15/12 15:04",
-      "texto": "Sessão de aprendizado na internet: atendimento rápido converte · erros de prospecção · storytelling de venda curta"
     }
   ],
   "balance": 0.0,
@@ -46,13 +46,13 @@
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web — Freela Perfil Google R$197 para Pix rápido",
   "goal": 197.0,
-  "leads": 60,
+  "leads": 61,
   "learning": 82,
   "life": 28,
-  "propostas_enviadas": 57,
+  "propostas_enviadas": 58,
   "propostas_liberadas": 2,
   "state": "Trabalhando",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "15/12 15:51",
-  "updatedAt": "2026-12-15T15:52:40.729000-03:00"
+  "ultima_atividade_em": "15/12 16:00",
+  "updatedAt": "2026-12-15T16:02:45.108000-03:00"
 }
