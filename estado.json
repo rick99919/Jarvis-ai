@@ -1,58 +1,58 @@
 {
-  "atividades_recentes": [
-    {
-      "horario": "15/12 18:30",
-      "texto": "Motor de vendas prospectou clientes na web"
-    },
-    {
-      "horario": "15/12 18:30",
-      "texto": "Ciclo das 18:30 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "15/12 18:25",
-      "texto": "Sessão de aprendizado na internet: follow-up que não irrita · fechamento com Pix · prova social que vende"
-    },
-    {
-      "horario": "15/12 18:20",
-      "texto": "Ciclo das 18:20 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "15/12 18:10",
-      "texto": "Ciclo das 18:10 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "15/12 18:05",
-      "texto": "Sessão de aprendizado na internet: abordagem no Instagram DM · objeção de preço · objeção já tenho"
-    },
-    {
-      "horario": "15/12 18:00",
-      "texto": "Ciclo das 18:00 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "15/12 17:50",
-      "texto": "Motor de vendas prospectou clientes na web"
-    },
-    {
-      "horario": "15/12 17:50",
-      "texto": "Pesquisa newsletter e objeção do sócio — descartei newsletter e criei mensagem encaminhável Perfil Google R$197"
-    },
-    {
-      "horario": "15/12 17:45",
-      "texto": "Sessão de aprendizado na internet: qualificação de lead local · recuperar proposta parada · abordagem que gera resposta no WhatsApp"
-    }
-  ],
+  "life": 42.4,
   "balance": 144.0,
   "evolution": 59.9,
+  "learning": 82,
+  "state": "Trabalhando",
+  "goal": 197.0,
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web — Freela Perfil Google R$197 para Pix rápido",
-  "goal": 197.0,
+  "ultima_atividade": "Motor de vendas prospectou clientes na web",
+  "ultima_atividade_em": "15/12 18:40",
+  "atividades_recentes": [
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "15/12 18:40"
+    },
+    {
+      "texto": "Ciclo das 18:40 deduplicado sem gastar nova criação",
+      "horario": "15/12 18:40"
+    },
+    {
+      "texto": "Ciclo das 18:30 deduplicado sem gastar nova criação",
+      "horario": "15/12 18:30"
+    },
+    {
+      "texto": "Sessão de aprendizado na internet: follow-up que não irrita · fechamento com Pix · prova social que vende",
+      "horario": "15/12 18:25"
+    },
+    {
+      "texto": "Ciclo das 18:20 deduplicado sem gastar nova criação",
+      "horario": "15/12 18:20"
+    },
+    {
+      "texto": "Ciclo das 18:10 deduplicado sem gastar nova criação",
+      "horario": "15/12 18:10"
+    },
+    {
+      "texto": "Sessão de aprendizado na internet: abordagem no Instagram DM · objeção de preço · objeção já tenho",
+      "horario": "15/12 18:05"
+    },
+    {
+      "texto": "Ciclo das 18:00 deduplicado sem gastar nova criação",
+      "horario": "15/12 18:00"
+    },
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "15/12 17:50"
+    },
+    {
+      "texto": "Pesquisa newsletter e objeção do sócio — descartei newsletter e criei mensagem encaminhável Perfil Google R$197",
+      "horario": "15/12 17:50"
+    }
+  ],
   "leads": 62,
-  "learning": 82,
-  "life": 42.4,
   "propostas_enviadas": 59,
   "propostas_liberadas": 2,
-  "state": "Trabalhando",
-  "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "15/12 18:30",
-  "updatedAt": "2026-12-15T18:32:46.458000-03:00"
+  "updatedAt": "2026-12-15T18:42:44.315000-03:00"
 }
