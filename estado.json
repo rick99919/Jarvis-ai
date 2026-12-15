@@ -1,8 +1,20 @@
 {
   "atividades_recentes": [
     {
-      "horario": "15/12 09:40",
+      "horario": "15/12 09:50",
       "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "15/12 09:50",
+      "texto": "Pesquisei tendências globais e objeção real; criei plano verificável Perfil Google R$197 para salões"
+    },
+    {
+      "horario": "15/12 09:44",
+      "texto": "Sessão de aprendizado na internet: reativação de cliente sumido · venda consultiva descoberta · negociação sem baixar preço"
+    },
+    {
+      "horario": "15/12 09:42",
+      "texto": "Proposta enviada de verdade para Royal Face Guarulhos"
     },
     {
       "horario": "15/12 09:40",
@@ -27,18 +39,6 @@
     {
       "horario": "15/12 09:10",
       "texto": "Ciclo das 09:10 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "15/12 09:05",
-      "texto": "Sessão de aprendizado na internet: dor de salões e barbearias · dor de clínicas de estética · dor de restaurantes e pizzarias"
-    },
-    {
-      "horario": "15/12 09:00",
-      "texto": "Ciclo das 09:00 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "15/12 08:51",
-      "texto": "Motor de vendas prospectou clientes na web"
     }
   ],
   "balance": 0.0,
@@ -46,13 +46,13 @@
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web — Freela Perfil Google R$197 para Pix rápido",
   "goal": 197.0,
-  "leads": 49,
+  "leads": 50,
   "learning": 79.6,
   "life": 28,
-  "propostas_enviadas": 46,
+  "propostas_enviadas": 47,
   "propostas_liberadas": 2,
   "state": "Trabalhando",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "15/12 09:40",
-  "updatedAt": "2026-12-15T09:42:44.583000-03:00"
+  "ultima_atividade_em": "15/12 09:50",
+  "updatedAt": "2026-12-15T09:52:43.387000-03:00"
 }
