@@ -1,8 +1,12 @@
 {
   "atividades_recentes": [
     {
-      "horario": "15/12 19:30",
+      "horario": "15/12 19:40",
       "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "15/12 19:40",
+      "texto": "Ciclo das 19:40 deduplicado sem gastar nova criação"
     },
     {
       "horario": "15/12 19:30",
@@ -35,10 +39,6 @@
     {
       "horario": "15/12 18:51",
       "texto": "Pesquisa de nicho e objeção do sócio — roteiro de 3 perguntas para o Perfil Google R$197"
-    },
-    {
-      "horario": "15/12 18:45",
-      "texto": "Sessão de aprendizado na internet: precificação de serviço local · copy curta que vende · dor de salões e barbearias"
     }
   ],
   "balance": 144.0,
@@ -53,6 +53,6 @@
   "propostas_liberadas": 2,
   "state": "Trabalhando",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "15/12 19:30",
-  "updatedAt": "2026-12-15T19:32:46.045000-03:00"
+  "ultima_atividade_em": "15/12 19:40",
+  "updatedAt": "2026-12-15T19:42:48.636000-03:00"
 }
