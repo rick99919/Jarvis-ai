@@ -1,15 +1,47 @@
 {
-  "life": 35,
+  "life": 28,
   "balance": 0.0,
-  "evolution": 48.6,
+  "evolution": 55.5,
   "learning": 79.6,
   "state": "Trabalhando",
-  "goal": 97.0,
+  "goal": 197.0,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web — Freela textos comerciais 24h — primeiro Pix em 24h",
-  "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "14/12 23:50",
+  "fazendo_agora": "Acabou de executar: Memória consolidada sem perder o importante — Freela Perfil Google R$197 para Pix rápido",
+  "ultima_atividade": "Memória consolidada sem perder o importante",
+  "ultima_atividade_em": "15/12 00:01",
   "atividades_recentes": [
+    {
+      "texto": "Memória consolidada sem perder o importante",
+      "horario": "15/12 00:01"
+    },
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "15/12 00:00"
+    },
+    {
+      "texto": "Próxima ação programada",
+      "horario": "15/12 00:00"
+    },
+    {
+      "texto": "Ele se atualizou sozinho: agora é v1.8",
+      "horario": "15/12 00:00"
+    },
+    {
+      "texto": "Aprendizado do dia: o que testei e o que muda",
+      "horario": "15/12 00:00"
+    },
+    {
+      "texto": "Executou dentro do app",
+      "horario": "15/12 00:00"
+    },
+    {
+      "texto": "Decisão do dia: foco em Freela Perfil Google R$197 para Pix rápido",
+      "horario": "15/12 00:00"
+    },
+    {
+      "texto": "Pesquisou na internet sozinho, sem se limitar",
+      "horario": "15/12 00:00"
+    },
     {
       "texto": "Motor de vendas prospectou clientes na web",
       "horario": "14/12 23:50"
@@ -17,42 +49,10 @@
     {
       "texto": "Revenda descartada neste ciclo; DM variante B prova rápida textos R$97",
       "horario": "14/12 23:50"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: copy curta que vende · dor de salões e barbearias · dor de clínicas de estética",
-      "horario": "14/12 23:44"
-    },
-    {
-      "texto": "Ciclo das 23:40 deduplicado sem gastar nova criação",
-      "horario": "14/12 23:40"
-    },
-    {
-      "texto": "Ciclo das 23:30 deduplicado sem gastar nova criação",
-      "horario": "14/12 23:30"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: fechamento com Pix · prova social que vende · precificação de serviço local",
-      "horario": "14/12 23:24"
-    },
-    {
-      "texto": "Ciclo das 23:20 deduplicado sem gastar nova criação",
-      "horario": "14/12 23:20"
-    },
-    {
-      "texto": "Ciclo das 23:10 deduplicado sem gastar nova criação",
-      "horario": "14/12 23:10"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: objeção de preço · objeção já tenho · follow-up que não irrita",
-      "horario": "14/12 23:04"
-    },
-    {
-      "texto": "Ciclo das 23:00 deduplicado sem gastar nova criação",
-      "horario": "14/12 23:00"
     }
   ],
   "leads": 48,
   "propostas_enviadas": 45,
   "propostas_liberadas": 2,
-  "updatedAt": "2026-12-14T23:52:42.179000-03:00"
+  "updatedAt": "2026-12-15T00:02:41.780-03:00"
 }
