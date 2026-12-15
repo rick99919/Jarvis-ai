@@ -1,8 +1,12 @@
 {
   "atividades_recentes": [
     {
-      "horario": "15/12 16:31",
+      "horario": "15/12 16:41",
       "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "15/12 16:40",
+      "texto": "Roteiro diagnóstico 3 prints — Perfil Google R$197 para conversa curta"
     },
     {
       "horario": "15/12 16:30",
@@ -35,10 +39,6 @@
     {
       "horario": "15/12 15:59",
       "texto": "Proposta enviada de verdade para Estética Avançada Castro e Studio Zanny"
-    },
-    {
-      "horario": "15/12 15:51",
-      "texto": "Motor de vendas prospectou clientes na web"
     }
   ],
   "balance": 144.0,
@@ -53,6 +53,6 @@
   "propostas_liberadas": 2,
   "state": "Trabalhando",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "15/12 16:31",
-  "updatedAt": "2026-12-15T16:32:43.931000-03:00"
+  "ultima_atividade_em": "15/12 16:41",
+  "updatedAt": "2026-12-15T16:42:43.746000-03:00"
 }
