@@ -1,8 +1,20 @@
 {
   "atividades_recentes": [
     {
-      "horario": "15/12 16:00",
+      "horario": "15/12 16:10",
       "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "15/12 16:10",
+      "texto": "Abordagem Perfil Google R$197 para salão sem serviços listados"
+    },
+    {
+      "horario": "15/12 16:05",
+      "texto": "Proposta enviada de verdade para Estética Avançada Dra Ana Sarbok"
+    },
+    {
+      "horario": "15/12 16:05",
+      "texto": "Sessão de aprendizado na internet: objeção já tenho · follow-up que não irrita · fechamento com Pix"
     },
     {
       "horario": "15/12 16:00",
@@ -27,18 +39,6 @@
     {
       "horario": "15/12 15:40",
       "texto": "Ciclo das 15:40 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "15/12 15:37",
-      "texto": "Proposta enviada de verdade para JV Estética Avançada e Nutrição Personalizada"
-    },
-    {
-      "horario": "15/12 15:30",
-      "texto": "Ciclo das 15:30 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "15/12 15:25",
-      "texto": "Sessão de aprendizado na internet: gatilhos mentais éticos · qualificação de lead local · recuperar proposta parada"
     }
   ],
   "balance": 0.0,
@@ -46,13 +46,13 @@
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web — Freela Perfil Google R$197 para Pix rápido",
   "goal": 197.0,
-  "leads": 61,
+  "leads": 62,
   "learning": 82,
   "life": 28,
-  "propostas_enviadas": 58,
+  "propostas_enviadas": 59,
   "propostas_liberadas": 2,
   "state": "Trabalhando",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "15/12 16:00",
-  "updatedAt": "2026-12-15T16:02:45.108000-03:00"
+  "ultima_atividade_em": "15/12 16:10",
+  "updatedAt": "2026-12-15T16:12:45.729000-03:00"
 }
