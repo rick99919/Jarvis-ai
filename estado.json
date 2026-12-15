@@ -1,8 +1,16 @@
 {
   "atividades_recentes": [
     {
-      "horario": "15/12 15:40",
+      "horario": "15/12 15:51",
       "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "15/12 15:51",
+      "texto": "Pesquisa print on demand descartada e roteiro D+3/D+7 — Perfil Google R$197"
+    },
+    {
+      "horario": "15/12 15:46",
+      "texto": "Sessão de aprendizado na internet: abordagem que gera resposta no WhatsApp · abordagem no Instagram DM · objeção de preço"
     },
     {
       "horario": "15/12 15:40",
@@ -31,14 +39,6 @@
     {
       "horario": "15/12 15:04",
       "texto": "Sessão de aprendizado na internet: atendimento rápido converte · erros de prospecção · storytelling de venda curta"
-    },
-    {
-      "horario": "15/12 15:00",
-      "texto": "Ciclo das 15:00 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "15/12 14:59",
-      "texto": "Proposta enviada de verdade para Casa do Hot Dog"
     }
   ],
   "balance": 0.0,
@@ -53,6 +53,6 @@
   "propostas_liberadas": 2,
   "state": "Trabalhando",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "15/12 15:40",
-  "updatedAt": "2026-12-15T15:42:41.657000-03:00"
+  "ultima_atividade_em": "15/12 15:51",
+  "updatedAt": "2026-12-15T15:52:40.729000-03:00"
 }
