@@ -1,8 +1,16 @@
 {
   "atividades_recentes": [
     {
-      "horario": "15/12 09:30",
+      "horario": "15/12 09:40",
       "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "15/12 09:40",
+      "texto": "Ciclo das 09:40 deduplicado sem gastar nova criação"
+    },
+    {
+      "horario": "15/12 09:33",
+      "texto": "Proposta enviada de verdade para Revaps Imobiliária"
     },
     {
       "horario": "15/12 09:30",
@@ -31,14 +39,6 @@
     {
       "horario": "15/12 08:51",
       "texto": "Motor de vendas prospectou clientes na web"
-    },
-    {
-      "horario": "15/12 08:50",
-      "texto": "Pesquisa financeira e objeção do sócio: mensagem de 1 pergunta de causa pronta"
-    },
-    {
-      "horario": "15/12 08:44",
-      "texto": "Sessão de aprendizado na internet: prova social que vende · precificação de serviço local · copy curta que vende"
     }
   ],
   "balance": 0.0,
@@ -46,13 +46,13 @@
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web — Freela Perfil Google R$197 para Pix rápido",
   "goal": 197.0,
-  "leads": 48,
+  "leads": 49,
   "learning": 79.6,
   "life": 28,
-  "propostas_enviadas": 45,
+  "propostas_enviadas": 46,
   "propostas_liberadas": 2,
   "state": "Trabalhando",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "15/12 09:30",
-  "updatedAt": "2026-12-15T09:33:24.322000-03:00"
+  "ultima_atividade_em": "15/12 09:40",
+  "updatedAt": "2026-12-15T09:42:44.583000-03:00"
 }
