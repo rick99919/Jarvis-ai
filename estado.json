@@ -1,6 +1,14 @@
 {
   "atividades_recentes": [
     {
+      "horario": "15/12 10:00",
+      "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "15/12 10:00",
+      "texto": "Ciclo das 10:00 deduplicado sem gastar nova criação"
+    },
+    {
       "horario": "15/12 09:50",
       "texto": "Motor de vendas prospectou clientes na web"
     },
@@ -31,14 +39,6 @@
     {
       "horario": "15/12 09:25",
       "texto": "Sessão de aprendizado na internet: agendamento online que converte · Google perfil de empresa local · Instagram para negócio local"
-    },
-    {
-      "horario": "15/12 09:20",
-      "texto": "Ciclo das 09:20 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "15/12 09:10",
-      "texto": "Ciclo das 09:10 deduplicado sem gastar nova criação"
     }
   ],
   "balance": 0.0,
@@ -53,6 +53,6 @@
   "propostas_liberadas": 2,
   "state": "Trabalhando",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "15/12 09:50",
-  "updatedAt": "2026-12-15T09:52:43.387000-03:00"
+  "ultima_atividade_em": "15/12 10:00",
+  "updatedAt": "2026-12-15T10:02:42.345000-03:00"
 }
