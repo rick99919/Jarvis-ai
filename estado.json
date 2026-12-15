@@ -1,8 +1,20 @@
 {
   "atividades_recentes": [
     {
-      "horario": "15/12 10:00",
+      "horario": "15/12 10:10",
       "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "15/12 10:10",
+      "texto": "Ciclo das 10:10 deduplicado sem gastar nova criação"
+    },
+    {
+      "horario": "15/12 10:04",
+      "texto": "Sessão de aprendizado na internet: objeção já tenho · qualificação de lead local · recuperar proposta parada"
+    },
+    {
+      "horario": "15/12 10:04",
+      "texto": "Proposta enviada de verdade para Hori Clínica Odontológica Guarulhos"
     },
     {
       "horario": "15/12 10:00",
@@ -27,18 +39,6 @@
     {
       "horario": "15/12 09:40",
       "texto": "Ciclo das 09:40 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "15/12 09:33",
-      "texto": "Proposta enviada de verdade para Revaps Imobiliária"
-    },
-    {
-      "horario": "15/12 09:30",
-      "texto": "Ciclo das 09:30 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "15/12 09:25",
-      "texto": "Sessão de aprendizado na internet: agendamento online que converte · Google perfil de empresa local · Instagram para negócio local"
     }
   ],
   "balance": 0.0,
@@ -46,13 +46,13 @@
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web — Freela Perfil Google R$197 para Pix rápido",
   "goal": 197.0,
-  "leads": 50,
+  "leads": 51,
   "learning": 79.6,
   "life": 28,
-  "propostas_enviadas": 47,
+  "propostas_enviadas": 48,
   "propostas_liberadas": 2,
   "state": "Trabalhando",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "15/12 10:00",
-  "updatedAt": "2026-12-15T10:02:42.345000-03:00"
+  "ultima_atividade_em": "15/12 10:10",
+  "updatedAt": "2026-12-15T10:12:42.953000-03:00"
 }
