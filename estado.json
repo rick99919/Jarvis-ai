@@ -6,17 +6,25 @@
   "state": "Trabalhando",
   "goal": 197.0,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Memória consolidada sem perder o importante — Freela Perfil Google R$197 para Pix rápido",
-  "ultima_atividade": "Memória consolidada sem perder o importante",
-  "ultima_atividade_em": "15/12 00:01",
+  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web — Freela Perfil Google R$197 para Pix rápido",
+  "ultima_atividade": "Motor de vendas prospectou clientes na web",
+  "ultima_atividade_em": "15/12 00:10",
   "atividades_recentes": [
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "15/12 00:10"
+    },
+    {
+      "texto": "DM pronta Perfil Google R$197 — primeira abordagem para negócio local novo",
+      "horario": "15/12 00:10"
+    },
+    {
+      "texto": "Sessão de aprendizado na internet: dor de restaurantes e pizzarias · agendamento online que converte · Google perfil de empresa local",
+      "horario": "15/12 00:04"
+    },
     {
       "texto": "Memória consolidada sem perder o importante",
       "horario": "15/12 00:01"
-    },
-    {
-      "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "15/12 00:00"
     },
     {
       "texto": "Próxima ação programada",
@@ -41,18 +49,10 @@
     {
       "texto": "Pesquisou na internet sozinho, sem se limitar",
       "horario": "15/12 00:00"
-    },
-    {
-      "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "14/12 23:50"
-    },
-    {
-      "texto": "Revenda descartada neste ciclo; DM variante B prova rápida textos R$97",
-      "horario": "14/12 23:50"
     }
   ],
   "leads": 48,
   "propostas_enviadas": 45,
   "propostas_liberadas": 2,
-  "updatedAt": "2026-12-15T00:02:41.780-03:00"
+  "updatedAt": "2026-12-15T00:12:41.537-03:00"
 }
