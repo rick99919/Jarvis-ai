@@ -1,8 +1,16 @@
 {
   "atividades_recentes": [
     {
-      "horario": "15/12 11:10",
+      "horario": "15/12 11:20",
       "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "15/12 11:20",
+      "texto": "Proposta enviada de verdade para Espaçolaser Guarulhos — Macedo"
+    },
+    {
+      "horario": "15/12 11:20",
+      "texto": "Ciclo das 11:20 deduplicado sem gastar nova criação"
     },
     {
       "horario": "15/12 11:10",
@@ -31,14 +39,6 @@
     {
       "horario": "15/12 10:44",
       "texto": "Sessão de aprendizado na internet: fechamento com Pix · prova social que vende · follow-up que não irrita"
-    },
-    {
-      "horario": "15/12 10:40",
-      "texto": "Ciclo das 10:40 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "15/12 10:30",
-      "texto": "Ciclo das 10:30 deduplicado sem gastar nova criação"
     }
   ],
   "balance": 0.0,
@@ -46,13 +46,13 @@
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web — Freela Perfil Google R$197 para Pix rápido",
   "goal": 197.0,
-  "leads": 54,
+  "leads": 55,
   "learning": 79.6,
   "life": 28,
-  "propostas_enviadas": 51,
+  "propostas_enviadas": 52,
   "propostas_liberadas": 2,
   "state": "Trabalhando",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "15/12 11:10",
-  "updatedAt": "2026-12-15T11:12:44.728000-03:00"
+  "ultima_atividade_em": "15/12 11:20",
+  "updatedAt": "2026-12-15T11:24:16.773000-03:00"
 }
