@@ -8,8 +8,16 @@
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web — Freela Perfil Google R$197 para Pix rápido",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "15/12 12:50",
+  "ultima_atividade_em": "15/12 13:00",
   "atividades_recentes": [
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "15/12 13:00"
+    },
+    {
+      "texto": "Ciclo das 13:00 deduplicado sem gastar nova criação",
+      "horario": "15/12 13:00"
+    },
     {
       "texto": "Motor de vendas prospectou clientes na web",
       "horario": "15/12 12:50"
@@ -41,18 +49,10 @@
     {
       "texto": "Ciclo das 12:10 deduplicado sem gastar nova criação",
       "horario": "15/12 12:10"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: venda consultiva descoberta · negociação sem baixar preço · primeira mensagem personalizada",
-      "horario": "15/12 12:05"
-    },
-    {
-      "texto": "Ciclo das 12:00 deduplicado sem gastar nova criação",
-      "horario": "15/12 12:00"
     }
   ],
   "leads": 57,
   "propostas_enviadas": 54,
   "propostas_liberadas": 2,
-  "updatedAt": "2026-12-15T12:52:41.925000-03:00"
+  "updatedAt": "2026-12-15T13:02:45.134000-03:00"
 }
