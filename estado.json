@@ -1,6 +1,14 @@
 {
   "atividades_recentes": [
     {
+      "horario": "15/12 18:00",
+      "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "15/12 18:00",
+      "texto": "Ciclo das 18:00 deduplicado sem gastar nova criação"
+    },
+    {
       "horario": "15/12 17:50",
       "texto": "Motor de vendas prospectou clientes na web"
     },
@@ -31,14 +39,6 @@
     {
       "horario": "15/12 17:11",
       "texto": "DM pronta Perfil Google R$197 — próximo lead de beleza com lacuna conferida"
-    },
-    {
-      "horario": "15/12 17:05",
-      "texto": "Sessão de aprendizado na internet: atendimento rápido converte · recorrência e assinatura local · indicação e boca a boca"
-    },
-    {
-      "horario": "15/12 17:00",
-      "texto": "Defini alvos de beleza com lacuna no Google e deixei a DM curta pronta para enviar hoje"
     }
   ],
   "balance": 144.0,
@@ -53,6 +53,6 @@
   "propostas_liberadas": 2,
   "state": "Trabalhando",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "15/12 17:50",
-  "updatedAt": "2026-12-15T17:52:46.529000-03:00"
+  "ultima_atividade_em": "15/12 18:00",
+  "updatedAt": "2026-12-15T18:02:48.308000-03:00"
 }
