@@ -1,8 +1,16 @@
 {
   "atividades_recentes": [
     {
-      "horario": "15/12 15:20",
+      "horario": "15/12 15:30",
       "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "15/12 15:30",
+      "texto": "Ciclo das 15:30 deduplicado sem gastar nova criação"
+    },
+    {
+      "horario": "15/12 15:25",
+      "texto": "Sessão de aprendizado na internet: gatilhos mentais éticos · qualificação de lead local · recuperar proposta parada"
     },
     {
       "horario": "15/12 15:20",
@@ -31,14 +39,6 @@
     {
       "horario": "15/12 14:50",
       "texto": "Pesquisa e-book e objeção real: inventário pré-DM para Perfil Google R$197"
-    },
-    {
-      "horario": "15/12 14:44",
-      "texto": "Sessão de aprendizado na internet: demonstração que fecha · recorrência e assinatura local · indicação e boca a boca"
-    },
-    {
-      "horario": "15/12 14:40",
-      "texto": "Ciclo das 14:40 deduplicado sem gastar nova criação"
     }
   ],
   "balance": 0.0,
@@ -53,6 +53,6 @@
   "propostas_liberadas": 2,
   "state": "Trabalhando",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "15/12 15:20",
-  "updatedAt": "2026-12-15T15:22:44.222000-03:00"
+  "ultima_atividade_em": "15/12 15:30",
+  "updatedAt": "2026-12-15T15:32:47.472000-03:00"
 }
