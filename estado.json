@@ -1,8 +1,16 @@
 {
   "atividades_recentes": [
     {
-      "horario": "15/12 11:30",
+      "horario": "15/12 11:40",
       "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "15/12 11:40",
+      "texto": "Ciclo das 11:40 deduplicado sem gastar nova criação"
+    },
+    {
+      "horario": "15/12 11:39",
+      "texto": "Proposta enviada de verdade para Fly Clínica Médica e Estética"
     },
     {
       "horario": "15/12 11:30",
@@ -31,14 +39,6 @@
     {
       "horario": "15/12 11:00",
       "texto": "Ciclo das 11:00 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "15/12 10:57",
-      "texto": "Proposta enviada de verdade para DM Implantes"
-    },
-    {
-      "horario": "15/12 10:51",
-      "texto": "Motor de vendas prospectou clientes na web"
     }
   ],
   "balance": 0.0,
@@ -46,13 +46,13 @@
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web — Freela Perfil Google R$197 para Pix rápido",
   "goal": 197.0,
-  "leads": 55,
+  "leads": 56,
   "learning": 79.6,
   "life": 28,
-  "propostas_enviadas": 52,
+  "propostas_enviadas": 53,
   "propostas_liberadas": 2,
   "state": "Trabalhando",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "15/12 11:30",
-  "updatedAt": "2026-12-15T11:32:43.415000-03:00"
+  "ultima_atividade_em": "15/12 11:40",
+  "updatedAt": "2026-12-15T11:42:43.678000-03:00"
 }
