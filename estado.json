@@ -1,8 +1,16 @@
 {
   "atividades_recentes": [
     {
-      "horario": "15/12 16:20",
+      "horario": "15/12 16:31",
       "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "15/12 16:30",
+      "texto": "Roteiro de negociação e fechamento — Perfil Google R$197"
+    },
+    {
+      "horario": "15/12 16:25",
+      "texto": "Sessão de aprendizado na internet: prova social que vende · precificação de serviço local · copy curta que vende"
     },
     {
       "horario": "15/12 16:20",
@@ -31,28 +39,20 @@
     {
       "horario": "15/12 15:51",
       "texto": "Motor de vendas prospectou clientes na web"
-    },
-    {
-      "horario": "15/12 15:51",
-      "texto": "Pesquisa print on demand descartada e roteiro D+3/D+7 — Perfil Google R$197"
-    },
-    {
-      "horario": "15/12 15:46",
-      "texto": "Sessão de aprendizado na internet: abordagem que gera resposta no WhatsApp · abordagem no Instagram DM · objeção de preço"
     }
   ],
-  "balance": 0.0,
+  "balance": 144.0,
   "evolution": 59.9,
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web — Freela Perfil Google R$197 para Pix rápido",
   "goal": 197.0,
   "leads": 62,
   "learning": 82,
-  "life": 28,
+  "life": 42.4,
   "propostas_enviadas": 59,
   "propostas_liberadas": 2,
   "state": "Trabalhando",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "15/12 16:20",
-  "updatedAt": "2026-12-15T16:22:44.496000-03:00"
+  "ultima_atividade_em": "15/12 16:31",
+  "updatedAt": "2026-12-15T16:32:43.931000-03:00"
 }
