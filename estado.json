@@ -1,8 +1,12 @@
 {
   "atividades_recentes": [
     {
-      "horario": "15/12 17:30",
+      "horario": "15/12 17:40",
       "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "15/12 17:40",
+      "texto": "Ciclo das 17:40 deduplicado sem gastar nova criação"
     },
     {
       "horario": "15/12 17:30",
@@ -35,10 +39,6 @@
     {
       "horario": "15/12 16:51",
       "texto": "Pesquisei micro-SaaS e a objeção do sócio e criei roteiro sem desconto para o Perfil Google R$197"
-    },
-    {
-      "horario": "15/12 16:46",
-      "texto": "Sessão de aprendizado na internet: horário e cadência de contato · oferta irresistível enxuta · demonstração que fecha"
     }
   ],
   "balance": 144.0,
@@ -53,6 +53,6 @@
   "propostas_liberadas": 2,
   "state": "Trabalhando",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "15/12 17:30",
-  "updatedAt": "2026-12-15T17:38:22.747000-03:00"
+  "ultima_atividade_em": "15/12 17:40",
+  "updatedAt": "2026-12-15T17:42:57.145000-03:00"
 }
