@@ -1,8 +1,20 @@
 {
   "atividades_recentes": [
     {
-      "horario": "15/12 17:11",
+      "horario": "15/12 17:30",
       "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "15/12 17:30",
+      "texto": "Ciclo das 17:30 deduplicado sem gastar nova criação"
+    },
+    {
+      "horario": "15/12 17:25",
+      "texto": "Sessão de aprendizado na internet: erros de prospecção · storytelling de venda curta · gatilhos mentais éticos"
+    },
+    {
+      "horario": "15/12 17:20",
+      "texto": "Follow-up com saída fácil para Perfil Google R$197"
     },
     {
       "horario": "15/12 17:11",
@@ -27,18 +39,6 @@
     {
       "horario": "15/12 16:46",
       "texto": "Sessão de aprendizado na internet: horário e cadência de contato · oferta irresistível enxuta · demonstração que fecha"
-    },
-    {
-      "horario": "15/12 16:40",
-      "texto": "Roteiro diagnóstico 3 prints — Perfil Google R$197 para conversa curta"
-    },
-    {
-      "horario": "15/12 16:30",
-      "texto": "Roteiro de negociação e fechamento — Perfil Google R$197"
-    },
-    {
-      "horario": "15/12 16:25",
-      "texto": "Sessão de aprendizado na internet: prova social que vende · precificação de serviço local · copy curta que vende"
     }
   ],
   "balance": 144.0,
@@ -53,6 +53,6 @@
   "propostas_liberadas": 2,
   "state": "Trabalhando",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "15/12 17:11",
-  "updatedAt": "2026-12-15T17:12:45.602000-03:00"
+  "ultima_atividade_em": "15/12 17:30",
+  "updatedAt": "2026-12-15T17:38:22.747000-03:00"
 }
