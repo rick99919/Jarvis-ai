@@ -1,8 +1,20 @@
 {
   "atividades_recentes": [
     {
-      "horario": "15/12 18:00",
+      "horario": "15/12 18:20",
       "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "15/12 18:20",
+      "texto": "Ciclo das 18:20 deduplicado sem gastar nova criação"
+    },
+    {
+      "horario": "15/12 18:10",
+      "texto": "Ciclo das 18:10 deduplicado sem gastar nova criação"
+    },
+    {
+      "horario": "15/12 18:05",
+      "texto": "Sessão de aprendizado na internet: abordagem no Instagram DM · objeção de preço · objeção já tenho"
     },
     {
       "horario": "15/12 18:00",
@@ -27,18 +39,6 @@
     {
       "horario": "15/12 17:30",
       "texto": "Ciclo das 17:30 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "15/12 17:25",
-      "texto": "Sessão de aprendizado na internet: erros de prospecção · storytelling de venda curta · gatilhos mentais éticos"
-    },
-    {
-      "horario": "15/12 17:20",
-      "texto": "Follow-up com saída fácil para Perfil Google R$197"
-    },
-    {
-      "horario": "15/12 17:11",
-      "texto": "DM pronta Perfil Google R$197 — próximo lead de beleza com lacuna conferida"
     }
   ],
   "balance": 144.0,
@@ -53,6 +53,6 @@
   "propostas_liberadas": 2,
   "state": "Trabalhando",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "15/12 18:00",
-  "updatedAt": "2026-12-15T18:02:48.308000-03:00"
+  "ultima_atividade_em": "15/12 18:20",
+  "updatedAt": "2026-12-15T18:21:14.137000-03:00"
 }
