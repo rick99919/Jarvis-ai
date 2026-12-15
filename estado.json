@@ -1,18 +1,22 @@
 {
   "life": 28,
-  "balance": 0,
+  "balance": 0.0,
   "evolution": 55.5,
   "learning": 79.6,
   "state": "Trabalhando",
-  "goal": 197,
+  "goal": 197.0,
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web — Freela Perfil Google R$197 para Pix rápido",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "15/12 01:10",
+  "ultima_atividade_em": "15/12 01:20",
   "atividades_recentes": [
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "15/12 01:10"
+      "horario": "15/12 01:20"
+    },
+    {
+      "texto": "Ciclo das 01:20 deduplicado sem gastar nova criação",
+      "horario": "15/12 01:20"
     },
     {
       "texto": "Ciclo das 01:10 deduplicado sem gastar nova criação",
@@ -45,14 +49,10 @@
     {
       "texto": "Negociação Perfil Google R$197: objeções e fechamento Pix",
       "horario": "15/12 00:30"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: Instagram para negócio local · reativação de cliente sumido · venda consultiva descoberta",
-      "horario": "15/12 00:24"
     }
   ],
   "leads": 48,
   "propostas_enviadas": 45,
   "propostas_liberadas": 2,
-  "updatedAt": "2026-12-15T01:12:39.856000-03:00"
+  "updatedAt": "2026-12-15T01:22:40.674000-03:00"
 }
