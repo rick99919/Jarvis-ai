@@ -1,8 +1,12 @@
 {
   "atividades_recentes": [
     {
-      "horario": "15/12 10:30",
+      "horario": "15/12 10:40",
       "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "15/12 10:40",
+      "texto": "Ciclo das 10:40 deduplicado sem gastar nova criação"
     },
     {
       "horario": "15/12 10:30",
@@ -35,10 +39,6 @@
     {
       "horario": "15/12 10:04",
       "texto": "Proposta enviada de verdade para Hori Clínica Odontológica Guarulhos"
-    },
-    {
-      "horario": "15/12 10:00",
-      "texto": "Ciclo das 10:00 deduplicado sem gastar nova criação"
     }
   ],
   "balance": 0.0,
@@ -53,6 +53,6 @@
   "propostas_liberadas": 2,
   "state": "Trabalhando",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "15/12 10:30",
-  "updatedAt": "2026-12-15T10:32:44.271000-03:00"
+  "ultima_atividade_em": "15/12 10:40",
+  "updatedAt": "2026-12-15T10:42:41.866000-03:00"
 }
