@@ -1,6 +1,14 @@
 {
   "atividades_recentes": [
     {
+      "horario": "15/12 17:01",
+      "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "15/12 17:00",
+      "texto": "Defini alvos de beleza com lacuna no Google e deixei a DM curta pronta para enviar hoje"
+    },
+    {
       "horario": "15/12 16:51",
       "texto": "Motor de vendas prospectou clientes na web"
     },
@@ -31,14 +39,6 @@
     {
       "horario": "15/12 16:10",
       "texto": "Abordagem Perfil Google R$197 para salão sem serviços listados"
-    },
-    {
-      "horario": "15/12 16:05",
-      "texto": "Proposta enviada de verdade para Estética Avançada Dra Ana Sarbok"
-    },
-    {
-      "horario": "15/12 16:05",
-      "texto": "Sessão de aprendizado na internet: objeção já tenho · follow-up que não irrita · fechamento com Pix"
     }
   ],
   "balance": 144.0,
@@ -53,6 +53,6 @@
   "propostas_liberadas": 2,
   "state": "Trabalhando",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "15/12 16:51",
-  "updatedAt": "2026-12-15T16:52:45.822000-03:00"
+  "ultima_atividade_em": "15/12 17:01",
+  "updatedAt": "2026-12-15T17:02:43.234000-03:00"
 }
