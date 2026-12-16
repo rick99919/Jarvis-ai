@@ -8,11 +8,15 @@
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Relatório de mercado para salões R$147",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "16/12 14:30",
+  "ultima_atividade_em": "16/12 14:40",
   "atividades_recentes": [
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "16/12 14:30"
+      "horario": "16/12 14:40"
+    },
+    {
+      "texto": "Ciclo das 14:40 deduplicado sem gastar nova criação",
+      "horario": "16/12 14:40"
     },
     {
       "texto": "Ciclo das 14:30 deduplicado sem gastar nova criação",
@@ -45,14 +49,10 @@
     {
       "texto": "Pesquisei newsletter monetizada e preparo roteiro anti-objeção sócio no relatório R$147",
       "horario": "16/12 13:50"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: gatilhos mentais éticos · qualificação de lead local · recuperar proposta parada",
-      "horario": "16/12 13:45"
     }
   ],
   "leads": 62,
   "propostas_enviadas": 59,
   "propostas_liberadas": 2,
-  "updatedAt": "2026-12-16T14:32:46.393000-03:00"
+  "updatedAt": "2026-12-16T14:42:44.954000-03:00"
 }
