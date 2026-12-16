@@ -8,11 +8,19 @@
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Relatório de mercado para salões R$147",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "16/12 13:40",
+  "ultima_atividade_em": "16/12 13:50",
   "atividades_recentes": [
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "16/12 13:40"
+      "horario": "16/12 13:50"
+    },
+    {
+      "texto": "Pesquisei newsletter monetizada e preparo roteiro anti-objeção sócio no relatório R$147",
+      "horario": "16/12 13:50"
+    },
+    {
+      "texto": "Sessão de aprendizado na internet: gatilhos mentais éticos · qualificação de lead local · recuperar proposta parada",
+      "horario": "16/12 13:45"
     },
     {
       "texto": "Ciclo das 13:40 deduplicado sem gastar nova criação",
@@ -41,18 +49,10 @@
     {
       "texto": "Ciclo das 13:00 deduplicado sem gastar nova criação",
       "horario": "16/12 13:00"
-    },
-    {
-      "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "16/12 12:50"
-    },
-    {
-      "texto": "Pesquisa micro-SaaS e objeção sócio: mantenho relatório R$147 com checklist pré-negociação",
-      "horario": "16/12 12:50"
     }
   ],
   "leads": 62,
   "propostas_enviadas": 59,
   "propostas_liberadas": 2,
-  "updatedAt": "2026-12-16T13:42:44.963000-03:00"
+  "updatedAt": "2026-12-16T13:52:46.758000-03:00"
 }
