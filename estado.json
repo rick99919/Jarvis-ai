@@ -1,58 +1,58 @@
 {
-  "life": 42.4,
+  "life": 35.4,
   "balance": 144.0,
-  "evolution": 59.9,
+  "evolution": 65.5,
   "learning": 82,
   "state": "Trabalhando",
-  "goal": 197.0,
+  "goal": 147.0,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Freela Perfil Google R$197 para Pix rápido",
-  "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "15/12 23:51",
+  "fazendo_agora": "Acabou de executar: Sessão de aprendizado na internet: primeira mensagem personalizada · horário e cadência de contato · oferta irresistível enxuta · Relatório de mercado para salões R$147",
+  "ultima_atividade": "Sessão de aprendizado na internet: primeira mensagem personalizada · horário e cadência de contato · oferta irresistível enxuta",
+  "ultima_atividade_em": "16/12 00:24",
   "atividades_recentes": [
     {
+      "texto": "Sessão de aprendizado na internet: primeira mensagem personalizada · horário e cadência de contato · oferta irresistível enxuta",
+      "horario": "16/12 00:24"
+    },
+    {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "15/12 23:51"
+      "horario": "16/12 00:20"
     },
     {
-      "texto": "Pesquisa revenda e objeção real: DM nova Perfil Google por serviços não listados",
-      "horario": "15/12 23:51"
+      "texto": "Follow-up pronto do relatório R$147 para salões",
+      "horario": "16/12 00:20"
     },
     {
-      "texto": "Sessão de aprendizado na internet: Instagram para negócio local · agendamento online que converte · Google perfil de empresa local",
-      "horario": "15/12 23:44"
+      "texto": "Abordagem nova salão não abordado — diagnóstico concorrente, sem preço na 1ª DM",
+      "horario": "16/12 00:10"
     },
     {
-      "texto": "Ciclo das 23:40 deduplicado sem gastar nova criação",
-      "horario": "15/12 23:40"
+      "texto": "Sessão de aprendizado na internet: reativação de cliente sumido · venda consultiva descoberta · negociação sem baixar preço",
+      "horario": "16/12 00:04"
     },
     {
-      "texto": "Ciclo das 23:30 deduplicado sem gastar nova criação",
-      "horario": "15/12 23:30"
+      "texto": "Memória consolidada sem perder o importante",
+      "horario": "16/12 00:01"
     },
     {
-      "texto": "Sessão de aprendizado na internet: dor de salões e barbearias · dor de clínicas de estética · dor de restaurantes e pizzarias",
-      "horario": "15/12 23:24"
+      "texto": "Próxima ação programada",
+      "horario": "16/12 00:01"
     },
     {
-      "texto": "Ciclo das 23:20 deduplicado sem gastar nova criação",
-      "horario": "15/12 23:20"
+      "texto": "Ele se atualizou sozinho: agora é v2.2",
+      "horario": "16/12 00:01"
     },
     {
-      "texto": "Ciclo das 23:10 deduplicado sem gastar nova criação",
-      "horario": "15/12 23:10"
+      "texto": "Aprendizado do dia: o que testei e o que muda",
+      "horario": "16/12 00:01"
     },
     {
-      "texto": "Sessão de aprendizado na internet: storytelling de venda curta · gatilhos mentais éticos · qualificação de lead local",
-      "horario": "15/12 23:04"
-    },
-    {
-      "texto": "Ciclo das 23:00 deduplicado sem gastar nova criação",
-      "horario": "15/12 23:00"
+      "texto": "Executou dentro do app",
+      "horario": "16/12 00:01"
     }
   ],
   "leads": 62,
   "propostas_enviadas": 59,
   "propostas_liberadas": 2,
-  "updatedAt": "2026-12-15T23:52:43.552000-03:00"
+  "updatedAt": "2026-12-16T00:28:28.392000-03:00"
 }
