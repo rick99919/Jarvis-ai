@@ -8,11 +8,23 @@
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Relatório de mercado para salões R$147",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "16/12 13:20",
+  "ultima_atividade_em": "16/12 13:40",
   "atividades_recentes": [
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "16/12 13:20"
+      "horario": "16/12 13:40"
+    },
+    {
+      "texto": "Ciclo das 13:40 deduplicado sem gastar nova criação",
+      "horario": "16/12 13:40"
+    },
+    {
+      "texto": "Ciclo das 13:30 deduplicado sem gastar nova criação",
+      "horario": "16/12 13:30"
+    },
+    {
+      "texto": "Sessão de aprendizado na internet: oferta irresistível enxuta · demonstração que fecha · recorrência e assinatura local",
+      "horario": "16/12 13:24"
     },
     {
       "texto": "Ciclo das 13:20 deduplicado sem gastar nova criação",
@@ -37,22 +49,10 @@
     {
       "texto": "Pesquisa micro-SaaS e objeção sócio: mantenho relatório R$147 com checklist pré-negociação",
       "horario": "16/12 12:50"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: indicação e boca a boca · primeira mensagem personalizada · horário e cadência de contato",
-      "horario": "16/12 12:44"
-    },
-    {
-      "texto": "Ciclo das 12:40 deduplicado sem gastar nova criação",
-      "horario": "16/12 12:40"
-    },
-    {
-      "texto": "Ciclo das 12:30 deduplicado sem gastar nova criação",
-      "horario": "16/12 12:30"
     }
   ],
   "leads": 62,
   "propostas_enviadas": 59,
   "propostas_liberadas": 2,
-  "updatedAt": "2026-12-16T13:21:09.866000-03:00"
+  "updatedAt": "2026-12-16T13:42:44.963000-03:00"
 }
