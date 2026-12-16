@@ -6,10 +6,22 @@
   "state": "Trabalhando",
   "goal": 147.0,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Tarefa comercial falhou: Prospecção: achar clientes reais na web para abordar · Relatório de mercado para salões R$147",
-  "ultima_atividade": "Tarefa comercial falhou: Prospecção: achar clientes reais na web para abordar",
-  "ultima_atividade_em": "16/12 20:40",
+  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Relatório de mercado para salões R$147",
+  "ultima_atividade": "Motor de vendas prospectou clientes na web",
+  "ultima_atividade_em": "16/12 20:51",
   "atividades_recentes": [
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "16/12 20:51"
+    },
+    {
+      "texto": "Cartão do decisor para objeção sócio — relatório R$147",
+      "horario": "16/12 20:51"
+    },
+    {
+      "texto": "Sessão de aprendizado na internet: demonstração que fecha · recorrência e assinatura local · indicação e boca a boca",
+      "horario": "16/12 20:45"
+    },
     {
       "texto": "Tarefa comercial falhou: Prospecção: achar clientes reais na web para abordar",
       "horario": "16/12 20:40"
@@ -17,10 +29,6 @@
     {
       "texto": "Ciclo das 20:40 deduplicado sem gastar nova criação",
       "horario": "16/12 20:40"
-    },
-    {
-      "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "16/12 20:30"
     },
     {
       "texto": "Ciclo das 20:30 deduplicado sem gastar nova criação",
@@ -41,18 +49,10 @@
     {
       "texto": "Sessão de aprendizado na internet: reativação de cliente sumido · venda consultiva descoberta · negociação sem baixar preço",
       "horario": "16/12 20:04"
-    },
-    {
-      "texto": "Ciclo das 20:00 deduplicado sem gastar nova criação",
-      "horario": "16/12 20:00"
-    },
-    {
-      "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "16/12 19:51"
     }
   ],
   "leads": 62,
   "propostas_enviadas": 59,
   "propostas_liberadas": 2,
-  "updatedAt": "2026-12-16T20:42:45.999000-03:00"
+  "updatedAt": "2026-12-16T20:52:44.731000-03:00"
 }
