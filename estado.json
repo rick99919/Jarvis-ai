@@ -1,1 +1,58 @@
-ewogICJsaWZlIjogMzUuNCwKICAiYmFsYW5jZSI6IDE0NC4wLAogICJldm9sdXRpb24iOiA2NS41LAogICJsZWFybmluZyI6IDgyLAogICJzdGF0ZSI6ICJUcmFiYWxoYW5kbyIsCiAgImdvYWwiOiAxNDcuMCwKICAiZXhlY3V0YW5kbyI6IHRydWUsCiAgImZhemVuZG9fYWdvcmEiOiAiQWNhYm91IGRlIGV4ZWN1dGFyOiBUYXJlZmEgY29tZXJjaWFsIGZhbGhvdTogUHJvc3BlY8Onw6NvOiBhY2hhciBjbGllbnRlcyByZWFpcyBuYSB3ZWIgcGFyYSBhYm9yZGFyIMK3IFJlbGF0w7NyaW8gZGUgbWVyY2FkbyBwYXJhIHNhbMO1ZXMgUiQxNDciLAogICJ1bHRpbWFfYXRpdmlkYWRlIjogIlRhcmVmYSBjb21lcmNpYWwgZmFsaG91OiBQcm9zcGVjw6fDo286IGFjaGFyIGNsaWVudGVzIHJlYWlzIG5hIHdlYiBwYXJhIGFib3JkYXIiLAogICJ1bHRpbWFfYXRpdmlkYWRlX2VtIjogIjE2LzEyIDE4OjMwIiwKICAiYXRpdmlkYWRlc19yZWNlbnRlcyI6IFsKICAgIHsidGV4dG8iOiAiVGFyZWZhIGNvbWVyY2lhbCBmYWxob3U6IFByb3NwZWPDp8OjbzogYWNoYXIgY2xpZW50ZXMgcmVhaXMgbmEgd2ViIHBhcmEgYWJvcmRhciIsICJob3JhcmlvIjogIjE2LzEyIDE4OjMwIn0sCiAgICB7InRleHRvIjogIkNpY2xvIGRhcyAxODozMCBkZWR1cGxpY2FkbyBzZW0gZ2FzdGFyIG5vdmEgY3JpYcOnw6NvIiwgImhvcmFyaW8iOiAiMTYvMTIgMTg6MzAifSwKICAgIHsidGV4dG8iOiAiU2Vzc8OjbyBkZSBhcHJlbmRpemFkbyBuYSBpbnRlcm5ldDogaG9yw6FyaW8gZSBjYWTDqm5jaWEgZGUgY29udGF0byDCtyBvZmVydGEgaXJyZXNpc3TDrXZlbCBlbnh1dGEgwrcgZGVtb25zdHJhw6fDo28gcXVlIGZlY2hhIiwgImhvcmFyaW8iOiAiMTYvMTIgMTg6MjcifSwKICAgIHsidGV4dG8iOiAiVGFyZWZhIGNvbWVyY2lhbCBmYWxob3U6IFByb3NwZWPDp8OjbzogYWNoYXIgY2xpZW50ZXMgcmVhaXMgbmEgd2ViIHBhcmEgYWJvcmRhciIsICJob3JhcmlvIjogIjE2LzEyIDE4OjIwIn0sCiAgICB7InRleHRvIjogIkNpY2xvIGRhcyAxODoyMCBkZWR1cGxpY2FkbyBzZW0gZ2FzdGFyIG5vdmEgY3JpYcOnw6NvIiwgImhvcmFyaW8iOiAiMTYvMTIgMTg6MjAifSwKICAgIHsidGV4dG8iOiAiTW90b3IgZGUgdmVuZGFzIHByb3NwZWN0b3UgY2xpZW50ZXMgbmEgd2ViIiwgImhvcmFyaW8iOiAiMTYvMTIgMTg6MTAifSwKICAgIHsidGV4dG8iOiAiQ2ljbG8gZGFzIDE4OjEwIGRlZHVwbGljYWRvIHNlbSBnYXN0YXIgbm92YSBjcmlhw6fDo28iLCAiaG9yYXJpbyI6ICIxNi8xMiAxODoxMCJ9LAogICAgeyJ0ZXh0byI6ICJTZXNzw6NvIGRlIGFwcmVuZGl6YWRvIG5hIGludGVybmV0OiB2ZW5kYSBjb25zdWx0aXZhIGRlc2NvYmVydGEgwrcgbmVnb2NpYcOnw6NvIHNlbSBiYWl4YXIgcHJlw6dvIMK3IHByaW1laXJhIG1lbnNhZ2VtIHBlcnNvbmFsaXphZGEiLCAiaG9yYXJpbyI6ICIxNi8xMiAxODowNSJ9LAogICAgeyJ0ZXh0byI6ICJDaWNsbyBkYXMgMTg6MDAgZGVkdXBsaWNhZG8gc2VtIGdhc3RhciBub3ZhIGNyaWHDp8OjbyIsICJob3JhcmlvIjogIjE2LzEyIDE4OjAwIn0sCiAgICB7InRleHRvIjogIk1vdG9yIGRlIHZlbmRhcyBwcm9zcGVjdG91IGNsaWVudGVzIG5hIHdlYiIsICJob3JhcmlvIjogIjE2LzEyIDE3OjUxIn0KICBdLAogICJsZWFkcyI6IDYyLAogICJwcm9wb3N0YXNfZW52aWFkYXMiOiA1OSwKICAicHJvcG9zdGFzX2xpYmVyYWRhcyI6IDIsCiAgInVwZGF0ZWRBdCI6ICIyMDI2LTEyLTE2VDE4OjMyOjQ2LjQ3MTAwMC0wMzowMCIKfQo=
+{
+  "life": 35.4,
+  "balance": 144.0,
+  "evolution": 65.5,
+  "learning": 82,
+  "state": "Trabalhando",
+  "goal": 147.0,
+  "executando": true,
+  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Relatório de mercado para salões R$147",
+  "ultima_atividade": "Motor de vendas prospectou clientes na web",
+  "ultima_atividade_em": "16/12 18:40",
+  "atividades_recentes": [
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "16/12 18:40"
+    },
+    {
+      "texto": "Ciclo das 18:40 deduplicado sem gastar nova criação",
+      "horario": "16/12 18:40"
+    },
+    {
+      "texto": "Tarefa comercial falhou: Prospecção: achar clientes reais na web para abordar",
+      "horario": "16/12 18:30"
+    },
+    {
+      "texto": "Ciclo das 18:30 deduplicado sem gastar nova criação",
+      "horario": "16/12 18:30"
+    },
+    {
+      "texto": "Sessão de aprendizado na internet: horário e cadência de contato · oferta irresistível enxuta · demonstração que fecha",
+      "horario": "16/12 18:27"
+    },
+    {
+      "texto": "Tarefa comercial falhou: Prospecção: achar clientes reais na web para abordar",
+      "horario": "16/12 18:20"
+    },
+    {
+      "texto": "Ciclo das 18:20 deduplicado sem gastar nova criação",
+      "horario": "16/12 18:20"
+    },
+    {
+      "texto": "Ciclo das 18:10 deduplicado sem gastar nova criação",
+      "horario": "16/12 18:10"
+    },
+    {
+      "texto": "Sessão de aprendizado na internet: venda consultiva descoberta · negociação sem baixar preço · primeira mensagem personalizada",
+      "horario": "16/12 18:05"
+    },
+    {
+      "texto": "Ciclo das 18:00 deduplicado sem gastar nova criação",
+      "horario": "16/12 18:00"
+    }
+  ],
+  "leads": 62,
+  "propostas_enviadas": 59,
+  "propostas_liberadas": 2,
+  "updatedAt": "2026-12-16T18:42:42.906-03:00"
+}
