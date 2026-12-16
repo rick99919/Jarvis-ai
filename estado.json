@@ -6,10 +6,18 @@
   "state": "Trabalhando",
   "goal": 147.0,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Relatório de mercado para salões R$147",
-  "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "16/12 18:10",
+  "fazendo_agora": "Acabou de executar: Tarefa comercial falhou: Prospecção: achar clientes reais na web para abordar · Relatório de mercado para salões R$147",
+  "ultima_atividade": "Tarefa comercial falhou: Prospecção: achar clientes reais na web para abordar",
+  "ultima_atividade_em": "16/12 18:20",
   "atividades_recentes": [
+    {
+      "texto": "Tarefa comercial falhou: Prospecção: achar clientes reais na web para abordar",
+      "horario": "16/12 18:20"
+    },
+    {
+      "texto": "Ciclo das 18:20 deduplicado sem gastar nova criação",
+      "horario": "16/12 18:20"
+    },
     {
       "texto": "Motor de vendas prospectou clientes na web",
       "horario": "16/12 18:10"
@@ -41,18 +49,10 @@
     {
       "texto": "Ciclo das 17:40 deduplicado sem gastar nova criação",
       "horario": "16/12 17:40"
-    },
-    {
-      "texto": "Ciclo das 17:30 deduplicado sem gastar nova criação",
-      "horario": "16/12 17:30"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: dor de clínicas de estética · dor de restaurantes e pizzarias · agendamento online que converte",
-      "horario": "16/12 17:25"
     }
   ],
   "leads": 62,
   "propostas_enviadas": 59,
   "propostas_liberadas": 2,
-  "updatedAt": "2026-12-16T18:12:45.873000-03:00"
+  "updatedAt": "2026-12-16T18:22:48.910000-03:00"
 }
