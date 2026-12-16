@@ -8,8 +8,16 @@
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Relatório de mercado para salões R$147",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "16/12 15:51",
+  "ultima_atividade_em": "16/12 16:01",
   "atividades_recentes": [
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "16/12 16:01"
+    },
+    {
+      "texto": "Executo lote de 10 salões não abordados para o relatório R$147 com pré-toque e demo pública",
+      "horario": "16/12 16:00"
+    },
     {
       "texto": "Motor de vendas prospectou clientes na web",
       "horario": "16/12 15:51"
@@ -41,18 +49,10 @@
     {
       "texto": "Abordagem com mini-demo — relatório R$147 para próximo salão",
       "horario": "16/12 15:10"
-    },
-    {
-      "texto": "Proposta enviada de verdade para Studio Las Lins - Cílios Guarulhos",
-      "horario": "16/12 15:07"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: dor de salões e barbearias · dor de clínicas de estética · dor de restaurantes e pizzarias",
-      "horario": "16/12 15:05"
     }
   ],
   "leads": 62,
   "propostas_enviadas": 59,
   "propostas_liberadas": 2,
-  "updatedAt": "2026-12-16T15:52:48.892000-03:00"
+  "updatedAt": "2026-12-16T16:02:45.515000-03:00"
 }
