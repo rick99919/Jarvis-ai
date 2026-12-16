@@ -8,11 +8,23 @@
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Relatório de mercado para salões R$147",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "16/12 15:00",
+  "ultima_atividade_em": "16/12 15:10",
   "atividades_recentes": [
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "16/12 15:00"
+      "horario": "16/12 15:10"
+    },
+    {
+      "texto": "Abordagem com mini-demo — relatório R$147 para próximo salão",
+      "horario": "16/12 15:10"
+    },
+    {
+      "texto": "Proposta enviada de verdade para Studio Las Lins - Cílios Guarulhos",
+      "horario": "16/12 15:07"
+    },
+    {
+      "texto": "Sessão de aprendizado na internet: dor de salões e barbearias · dor de clínicas de estética · dor de restaurantes e pizzarias",
+      "horario": "16/12 15:05"
     },
     {
       "texto": "Ciclo das 15:00 deduplicado sem gastar nova criação",
@@ -37,22 +49,10 @@
     {
       "texto": "Ciclo das 14:30 deduplicado sem gastar nova criação",
       "horario": "16/12 14:30"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: objeção já tenho · follow-up que não irrita · fechamento com Pix",
-      "horario": "16/12 14:25"
-    },
-    {
-      "texto": "Ciclo das 14:20 deduplicado sem gastar nova criação",
-      "horario": "16/12 14:20"
-    },
-    {
-      "texto": "Ciclo das 14:10 deduplicado sem gastar nova criação",
-      "horario": "16/12 14:10"
     }
   ],
   "leads": 62,
   "propostas_enviadas": 59,
   "propostas_liberadas": 2,
-  "updatedAt": "2026-12-16T15:02:43.408000-03:00"
+  "updatedAt": "2026-12-16T15:12:44.652000-03:00"
 }
