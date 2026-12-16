@@ -8,11 +8,15 @@
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Relatório de mercado para salões R$147",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "16/12 16:10",
+  "ultima_atividade_em": "16/12 16:20",
   "atividades_recentes": [
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "16/12 16:10"
+      "horario": "16/12 16:20"
+    },
+    {
+      "texto": "Ciclo das 16:20 deduplicado sem gastar nova criação",
+      "horario": "16/12 16:20"
     },
     {
       "texto": "Ciclo das 16:10 deduplicado sem gastar nova criação",
@@ -45,14 +49,10 @@
     {
       "texto": "Eu preparei roteiro de negociação — objeções e fechamento R$147 para salões",
       "horario": "16/12 15:30"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: agendamento online que converte · Google perfil de empresa local · Instagram para negócio local",
-      "horario": "16/12 15:25"
     }
   ],
   "leads": 62,
   "propostas_enviadas": 59,
   "propostas_liberadas": 2,
-  "updatedAt": "2026-12-16T16:12:46.592000-03:00"
+  "updatedAt": "2026-12-16T16:22:49.326000-03:00"
 }
