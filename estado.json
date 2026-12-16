@@ -1,6 +1,14 @@
 {
   "atividades_recentes": [
     {
+      "horario": "15/12 21:00",
+      "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "15/12 21:00",
+      "texto": "Ciclo das 21:00 deduplicado sem gastar nova criação"
+    },
+    {
       "horario": "15/12 20:50",
       "texto": "Motor de vendas prospectou clientes na web"
     },
@@ -31,14 +39,6 @@
     {
       "horario": "15/12 20:10",
       "texto": "Ciclo das 20:10 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "15/12 20:05",
-      "texto": "Sessão de aprendizado na internet: recuperar proposta parada · abordagem que gera resposta no WhatsApp · abordagem no Instagram DM"
-    },
-    {
-      "horario": "15/12 20:00",
-      "texto": "Ciclo das 20:00 deduplicado sem gastar nova criação"
     }
   ],
   "balance": 144.0,
@@ -53,6 +53,6 @@
   "propostas_liberadas": 2,
   "state": "Trabalhando",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "15/12 20:50",
-  "updatedAt": "2026-12-15T20:57:14.914000-03:00"
+  "ultima_atividade_em": "15/12 21:00",
+  "updatedAt": "2026-12-15T21:02:45.193000-03:00"
 }
