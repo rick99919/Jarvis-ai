@@ -8,11 +8,15 @@
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Relatório de mercado para salões R$147",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "16/12 15:10",
+  "ultima_atividade_em": "16/12 15:20",
   "atividades_recentes": [
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "16/12 15:10"
+      "horario": "16/12 15:20"
+    },
+    {
+      "texto": "Follow-up D+2 pronto — relatório R$147 para salões, saída fácil",
+      "horario": "16/12 15:20"
     },
     {
       "texto": "Abordagem com mini-demo — relatório R$147 para próximo salão",
@@ -45,14 +49,10 @@
     {
       "texto": "Ciclo das 14:40 deduplicado sem gastar nova criação",
       "horario": "16/12 14:40"
-    },
-    {
-      "texto": "Ciclo das 14:30 deduplicado sem gastar nova criação",
-      "horario": "16/12 14:30"
     }
   ],
   "leads": 62,
   "propostas_enviadas": 59,
   "propostas_liberadas": 2,
-  "updatedAt": "2026-12-16T15:12:44.652000-03:00"
+  "updatedAt": "2026-12-16T15:22:48.984000-03:00"
 }
