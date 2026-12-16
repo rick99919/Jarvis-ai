@@ -1,58 +1,58 @@
 {
-  "atividades_recentes": [
-    {
-      "horario": "15/12 21:10",
-      "texto": "Motor de vendas prospectou clientes na web"
-    },
-    {
-      "horario": "15/12 21:10",
-      "texto": "Ciclo das 21:10 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "15/12 21:05",
-      "texto": "Sessão de aprendizado na internet: copy curta que vende · dor de salões e barbearias · dor de clínicas de estética"
-    },
-    {
-      "horario": "15/12 21:00",
-      "texto": "Ciclo das 21:00 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "15/12 20:50",
-      "texto": "Motor de vendas prospectou clientes na web"
-    },
-    {
-      "horario": "15/12 20:50",
-      "texto": "Validei objeção de sócio por compromisso datado — roteiro Perfil Google R$197"
-    },
-    {
-      "horario": "15/12 20:44",
-      "texto": "Sessão de aprendizado na internet: fechamento com Pix · prova social que vende · precificação de serviço local"
-    },
-    {
-      "horario": "15/12 20:40",
-      "texto": "Ciclo das 20:40 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "15/12 20:30",
-      "texto": "Ciclo das 20:30 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "15/12 20:25",
-      "texto": "Sessão de aprendizado na internet: follow-up que não irrita · objeção de preço · objeção já tenho"
-    }
-  ],
+  "life": 42.4,
   "balance": 144.0,
   "evolution": 59.9,
+  "learning": 82,
+  "state": "Trabalhando",
+  "goal": 197.0,
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web — Freela Perfil Google R$197 para Pix rápido",
-  "goal": 197.0,
+  "ultima_atividade": "Motor de vendas prospectou clientes na web",
+  "ultima_atividade_em": "15/12 21:20",
+  "atividades_recentes": [
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "15/12 21:20"
+    },
+    {
+      "texto": "Ciclo das 21:20 deduplicado sem gastar nova criação",
+      "horario": "15/12 21:20"
+    },
+    {
+      "texto": "Ciclo das 21:10 deduplicado sem gastar nova criação",
+      "horario": "15/12 21:10"
+    },
+    {
+      "texto": "Sessão de aprendizado na internet: copy curta que vende · dor de salões e barbearias · dor de clínicas de estética",
+      "horario": "15/12 21:05"
+    },
+    {
+      "texto": "Ciclo das 21:00 deduplicado sem gastar nova criação",
+      "horario": "15/12 21:00"
+    },
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "15/12 20:50"
+    },
+    {
+      "texto": "Validei objeção de sócio por compromisso datado — roteiro Perfil Google R$197",
+      "horario": "15/12 20:50"
+    },
+    {
+      "texto": "Sessão de aprendizado na internet: fechamento com Pix · prova social que vende · precificação de serviço local",
+      "horario": "15/12 20:44"
+    },
+    {
+      "texto": "Ciclo das 20:40 deduplicado sem gastar nova criação",
+      "horario": "15/12 20:40"
+    },
+    {
+      "texto": "Ciclo das 20:30 deduplicado sem gastar nova criação",
+      "horario": "15/12 20:30"
+    }
+  ],
   "leads": 62,
-  "learning": 82,
-  "life": 42.4,
   "propostas_enviadas": 59,
   "propostas_liberadas": 2,
-  "state": "Trabalhando",
-  "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "15/12 21:10",
-  "updatedAt": "2026-12-15T21:12:42.333000-03:00"
+  "updatedAt": "2026-12-15T21:22:54.204000-03:00"
 }
