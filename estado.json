@@ -3,16 +3,24 @@
   "balance": 144.0,
   "evolution": 75.8,
   "learning": 82,
-  "state": "Pesquisando",
+  "state": "Trabalhando",
   "goal": 197.0,
   "executando": true,
-  "fazendo_agora": "Pesquisando na internet agora: negociação sem baixar preço · primeira mensagem personalizada · horário e cadência de contato. · Edição de vídeo curto freelancer",
+  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Edição de vídeo curto freelancer",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "17/12 15:00",
+  "ultima_atividade_em": "17/12 15:10",
   "atividades_recentes": [
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "17/12 15:00"
+      "horario": "17/12 15:10"
+    },
+    {
+      "texto": "Ciclo das 15:10 deduplicado sem gastar nova criação",
+      "horario": "17/12 15:10"
+    },
+    {
+      "texto": "Sessão de aprendizado na internet: negociação sem baixar preço · primeira mensagem personalizada · horário e cadência de contato",
+      "horario": "17/12 15:02"
     },
     {
       "texto": "Alvos Reel R$197 — lote qualificado por vídeo bruto recente, 17/12 15h",
@@ -41,18 +49,10 @@
     {
       "texto": "Abordagem Reel R$197 — abertura sem preço pronta para envio",
       "horario": "17/12 14:10"
-    },
-    {
-      "texto": "Proposta enviada de verdade para Espaço Lumina Hair @espacoluminahair",
-      "horario": "17/12 14:08"
-    },
-    {
-      "texto": "Proposta enviada de verdade para Rocha Concept @rochaconceptguarulhos",
-      "horario": "17/12 14:08"
     }
   ],
   "leads": 100,
   "propostas_enviadas": 97,
   "propostas_liberadas": 2,
-  "updatedAt": "2026-12-17T15:02:44.594000-03:00"
+  "updatedAt": "2026-12-17T15:12:46.293000-03:00"
 }
