@@ -8,11 +8,15 @@
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Edição de vídeo curto freelancer",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "17/12 19:42",
+  "ultima_atividade_em": "17/12 19:51",
   "atividades_recentes": [
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "17/12 19:42"
+      "horario": "17/12 19:51"
+    },
+    {
+      "texto": "Encerro Reel amplo e preparo DM estreita para depilação",
+      "horario": "17/12 19:51"
     },
     {
       "texto": "Encerro Reel amplo e crio demo de 5s para salões R$197",
@@ -45,14 +49,10 @@
     {
       "texto": "Motor de vendas prospectou clientes na web",
       "horario": "17/12 18:52"
-    },
-    {
-      "texto": "Encerro DM fria genérica e publico vitrine 19h para salões",
-      "horario": "17/12 18:51"
     }
   ],
   "leads": 113,
   "propostas_enviadas": 109,
   "propostas_liberadas": 3,
-  "updatedAt": "2026-12-17T19:42:52.793000-03:00"
+  "updatedAt": "2026-12-17T19:52:53.340000-03:00"
 }
