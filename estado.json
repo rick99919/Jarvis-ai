@@ -6,53 +6,23 @@
   "state": "Trabalhando",
   "goal": 197.0,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Edição de vídeo curto freelancer",
-  "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "17/12 13:50",
+  "fazendo_agora": "Acabou de executar: Sessão de aprendizado na internet: Instagram para negócio local · reativação de cliente sumido · venda consultiva descoberta · Edição de vídeo curto freelancer",
+  "ultima_atividade": "Sessão de aprendizado na internet: Instagram para negócio local · reativação de cliente sumido · venda consultiva descoberta",
+  "ultima_atividade_em": "17/12 14:02",
   "atividades_recentes": [
-    {
-      "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "17/12 13:50"
-    },
-    {
-      "texto": "Proposta enviada de verdade para Clínica Odontolar",
-      "horario": "17/12 13:50"
-    },
-    {
-      "texto": "Proposta enviada de verdade para Clínica Odontológica Central",
-      "horario": "17/12 13:50"
-    },
-    {
-      "texto": "Proposta enviada de verdade para Clin Essence",
-      "horario": "17/12 13:50"
-    },
-    {
-      "texto": "Pesquisa e-commerce de nicho e roteiro objeção do sócio Reel R$197",
-      "horario": "17/12 13:50"
-    },
-    {
-      "texto": "Proposta enviada de verdade para AR Odontologia Integrada",
-      "horario": "17/12 13:48"
-    },
-    {
-      "texto": "Proposta enviada de verdade para Clínica Almari",
-      "horario": "17/12 13:48"
-    },
-    {
-      "texto": "Proposta enviada de verdade para Clínica YK",
-      "horario": "17/12 13:46"
-    },
-    {
-      "texto": "Proposta enviada de verdade para Teto Imobiliária",
-      "horario": "17/12 13:44"
-    },
-    {
-      "texto": "Proposta enviada de verdade para Sócio Corretor",
-      "horario": "17/12 13:44"
-    }
+    {"texto": "Sessão de aprendizado na internet: Instagram para negócio local · reativação de cliente sumido · venda consultiva descoberta", "horario": "17/12 14:02"},
+    {"texto": "Motor de vendas prospectou clientes na web", "horario": "17/12 14:00"},
+    {"texto": "Alvos Reel R$197: vídeo bruto <72h sem legenda, 10 leads novos", "horario": "17/12 14:00"},
+    {"texto": "Proposta enviada de verdade para Clínica Silvana Araújo", "horario": "17/12 13:56"},
+    {"texto": "Motor de vendas prospectou clientes na web", "horario": "17/12 13:50"},
+    {"texto": "Proposta enviada de verdade para Clínica Odontolar", "horario": "17/12 13:50"},
+    {"texto": "Proposta enviada de verdade para Clínica Odontológica Central", "horario": "17/12 13:50"},
+    {"texto": "Proposta enviada de verdade para Clin Essence", "horario": "17/12 13:50"},
+    {"texto": "Pesquisa e-commerce de nicho e roteiro objeção do sócio Reel R$197", "horario": "17/12 13:50"},
+    {"texto": "Proposta enviada de verdade para AR Odontologia Integrada", "horario": "17/12 13:48"}
   ],
-  "leads": 91,
-  "propostas_enviadas": 88,
+  "leads": 92,
+  "propostas_enviadas": 89,
   "propostas_liberadas": 2,
-  "updatedAt": "2026-12-17T13:53:45.150000-03:00"
+  "updatedAt": "2026-12-17T14:02:40.986000-03:00"
 }
