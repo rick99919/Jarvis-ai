@@ -8,11 +8,19 @@
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Relatório de mercado para salões R$147",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "16/12 23:40",
+  "ultima_atividade_em": "16/12 23:51",
   "atividades_recentes": [
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "16/12 23:40"
+      "horario": "16/12 23:51"
+    },
+    {
+      "texto": "Pesquisa de prompts: plano de pack nichado para salões como alternativa ao relatório R$147",
+      "horario": "16/12 23:50"
+    },
+    {
+      "texto": "Sessão de aprendizado na internet: qualificação de lead local · recuperar proposta parada · abordagem que gera resposta no WhatsApp",
+      "horario": "16/12 23:44"
     },
     {
       "texto": "Ciclo das 23:40 deduplicado sem gastar nova criação",
@@ -41,18 +49,10 @@
     {
       "texto": "Ciclo das 23:00 deduplicado sem gastar nova criação",
       "horario": "16/12 23:00"
-    },
-    {
-      "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "16/12 22:50"
-    },
-    {
-      "texto": "Pesquisa objeção sócio validada — roteiro 4 passos para relatório R$147",
-      "horario": "16/12 22:50"
     }
   ],
   "leads": 62,
   "propostas_enviadas": 59,
   "propostas_liberadas": 2,
-  "updatedAt": "2026-12-16T23:42:51.317000-03:00"
+  "updatedAt": "2026-12-16T23:52:48.569000-03:00"
 }
