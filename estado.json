@@ -1,8 +1,12 @@
 {
   "atividades_recentes": [
     {
-      "horario": "17/12 17:11",
+      "horario": "17/12 17:21",
       "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "17/12 17:20",
+      "texto": "Follow-up final Reel R$197 — sim, não ou data, sem novo pitch frio"
     },
     {
       "horario": "17/12 17:10",
@@ -35,10 +39,6 @@
     {
       "horario": "17/12 16:20",
       "texto": "Preparei follow-up final do Reel R$197 com saída fácil para quem não respondeu"
-    },
-    {
-      "horario": "17/12 16:10",
-      "texto": "Ciclo das 16:10 deduplicado sem gastar nova criação"
     }
   ],
   "balance": 144.0,
@@ -53,6 +53,6 @@
   "propostas_liberadas": 2,
   "state": "Trabalhando",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "17/12 17:11",
-  "updatedAt": "2026-12-17T17:12:43.213000-03:00"
+  "ultima_atividade_em": "17/12 17:21",
+  "updatedAt": "2026-12-17T17:22:47.634000-03:00"
 }
