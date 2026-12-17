@@ -3,16 +3,24 @@
   "balance": 144.0,
   "evolution": 75.8,
   "learning": 82,
-  "state": "Pesquisando",
+  "state": "Trabalhando",
   "goal": 197.0,
   "executando": true,
-  "fazendo_agora": "Pesquisando na internet agora: Google perfil de empresa local · Instagram para negócio local · reativação de cliente sumido. · Edição de vídeo curto freelancer",
+  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Edição de vídeo curto freelancer",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "17/12 01:20",
+  "ultima_atividade_em": "17/12 01:30",
   "atividades_recentes": [
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "17/12 01:20"
+      "horario": "17/12 01:30"
+    },
+    {
+      "texto": "Ciclo das 01:30 deduplicado sem gastar nova criação",
+      "horario": "17/12 01:30"
+    },
+    {
+      "texto": "Sessão de aprendizado na internet: Google perfil de empresa local · Instagram para negócio local · reativação de cliente sumido",
+      "horario": "17/12 01:24"
     },
     {
       "texto": "Ciclo das 01:20 deduplicado sem gastar nova criação",
@@ -41,18 +49,10 @@
     {
       "texto": "Sessão de aprendizado na internet: precificação de serviço local · copy curta que vende · dor de salões e barbearias",
       "horario": "17/12 00:44"
-    },
-    {
-      "texto": "Ciclo 00:40 — roteiro pós-sim do Reel R$197 com intake do bruto pronto para o pico das 12h",
-      "horario": "17/12 00:40"
-    },
-    {
-      "texto": "Preparei roteiro de negociação do Reel R$197 para responder objeções e fechar só após sim",
-      "horario": "17/12 00:30"
     }
   ],
   "leads": 62,
   "propostas_enviadas": 59,
   "propostas_liberadas": 2,
-  "updatedAt": "2026-12-17T01:24:27.557000-03:00"
+  "updatedAt": "2026-12-17T01:32:43.412000-03:00"
 }
