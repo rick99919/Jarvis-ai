@@ -6,17 +6,21 @@
   "state": "Trabalhando",
   "goal": 147.0,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Sessão de aprendizado na internet: atendimento rápido converte · recorrência e assinatura local · indicação e boca a boca · Relatório de mercado para salões R$147",
-  "ultima_atividade": "Sessão de aprendizado na internet: atendimento rápido converte · recorrência e assinatura local · indicação e boca a boca",
-  "ultima_atividade_em": "16/12 23:05",
+  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Relatório de mercado para salões R$147",
+  "ultima_atividade": "Motor de vendas prospectou clientes na web",
+  "ultima_atividade_em": "16/12 23:10",
   "atividades_recentes": [
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "16/12 23:10"
+    },
+    {
+      "texto": "Ciclo das 23:10 deduplicado sem gastar nova criação",
+      "horario": "16/12 23:10"
+    },
     {
       "texto": "Sessão de aprendizado na internet: atendimento rápido converte · recorrência e assinatura local · indicação e boca a boca",
       "horario": "16/12 23:05"
-    },
-    {
-      "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "16/12 23:00"
     },
     {
       "texto": "Ciclo das 23:00 deduplicado sem gastar nova criação",
@@ -45,14 +49,10 @@
     {
       "texto": "Sessão de aprendizado na internet: prova social que vende · precificação de serviço local · copy curta que vende",
       "horario": "16/12 22:24"
-    },
-    {
-      "texto": "Ciclo das 22:20 deduplicado sem gastar nova criação",
-      "horario": "16/12 22:20"
     }
   ],
   "leads": 62,
   "propostas_enviadas": 59,
   "propostas_liberadas": 2,
-  "updatedAt": "2026-12-16T23:05:54.170000-03:00"
+  "updatedAt": "2026-12-16T23:12:44.397000-03:00"
 }
