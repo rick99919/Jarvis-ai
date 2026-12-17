@@ -6,17 +6,21 @@
   "state": "Trabalhando",
   "goal": 197.0,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Sessão de aprendizado na internet: abordagem que gera resposta no WhatsApp · abordagem no Instagram DM · objeção de preço · Edição de vídeo curto freelancer",
-  "ultima_atividade": "Sessão de aprendizado na internet: abordagem que gera resposta no WhatsApp · abordagem no Instagram DM · objeção de preço",
-  "ultima_atividade_em": "17/12 02:44",
+  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Edição de vídeo curto freelancer",
+  "ultima_atividade": "Motor de vendas prospectou clientes na web",
+  "ultima_atividade_em": "17/12 02:50",
   "atividades_recentes": [
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "17/12 02:50"
+    },
+    {
+      "texto": "Pesquisei afiliados e objeção do sócio; foco segue no Reel R$197",
+      "horario": "17/12 02:50"
+    },
     {
       "texto": "Sessão de aprendizado na internet: abordagem que gera resposta no WhatsApp · abordagem no Instagram DM · objeção de preço",
       "horario": "17/12 02:44"
-    },
-    {
-      "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "17/12 02:40"
     },
     {
       "texto": "Ciclo das 02:40 deduplicado sem gastar nova criação",
@@ -45,14 +49,10 @@
     {
       "texto": "Ciclo das 02:00 deduplicado sem gastar nova criação",
       "horario": "17/12 02:00"
-    },
-    {
-      "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "17/12 01:50"
     }
   ],
   "leads": 62,
   "propostas_enviadas": 59,
   "propostas_liberadas": 2,
-  "updatedAt": "2026-12-17T02:46:47.795000-03:00"
+  "updatedAt": "2026-12-17T02:52:48.479000-03:00"
 }
