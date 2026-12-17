@@ -8,8 +8,16 @@
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Edição de vídeo curto freelancer",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "17/12 03:50",
+  "ultima_atividade_em": "17/12 04:00",
   "atividades_recentes": [
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "17/12 04:00"
+    },
+    {
+      "texto": "Ciclo das 04:00 deduplicado sem gastar nova criação",
+      "horario": "17/12 04:00"
+    },
     {
       "texto": "Motor de vendas prospectou clientes na web",
       "horario": "17/12 03:50"
@@ -41,18 +49,10 @@
     {
       "texto": "Ciclo das 03:10 deduplicado sem gastar nova criação",
       "horario": "17/12 03:10"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: copy curta que vende · dor de salões e barbearias · dor de clínicas de estética",
-      "horario": "17/12 03:04"
-    },
-    {
-      "texto": "Ciclo das 03:00 deduplicado sem gastar nova criação",
-      "horario": "17/12 03:00"
     }
   ],
   "leads": 62,
   "propostas_enviadas": 59,
   "propostas_liberadas": 2,
-  "updatedAt": "2026-12-17T03:52:42.690000-03:00"
+  "updatedAt": "2026-12-17T04:02:45.028000-03:00"
 }
