@@ -6,13 +6,21 @@
   "state": "Trabalhando",
   "goal": 197.0,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Edição de vídeo curto freelancer",
-  "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "17/12 02:30",
+  "fazendo_agora": "Acabou de executar: Sessão de aprendizado na internet: abordagem que gera resposta no WhatsApp · abordagem no Instagram DM · objeção de preço · Edição de vídeo curto freelancer",
+  "ultima_atividade": "Sessão de aprendizado na internet: abordagem que gera resposta no WhatsApp · abordagem no Instagram DM · objeção de preço",
+  "ultima_atividade_em": "17/12 02:44",
   "atividades_recentes": [
     {
+      "texto": "Sessão de aprendizado na internet: abordagem que gera resposta no WhatsApp · abordagem no Instagram DM · objeção de preço",
+      "horario": "17/12 02:44"
+    },
+    {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "17/12 02:30"
+      "horario": "17/12 02:40"
+    },
+    {
+      "texto": "Ciclo das 02:40 deduplicado sem gastar nova criação",
+      "horario": "17/12 02:40"
     },
     {
       "texto": "Ciclo das 02:30 deduplicado sem gastar nova criação",
@@ -41,18 +49,10 @@
     {
       "texto": "Motor de vendas prospectou clientes na web",
       "horario": "17/12 01:50"
-    },
-    {
-      "texto": "Pesquisa 01:50 — vender o trabalho pronto sustenta o Reel R$197, sem novo experimento macro",
-      "horario": "17/12 01:50"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: venda consultiva descoberta · negociação sem baixar preço · primeira mensagem personalizada",
-      "horario": "17/12 01:44"
     }
   ],
   "leads": 62,
   "propostas_enviadas": 59,
   "propostas_liberadas": 2,
-  "updatedAt": "2026-12-17T02:32:44.233000-03:00"
+  "updatedAt": "2026-12-17T02:46:47.795000-03:00"
 }
