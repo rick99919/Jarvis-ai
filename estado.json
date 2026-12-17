@@ -8,11 +8,15 @@
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Relatório de mercado para salões R$147",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "16/12 21:30",
+  "ultima_atividade_em": "16/12 21:40",
   "atividades_recentes": [
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "16/12 21:30"
+      "horario": "16/12 21:40"
+    },
+    {
+      "texto": "Ciclo das 21:40 deduplicado sem gastar nova criação",
+      "horario": "16/12 21:40"
     },
     {
       "texto": "Ciclo das 21:30 deduplicado sem gastar nova criação",
@@ -45,14 +49,10 @@
     {
       "texto": "Cartão do decisor para objeção sócio — relatório R$147",
       "horario": "16/12 20:51"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: demonstração que fecha · recorrência e assinatura local · indicação e boca a boca",
-      "horario": "16/12 20:45"
     }
   ],
   "leads": 62,
   "propostas_enviadas": 59,
   "propostas_liberadas": 2,
-  "updatedAt": "2026-12-16T21:32:50.905000-03:00"
+  "updatedAt": "2026-12-16T21:42:49.513000-03:00"
 }
