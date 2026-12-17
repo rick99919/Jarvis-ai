@@ -1,6 +1,14 @@
 {
   "atividades_recentes": [
     {
+      "horario": "17/12 18:00",
+      "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "17/12 18:00",
+      "texto": "Ciclo das 18:00 deduplicado sem gastar nova criação"
+    },
+    {
       "horario": "17/12 17:50",
       "texto": "Motor de vendas prospectou clientes na web"
     },
@@ -31,28 +39,20 @@
     {
       "horario": "17/12 17:01",
       "texto": "Reel R$197 salões: alvos novos e DM demo 5s pronta para enviar"
-    },
-    {
-      "horario": "17/12 16:52",
-      "texto": "Motor de vendas prospectou clientes na web"
-    },
-    {
-      "horario": "17/12 16:52",
-      "texto": "Roteiro objeção sócio Reel R$197 — investigar causa em 3 mensagens"
     }
   ],
   "balance": 144.0,
   "evolution": 81.6,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Edição de vídeo curto freelancer",
+  "fazendo_agora": "Pesquisando na internet agora: storytelling de venda curta · gatilhos mentais éticos · qualificação de lead local. · Edição de vídeo curto freelancer",
   "goal": 197.0,
   "leads": 100,
   "learning": 82,
   "life": 28.4,
   "propostas_enviadas": 97,
   "propostas_liberadas": 2,
-  "state": "Trabalhando",
+  "state": "Pesquisando",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "17/12 17:50",
-  "updatedAt": "2026-12-17T17:52:55.406000-03:00"
+  "ultima_atividade_em": "17/12 18:00",
+  "updatedAt": "2026-12-17T18:02:57.210000-03:00"
 }
