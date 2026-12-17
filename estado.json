@@ -3,16 +3,24 @@
   "balance": 144.0,
   "evolution": 87,
   "learning": 89.2,
-  "state": "Pesquisando",
+  "state": "Trabalhando",
   "goal": 197.0,
   "executando": true,
-  "fazendo_agora": "Pesquisando na internet agora: Instagram para negócio local · reativação de cliente sumido · venda consultiva descoberta. Foco: Edição de vídeo curto freelancer",
+  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Edição de vídeo curto freelancer",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "17/12 20:02",
+  "ultima_atividade_em": "17/12 20:10",
   "atividades_recentes": [
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "17/12 20:02"
+      "horario": "17/12 20:10"
+    },
+    {
+      "texto": "Ciclo das 20:10 deduplicado sem gastar nova criação",
+      "horario": "17/12 20:10"
+    },
+    {
+      "texto": "Sessão de aprendizado na internet: Instagram para negócio local · reativação de cliente sumido · venda consultiva descoberta",
+      "horario": "17/12 20:03"
     },
     {
       "texto": "Defini os 9 alvos qualificados para fechar o teste do Reel em salões",
@@ -41,18 +49,10 @@
     {
       "texto": "Proposta pronta para Emylleni Rocha @unhasdarocha",
       "horario": "17/12 19:13"
-    },
-    {
-      "texto": "Encerro o Reel genérico e preparo DM com gancho pronto para salão",
-      "horario": "17/12 19:11"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: dor de salões e barbearias · dor de clínicas de estética · dor de restaurantes e pizzarias",
-      "horario": "17/12 19:04"
     }
   ],
   "leads": 113,
   "propostas_enviadas": 109,
   "propostas_liberadas": 3,
-  "updatedAt": "2026-12-17T20:02:52.058000-03:00"
+  "updatedAt": "2026-12-17T20:12:53.230000-03:00"
 }
