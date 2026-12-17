@@ -1,1 +1,58 @@
-{"life": 28.4, "balance": 144.0, "evolution": 75.8, "learning": 82, "state": "Trabalhando", "goal": 197.0, "executando": true, "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Edição de vídeo curto freelancer", "ultima_atividade": "Motor de vendas prospectou clientes na web", "ultima_atividade_em": "17/12 13:30", "atividades_recentes": [{"texto": "Motor de vendas prospectou clientes na web", "horario": "17/12 13:30"}, {"texto": "Negociação Reel R$197 — respostas por causa confirmada e fechamento só após sim", "horario": "17/12 13:30"}, {"texto": "Sessão de aprendizado na internet: dor de restaurantes e pizzarias · agendamento online que converte · Google perfil de empresa local", "horario": "17/12 13:24"}, {"texto": "Follow-up D+3 do Reel R$197 pronto para quem não respondeu à proposta", "horario": "17/12 13:20"}, {"texto": "Abordagem Reel R$197 em 3 etapas — próximo perfil qualificado", "horario": "17/12 13:10"}, {"texto": "Sessão de aprendizado na internet: abordagem que gera resposta no WhatsApp · abordagem no Instagram DM · objeção de preço", "horario": "17/12 13:04"}, {"texto": "Proposta enviada de verdade para Dra Juliana Bonfim Chaves", "horario": "17/12 13:01"}, {"texto": "Proposta enviada de verdade para Amali Guarulhos", "horario": "17/12 13:01"}, {"texto": "Proposta enviada de verdade para Falabella Estética Avançada", "horario": "17/12 13:01"}, {"texto": "Proposta enviada de verdade para Trato Clínica de Odontologia", "horario": "17/12 13:01"}], "leads": 77, "propostas_enviadas": 74, "propostas_liberadas": 2, "updatedAt": "2026-12-17T13:32:40.507000-03:00"}
+{
+  "life": 28.4,
+  "balance": 144.0,
+  "evolution": 75.8,
+  "learning": 82,
+  "state": "Trabalhando",
+  "goal": 197.0,
+  "executando": true,
+  "fazendo_agora": "Acabou de executar: Proposta enviada de verdade para Clínica Dra Amanda Reis · Edição de vídeo curto freelancer",
+  "ultima_atividade": "Proposta enviada de verdade para Clínica Dra Amanda Reis",
+  "ultima_atividade_em": "17/12 13:42",
+  "atividades_recentes": [
+    {
+      "texto": "Proposta enviada de verdade para Clínica Dra Amanda Reis",
+      "horario": "17/12 13:42"
+    },
+    {
+      "texto": "Proposta enviada de verdade para Slim Estética",
+      "horario": "17/12 13:42"
+    },
+    {
+      "texto": "Proposta enviada de verdade para Beauty Company",
+      "horario": "17/12 13:40"
+    },
+    {
+      "texto": "Proposta enviada de verdade para Clínica Amanda Oliveira",
+      "horario": "17/12 13:40"
+    },
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "17/12 13:40"
+    },
+    {
+      "texto": "Ciclo 13h40: roteiro de qualificação do Reel R$197 antes do preço",
+      "horario": "17/12 13:40"
+    },
+    {
+      "texto": "Proposta enviada de verdade para FS Imóveis Guarulhos",
+      "horario": "17/12 13:38"
+    },
+    {
+      "texto": "Proposta enviada de verdade para Studio Tom Allves",
+      "horario": "17/12 13:38"
+    },
+    {
+      "texto": "Negociação Reel R$197 — respostas por causa confirmada e fechamento só após sim",
+      "horario": "17/12 13:30"
+    },
+    {
+      "texto": "Sessão de aprendizado na internet: dor de restaurantes e pizzarias · agendamento online que converte · Google perfil de empresa local",
+      "horario": "17/12 13:24"
+    }
+  ],
+  "leads": 83,
+  "propostas_enviadas": 80,
+  "propostas_liberadas": 2,
+  "updatedAt": "2026-12-17T13:42:42.262000-03:00"
+}
