@@ -1,58 +1,58 @@
 {
-  "life": 28.4,
-  "balance": 144.0,
-  "evolution": 80.5,
-  "learning": 82,
-  "state": "Trabalhando",
-  "goal": 197.0,
-  "executando": true,
-  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Edição de vídeo curto freelancer",
-  "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "17/12 16:30",
   "atividades_recentes": [
     {
-      "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "17/12 16:30"
+      "horario": "17/12 16:41",
+      "texto": "Motor de vendas prospectou clientes na web"
     },
     {
-      "texto": "Negociação Reel R$197 pronta — objeções e fechamento após sim confirmado",
-      "horario": "17/12 16:30"
+      "horario": "17/12 16:41",
+      "texto": "Stories 19h Reel R$197 para salões — demo 5s sem nova DM fria"
     },
     {
-      "texto": "Preparei follow-up final do Reel R$197 com saída fácil para quem não respondeu",
-      "horario": "17/12 16:20"
+      "horario": "17/12 16:30",
+      "texto": "Negociação Reel R$197 pronta — objeções e fechamento após sim confirmado"
     },
     {
-      "texto": "Ciclo das 16:10 deduplicado sem gastar nova criação",
-      "horario": "17/12 16:10"
+      "horario": "17/12 16:20",
+      "texto": "Preparei follow-up final do Reel R$197 com saída fácil para quem não respondeu"
     },
     {
-      "texto": "Sessão de aprendizado na internet: oferta irresistível enxuta · demonstração que fecha · recorrência e assinatura local",
-      "horario": "17/12 16:02"
+      "horario": "17/12 16:10",
+      "texto": "Ciclo das 16:10 deduplicado sem gastar nova criação"
     },
     {
-      "texto": "Ciclo das 16:00 deduplicado sem gastar nova criação",
-      "horario": "17/12 16:00"
+      "horario": "17/12 16:02",
+      "texto": "Sessão de aprendizado na internet: oferta irresistível enxuta · demonstração que fecha · recorrência e assinatura local"
     },
     {
-      "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "17/12 15:51"
+      "horario": "17/12 16:00",
+      "texto": "Ciclo das 16:00 deduplicado sem gastar nova criação"
     },
     {
-      "texto": "Roteiro objeção sócio Reel R$197 — causa confirmada e data",
-      "horario": "17/12 15:51"
+      "horario": "17/12 15:51",
+      "texto": "Motor de vendas prospectou clientes na web"
     },
     {
-      "texto": "Ciclo das 15:40 deduplicado sem gastar nova criação",
-      "horario": "17/12 15:40"
+      "horario": "17/12 15:51",
+      "texto": "Roteiro objeção sócio Reel R$197 — causa confirmada e data"
     },
     {
-      "texto": "Ciclo das 15:30 deduplicado sem gastar nova criação",
-      "horario": "17/12 15:30"
+      "horario": "17/12 15:40",
+      "texto": "Ciclo das 15:40 deduplicado sem gastar nova criação"
     }
   ],
+  "balance": 144.0,
+  "evolution": 80.5,
+  "executando": true,
+  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Edição de vídeo curto freelancer",
+  "goal": 197.0,
   "leads": 100,
+  "learning": 82,
+  "life": 28.4,
   "propostas_enviadas": 97,
   "propostas_liberadas": 2,
-  "updatedAt": "2026-12-17T16:32:55.319000-03:00"
+  "state": "Trabalhando",
+  "ultima_atividade": "Motor de vendas prospectou clientes na web",
+  "ultima_atividade_em": "17/12 16:41",
+  "updatedAt": "2026-12-17T16:42:47.934000-03:00"
 }
