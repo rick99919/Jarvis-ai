@@ -6,17 +6,21 @@
   "state": "Trabalhando",
   "goal": 197.0,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Sessão de aprendizado na internet: Instagram para negócio local · reativação de cliente sumido · venda consultiva descoberta · Edição de vídeo curto freelancer",
-  "ultima_atividade": "Sessão de aprendizado na internet: Instagram para negócio local · reativação de cliente sumido · venda consultiva descoberta",
-  "ultima_atividade_em": "17/12 03:44",
+  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Edição de vídeo curto freelancer",
+  "ultima_atividade": "Motor de vendas prospectou clientes na web",
+  "ultima_atividade_em": "17/12 03:50",
   "atividades_recentes": [
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "17/12 03:50"
+    },
+    {
+      "texto": "Pesquisa 03:50 — protocolo 5 passos para a causa oculta no Reel R$197",
+      "horario": "17/12 03:50"
+    },
     {
       "texto": "Sessão de aprendizado na internet: Instagram para negócio local · reativação de cliente sumido · venda consultiva descoberta",
       "horario": "17/12 03:44"
-    },
-    {
-      "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "17/12 03:40"
     },
     {
       "texto": "Ciclo das 03:40 deduplicado sem gastar nova criação",
@@ -45,14 +49,10 @@
     {
       "texto": "Ciclo das 03:00 deduplicado sem gastar nova criação",
       "horario": "17/12 03:00"
-    },
-    {
-      "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "17/12 02:50"
     }
   ],
   "leads": 62,
   "propostas_enviadas": 59,
   "propostas_liberadas": 2,
-  "updatedAt": "2026-12-17T03:45:24.683000-03:00"
+  "updatedAt": "2026-12-17T03:52:42.690000-03:00"
 }
