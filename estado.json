@@ -1,8 +1,16 @@
 {
   "atividades_recentes": [
     {
-      "horario": "17/12 11:20",
+      "horario": "17/12 11:30",
       "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "17/12 11:30",
+      "texto": "Ciclo das 11:30 deduplicado sem gastar nova criação"
+    },
+    {
+      "horario": "17/12 11:24",
+      "texto": "Sessão de aprendizado na internet: venda consultiva descoberta · negociação sem baixar preço · primeira mensagem personalizada"
     },
     {
       "horario": "17/12 11:20",
@@ -31,14 +39,6 @@
     {
       "horario": "17/12 10:44",
       "texto": "Sessão de aprendizado na internet: dor de clínicas de estética · dor de restaurantes e pizzarias · agendamento online que converte"
-    },
-    {
-      "horario": "17/12 10:40",
-      "texto": "Ciclo das 10:40 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "17/12 10:30",
-      "texto": "Ciclo das 10:30 deduplicado sem gastar nova criação"
     }
   ],
   "balance": 144.0,
@@ -53,6 +53,6 @@
   "propostas_liberadas": 2,
   "state": "Trabalhando",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "17/12 11:20",
-  "updatedAt": "2026-12-17T11:22:59.042-03:00"
+  "ultima_atividade_em": "17/12 11:30",
+  "updatedAt": "2026-12-17T11:33:10.946000-03:00"
 }
