@@ -1,8 +1,12 @@
 {
   "atividades_recentes": [
     {
-      "horario": "17/12 17:30",
+      "horario": "17/12 17:40",
       "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "17/12 17:40",
+      "texto": "Ciclo das 17:40 deduplicado sem gastar nova criação"
     },
     {
       "horario": "17/12 17:30",
@@ -35,10 +39,6 @@
     {
       "horario": "17/12 16:41",
       "texto": "Stories 19h Reel R$197 para salões — demo 5s sem nova DM fria"
-    },
-    {
-      "horario": "17/12 16:30",
-      "texto": "Negociação Reel R$197 pronta — objeções e fechamento após sim confirmado"
     }
   ],
   "balance": 144.0,
@@ -53,6 +53,6 @@
   "propostas_liberadas": 2,
   "state": "Trabalhando",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "17/12 17:30",
-  "updatedAt": "2026-12-17T17:33:02.394000-03:00"
+  "ultima_atividade_em": "17/12 17:40",
+  "updatedAt": "2026-12-17T17:46:02.263000-03:00"
 }
