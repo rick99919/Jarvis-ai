@@ -1,8 +1,16 @@
 {
   "atividades_recentes": [
     {
-      "horario": "17/12 17:01",
+      "horario": "17/12 17:11",
       "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "17/12 17:10",
+      "texto": "Abordagem demo 5s Reel R$197 — próxima cliente qualificada"
+    },
+    {
+      "horario": "17/12 17:02",
+      "texto": "Sessão de aprendizado na internet: indicação e boca a boca · atendimento rápido converte · erros de prospecção"
     },
     {
       "horario": "17/12 17:01",
@@ -31,28 +39,20 @@
     {
       "horario": "17/12 16:10",
       "texto": "Ciclo das 16:10 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "17/12 16:02",
-      "texto": "Sessão de aprendizado na internet: oferta irresistível enxuta · demonstração que fecha · recorrência e assinatura local"
-    },
-    {
-      "horario": "17/12 16:00",
-      "texto": "Ciclo das 16:00 deduplicado sem gastar nova criação"
     }
   ],
   "balance": 144.0,
   "evolution": 81.6,
   "executando": true,
-  "fazendo_agora": "Pesquisando na internet agora: indicação e boca a boca · atendimento rápido converte · erros de prospecção. · Edição de vídeo curto freelancer",
+  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Edição de vídeo curto freelancer",
   "goal": 197.0,
   "leads": 100,
   "learning": 82,
   "life": 28.4,
   "propostas_enviadas": 97,
   "propostas_liberadas": 2,
-  "state": "Pesquisando",
+  "state": "Trabalhando",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "17/12 17:01",
-  "updatedAt": "2026-12-17T17:02:45.587000-03:00"
+  "ultima_atividade_em": "17/12 17:11",
+  "updatedAt": "2026-12-17T17:12:43.213000-03:00"
 }
