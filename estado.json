@@ -3,16 +3,20 @@
   "balance": 144.0,
   "evolution": 75.8,
   "learning": 82,
-  "state": "Trabalhando",
+  "state": "Pesquisando",
   "goal": 197.0,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Edição de vídeo curto freelancer",
+  "fazendo_agora": "Pesquisando na internet agora: Google perfil de empresa local · Instagram para negócio local · reativação de cliente sumido. · Edição de vídeo curto freelancer",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "17/12 01:10",
+  "ultima_atividade_em": "17/12 01:20",
   "atividades_recentes": [
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "17/12 01:10"
+      "horario": "17/12 01:20"
+    },
+    {
+      "texto": "Ciclo das 01:20 deduplicado sem gastar nova criação",
+      "horario": "17/12 01:20"
     },
     {
       "texto": "Ciclo das 01:10 deduplicado sem gastar nova criação",
@@ -45,14 +49,10 @@
     {
       "texto": "Preparei roteiro de negociação do Reel R$197 para responder objeções e fechar só após sim",
       "horario": "17/12 00:30"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: follow-up que não irrita · fechamento com Pix · prova social que vende",
-      "horario": "17/12 00:25"
     }
   ],
   "leads": 62,
   "propostas_enviadas": 59,
   "propostas_liberadas": 2,
-  "updatedAt": "2026-12-17T01:12:48.685000-03:00"
+  "updatedAt": "2026-12-17T01:24:27.557000-03:00"
 }
