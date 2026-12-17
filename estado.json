@@ -1,58 +1,58 @@
 {
   "life": 28.4,
   "balance": 144.0,
-  "evolution": 83.4,
-  "learning": 84.4,
+  "evolution": 85.2,
+  "learning": 86.8,
   "state": "Trabalhando",
   "goal": 197.0,
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Edição de vídeo curto freelancer",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "17/12 18:41",
+  "ultima_atividade_em": "17/12 18:52",
   "atividades_recentes": [
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "17/12 18:41"
+      "horario": "17/12 18:52"
     },
     {
-      "texto": "Retomada pós-resposta quente do Reel R$197 sem Pix junto",
-      "horario": "17/12 18:40"
+      "texto": "Encerro DM fria genérica e publico vitrine 19h para salões",
+      "horario": "17/12 18:51"
     },
     {
-      "texto": "Negociação Reel R$197 pós-resposta: objeções em 3 mensagens e fechamento após sim",
-      "horario": "17/12 18:31"
+      "texto": "Proposta enviada de verdade para Olliveta Pizzaria Delivery",
+      "horario": "17/12 18:51"
     },
     {
-      "texto": "Proposta pronta para Olliveta Pizzaria Delivery",
-      "horario": "17/12 18:22"
+      "texto": "Proposta enviada de verdade para LGR",
+      "horario": "17/12 18:51"
     },
     {
-      "texto": "Follow-up D+1 do Reel R$197 para quem já recebeu proposta",
-      "horario": "17/12 18:20"
+      "texto": "Proposta enviada de verdade para Rancho das Pizzas",
+      "horario": "17/12 18:51"
     },
     {
-      "texto": "Ciclo das 18:10 deduplicado sem gastar nova criação",
-      "horario": "17/12 18:10"
+      "texto": "Proposta enviada de verdade para Matteo Pizzaria",
+      "horario": "17/12 18:51"
     },
     {
-      "texto": "Sessão de aprendizado na internet: storytelling de venda curta · gatilhos mentais éticos · qualificação de lead local",
-      "horario": "17/12 18:03"
+      "texto": "Proposta enviada de verdade para Casanova Express",
+      "horario": "17/12 18:51"
     },
     {
-      "texto": "Ciclo das 18:00 deduplicado sem gastar nova criação",
-      "horario": "17/12 18:00"
+      "texto": "Proposta enviada de verdade para Pizzaria Brasa & Lenha",
+      "horario": "17/12 18:51"
     },
     {
-      "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "17/12 17:50"
+      "texto": "Proposta enviada de verdade para Dog do Júnior",
+      "horario": "17/12 18:51"
     },
     {
-      "texto": "Pesquisa de planilha descartada e Reel R$197 só pós-resposta quente",
-      "horario": "17/12 17:50"
+      "texto": "Proposta enviada de verdade para Maná Fogazzas & Burger",
+      "horario": "17/12 18:51"
     }
   ],
-  "leads": 101,
-  "propostas_enviadas": 97,
-  "propostas_liberadas": 3,
-  "updatedAt": "2026-12-17T18:48:10.546000-03:00"
+  "leads": 112,
+  "propostas_enviadas": 109,
+  "propostas_liberadas": 2,
+  "updatedAt": "2026-12-17T18:53:25.012000-03:00"
 }
