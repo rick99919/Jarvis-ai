@@ -8,11 +8,15 @@
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Edição de vídeo curto freelancer",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "17/12 00:10",
+  "ultima_atividade_em": "17/12 00:20",
   "atividades_recentes": [
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "17/12 00:10"
+      "horario": "17/12 00:20"
+    },
+    {
+      "texto": "Follow-up do Reel R$197 para quem não respondeu à proposta",
+      "horario": "17/12 00:20"
     },
     {
       "texto": "Abordagem pronta Reel R$197 — 2 etapas sem preço na 1ª DM",
@@ -45,14 +49,10 @@
     {
       "texto": "Decisão do dia: foco em Edição de vídeo curto freelancer",
       "horario": "17/12 00:01"
-    },
-    {
-      "texto": "Pesquisou na internet sozinho, sem se limitar",
-      "horario": "17/12 00:01"
     }
   ],
   "leads": 62,
   "propostas_enviadas": 59,
   "propostas_liberadas": 2,
-  "updatedAt": "2026-12-17T00:12:44.607000-03:00"
+  "updatedAt": "2026-12-17T00:22:42.784000-03:00"
 }
