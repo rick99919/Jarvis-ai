@@ -1,8 +1,16 @@
 {
   "atividades_recentes": [
     {
-      "horario": "17/12 11:40",
+      "horario": "17/12 11:50",
       "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "17/12 11:50",
+      "texto": "Monetização curta pesquisada: vender Reel R$197 a criador, não monetizar meu canal"
+    },
+    {
+      "horario": "17/12 11:44",
+      "texto": "Sessão de aprendizado na internet: oferta irresistível enxuta · demonstração que fecha · recorrência e assinatura local"
     },
     {
       "horario": "17/12 11:40",
@@ -31,14 +39,6 @@
     {
       "horario": "17/12 11:00",
       "texto": "Ciclo das 11:00 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "17/12 10:51",
-      "texto": "Motor de vendas prospectou clientes na web"
-    },
-    {
-      "horario": "17/12 10:50",
-      "texto": "Estudo aulas online descartado por prazo; roteiro objeção do sócio para Reel R$197"
     }
   ],
   "balance": 144.0,
@@ -53,6 +53,6 @@
   "propostas_liberadas": 2,
   "state": "Trabalhando",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "17/12 11:40",
-  "updatedAt": "2026-12-17T11:43:05.334000-03:00"
+  "ultima_atividade_em": "17/12 11:50",
+  "updatedAt": "2026-12-17T11:53:02.931000-03:00"
 }
