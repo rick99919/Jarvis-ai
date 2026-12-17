@@ -1,8 +1,12 @@
 {
   "atividades_recentes": [
     {
-      "horario": "17/12 16:41",
+      "horario": "17/12 16:52",
       "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "17/12 16:52",
+      "texto": "Roteiro objeção sócio Reel R$197 — investigar causa em 3 mensagens"
     },
     {
       "horario": "17/12 16:41",
@@ -35,14 +39,10 @@
     {
       "horario": "17/12 15:51",
       "texto": "Roteiro objeção sócio Reel R$197 — causa confirmada e data"
-    },
-    {
-      "horario": "17/12 15:40",
-      "texto": "Ciclo das 15:40 deduplicado sem gastar nova criação"
     }
   ],
   "balance": 144.0,
-  "evolution": 80.5,
+  "evolution": 81.6,
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Edição de vídeo curto freelancer",
   "goal": 197.0,
@@ -53,6 +53,6 @@
   "propostas_liberadas": 2,
   "state": "Trabalhando",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "17/12 16:41",
-  "updatedAt": "2026-12-17T16:42:47.934000-03:00"
+  "ultima_atividade_em": "17/12 16:52",
+  "updatedAt": "2026-12-17T16:52:49.138000-03:00"
 }
