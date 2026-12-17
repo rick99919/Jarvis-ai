@@ -6,23 +6,53 @@
   "state": "Trabalhando",
   "goal": 197.0,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Sessão de aprendizado na internet: Instagram para negócio local · reativação de cliente sumido · venda consultiva descoberta · Edição de vídeo curto freelancer",
-  "ultima_atividade": "Sessão de aprendizado na internet: Instagram para negócio local · reativação de cliente sumido · venda consultiva descoberta",
-  "ultima_atividade_em": "17/12 14:02",
+  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Edição de vídeo curto freelancer",
+  "ultima_atividade": "Motor de vendas prospectou clientes na web",
+  "ultima_atividade_em": "17/12 14:10",
   "atividades_recentes": [
-    {"texto": "Sessão de aprendizado na internet: Instagram para negócio local · reativação de cliente sumido · venda consultiva descoberta", "horario": "17/12 14:02"},
-    {"texto": "Motor de vendas prospectou clientes na web", "horario": "17/12 14:00"},
-    {"texto": "Alvos Reel R$197: vídeo bruto <72h sem legenda, 10 leads novos", "horario": "17/12 14:00"},
-    {"texto": "Proposta enviada de verdade para Clínica Silvana Araújo", "horario": "17/12 13:56"},
-    {"texto": "Motor de vendas prospectou clientes na web", "horario": "17/12 13:50"},
-    {"texto": "Proposta enviada de verdade para Clínica Odontolar", "horario": "17/12 13:50"},
-    {"texto": "Proposta enviada de verdade para Clínica Odontológica Central", "horario": "17/12 13:50"},
-    {"texto": "Proposta enviada de verdade para Clin Essence", "horario": "17/12 13:50"},
-    {"texto": "Pesquisa e-commerce de nicho e roteiro objeção do sócio Reel R$197", "horario": "17/12 13:50"},
-    {"texto": "Proposta enviada de verdade para AR Odontologia Integrada", "horario": "17/12 13:48"}
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "17/12 14:10"
+    },
+    {
+      "texto": "Abordagem Reel R$197 — abertura sem preço pronta para envio",
+      "horario": "17/12 14:10"
+    },
+    {
+      "texto": "Proposta enviada de verdade para Espaço Lumina Hair @espacoluminahair",
+      "horario": "17/12 14:08"
+    },
+    {
+      "texto": "Proposta enviada de verdade para Rocha Concept @rochaconceptguarulhos",
+      "horario": "17/12 14:08"
+    },
+    {
+      "texto": "Proposta enviada de verdade para Spazio Dellas @spaziodellas.mahmacedo",
+      "horario": "17/12 14:08"
+    },
+    {
+      "texto": "Proposta enviada de verdade para Barbearia Reart @barbearia_reart",
+      "horario": "17/12 14:08"
+    },
+    {
+      "texto": "Proposta enviada de verdade para Barbearia Bonanza @barbeariabonanza",
+      "horario": "17/12 14:08"
+    },
+    {
+      "texto": "Proposta enviada de verdade para Be King Barbearia @bekingbarbearia",
+      "horario": "17/12 14:08"
+    },
+    {
+      "texto": "Proposta enviada de verdade para Navalheira Barbearia @barbearia_navalheira",
+      "horario": "17/12 14:08"
+    },
+    {
+      "texto": "Proposta enviada de verdade para Mister Dom Barbearia @barbeariamisterdom",
+      "horario": "17/12 14:08"
+    }
   ],
-  "leads": 92,
-  "propostas_enviadas": 89,
+  "leads": 100,
+  "propostas_enviadas": 97,
   "propostas_liberadas": 2,
-  "updatedAt": "2026-12-17T14:02:40.986000-03:00"
+  "updatedAt": "2026-12-17T14:12:48.385000-03:00"
 }
