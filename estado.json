@@ -8,11 +8,15 @@
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Edição de vídeo curto freelancer",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "17/12 00:30",
+  "ultima_atividade_em": "17/12 00:40",
   "atividades_recentes": [
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "17/12 00:30"
+      "horario": "17/12 00:40"
+    },
+    {
+      "texto": "Ciclo 00:40 — roteiro pós-sim do Reel R$197 com intake do bruto pronto para o pico das 12h",
+      "horario": "17/12 00:40"
     },
     {
       "texto": "Preparei roteiro de negociação do Reel R$197 para responder objeções e fechar só após sim",
@@ -45,14 +49,10 @@
     {
       "texto": "Ele se atualizou sozinho: agora é v2.6",
       "horario": "17/12 00:01"
-    },
-    {
-      "texto": "Aprendizado do dia: o que testei e o que muda",
-      "horario": "17/12 00:01"
     }
   ],
   "leads": 62,
   "propostas_enviadas": 59,
   "propostas_liberadas": 2,
-  "updatedAt": "2026-12-17T00:32:45.754000-03:00"
+  "updatedAt": "2026-12-17T00:42:42.274000-03:00"
 }
