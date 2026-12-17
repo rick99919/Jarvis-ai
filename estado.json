@@ -1,6 +1,18 @@
 {
   "atividades_recentes": [
     {
+      "horario": "17/12 12:00",
+      "texto": "Proposta enviada de verdade para Clínica Dra. Priscila Calmon"
+    },
+    {
+      "horario": "17/12 12:00",
+      "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "17/12 12:00",
+      "texto": "Ciclo das 12:00 deduplicado sem gastar nova criação"
+    },
+    {
       "horario": "17/12 11:50",
       "texto": "Motor de vendas prospectou clientes na web"
     },
@@ -27,32 +39,20 @@
     {
       "horario": "17/12 11:20",
       "texto": "Ciclo das 11:20 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "17/12 11:10",
-      "texto": "Ciclo das 11:10 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "17/12 11:04",
-      "texto": "Sessão de aprendizado na internet: Google perfil de empresa local · Instagram para negócio local · reativação de cliente sumido"
-    },
-    {
-      "horario": "17/12 11:00",
-      "texto": "Ciclo das 11:00 deduplicado sem gastar nova criação"
     }
   ],
   "balance": 144.0,
   "evolution": 75.8,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Edição de vídeo curto freelancer",
+  "fazendo_agora": "Acabou de executar: Proposta enviada de verdade para Clínica Dra. Priscila Calmon · Edição de vídeo curto freelancer",
   "goal": 197.0,
-  "leads": 62,
+  "leads": 63,
   "learning": 82,
   "life": 28.4,
-  "propostas_enviadas": 59,
+  "propostas_enviadas": 60,
   "propostas_liberadas": 2,
   "state": "Trabalhando",
-  "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "17/12 11:50",
-  "updatedAt": "2026-12-17T11:53:02.931000-03:00"
+  "ultima_atividade": "Proposta enviada de verdade para Clínica Dra. Priscila Calmon",
+  "ultima_atividade_em": "17/12 12:00",
+  "updatedAt": "2026-12-17T12:03:02.653000-03:00"
 }
