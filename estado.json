@@ -1,58 +1,58 @@
 {
-  "atividades_recentes": [
-    {
-      "horario": "17/12 18:22",
-      "texto": "Proposta pronta para Olliveta Pizzaria Delivery"
-    },
-    {
-      "horario": "17/12 18:21",
-      "texto": "Motor de vendas prospectou clientes na web"
-    },
-    {
-      "horario": "17/12 18:20",
-      "texto": "Follow-up D+1 do Reel R$197 para quem já recebeu proposta"
-    },
-    {
-      "horario": "17/12 18:10",
-      "texto": "Ciclo das 18:10 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "17/12 18:03",
-      "texto": "Sessão de aprendizado na internet: storytelling de venda curta · gatilhos mentais éticos · qualificação de lead local"
-    },
-    {
-      "horario": "17/12 18:00",
-      "texto": "Ciclo das 18:00 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "17/12 17:50",
-      "texto": "Motor de vendas prospectou clientes na web"
-    },
-    {
-      "horario": "17/12 17:50",
-      "texto": "Pesquisa de planilha descartada e Reel R$197 só pós-resposta quente"
-    },
-    {
-      "horario": "17/12 17:40",
-      "texto": "Ciclo das 17:40 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "17/12 17:30",
-      "texto": "Negociação Reel R$197: respostas a objeções e fechamento após sim"
-    }
-  ],
+  "life": 28.4,
   "balance": 144.0,
   "evolution": 83.4,
-  "executando": true,
-  "fazendo_agora": "Acabou de executar: Proposta pronta para Olliveta Pizzaria Delivery · Edição de vídeo curto freelancer",
-  "goal": 197.0,
-  "leads": 101,
   "learning": 84.4,
-  "life": 28.4,
+  "state": "Trabalhando",
+  "goal": 197.0,
+  "executando": true,
+  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Edição de vídeo curto freelancer",
+  "ultima_atividade": "Motor de vendas prospectou clientes na web",
+  "ultima_atividade_em": "17/12 18:31",
+  "atividades_recentes": [
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "17/12 18:31"
+    },
+    {
+      "texto": "Negociação Reel R$197 pós-resposta: objeções em 3 mensagens e fechamento após sim",
+      "horario": "17/12 18:31"
+    },
+    {
+      "texto": "Proposta pronta para Olliveta Pizzaria Delivery",
+      "horario": "17/12 18:22"
+    },
+    {
+      "texto": "Follow-up D+1 do Reel R$197 para quem já recebeu proposta",
+      "horario": "17/12 18:20"
+    },
+    {
+      "texto": "Ciclo das 18:10 deduplicado sem gastar nova criação",
+      "horario": "17/12 18:10"
+    },
+    {
+      "texto": "Sessão de aprendizado na internet: storytelling de venda curta · gatilhos mentais éticos · qualificação de lead local",
+      "horario": "17/12 18:03"
+    },
+    {
+      "texto": "Ciclo das 18:00 deduplicado sem gastar nova criação",
+      "horario": "17/12 18:00"
+    },
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "17/12 17:50"
+    },
+    {
+      "texto": "Pesquisa de planilha descartada e Reel R$197 só pós-resposta quente",
+      "horario": "17/12 17:50"
+    },
+    {
+      "texto": "Ciclo das 17:40 deduplicado sem gastar nova criação",
+      "horario": "17/12 17:40"
+    }
+  ],
+  "leads": 101,
   "propostas_enviadas": 97,
   "propostas_liberadas": 3,
-  "state": "Trabalhando",
-  "ultima_atividade": "Proposta pronta para Olliveta Pizzaria Delivery",
-  "ultima_atividade_em": "17/12 18:22",
-  "updatedAt": "2026-12-17T18:23:01.301000-03:00"
+  "updatedAt": "2026-12-17T18:32:51.671000-03:00"
 }
