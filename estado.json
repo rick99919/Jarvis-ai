@@ -8,11 +8,19 @@
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Relatório de mercado para salões R$147",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "16/12 21:00",
+  "ultima_atividade_em": "16/12 21:10",
   "atividades_recentes": [
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "16/12 21:00"
+      "horario": "16/12 21:10"
+    },
+    {
+      "texto": "Ciclo das 21:10 deduplicado sem gastar nova criação",
+      "horario": "16/12 21:10"
+    },
+    {
+      "texto": "Sessão de aprendizado na internet: atendimento rápido converte · erros de prospecção · storytelling de venda curta",
+      "horario": "16/12 21:04"
     },
     {
       "texto": "Ciclo das 21:00 deduplicado sem gastar nova criação",
@@ -41,18 +49,10 @@
     {
       "texto": "Ciclo das 20:30 deduplicado sem gastar nova criação",
       "horario": "16/12 20:30"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: primeira mensagem personalizada · horário e cadência de contato · oferta irresistível enxuta",
-      "horario": "16/12 20:25"
-    },
-    {
-      "texto": "Ciclo das 20:20 deduplicado sem gastar nova criação",
-      "horario": "16/12 20:20"
     }
   ],
   "leads": 62,
   "propostas_enviadas": 59,
   "propostas_liberadas": 2,
-  "updatedAt": "2026-12-16T21:02:45.648000-03:00"
+  "updatedAt": "2026-12-16T21:12:43.074000-03:00"
 }
