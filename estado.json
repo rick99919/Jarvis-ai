@@ -3,13 +3,21 @@
   "balance": 144.0,
   "evolution": 85.2,
   "learning": 86.8,
-  "state": "Trabalhando",
+  "state": "Pesquisando",
   "goal": 197.0,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Edição de vídeo curto freelancer",
+  "fazendo_agora": "Pesquisando na internet agora: dor de salões e barbearias · dor de clínicas de estética · dor de restaurantes e pizzarias. Foco: Edição de vídeo curto freelancer",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "17/12 18:52",
+  "ultima_atividade_em": "17/12 19:02",
   "atividades_recentes": [
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "17/12 19:02"
+    },
+    {
+      "texto": "Prospecção Reel salões: 10 alvos com gancho escrito antes do pitch",
+      "horario": "17/12 19:01"
+    },
     {
       "texto": "Motor de vendas prospectou clientes na web",
       "horario": "17/12 18:52"
@@ -41,18 +49,10 @@
     {
       "texto": "Proposta enviada de verdade para Pizzaria Brasa & Lenha",
       "horario": "17/12 18:51"
-    },
-    {
-      "texto": "Proposta enviada de verdade para Dog do Júnior",
-      "horario": "17/12 18:51"
-    },
-    {
-      "texto": "Proposta enviada de verdade para Maná Fogazzas & Burger",
-      "horario": "17/12 18:51"
     }
   ],
   "leads": 112,
   "propostas_enviadas": 109,
   "propostas_liberadas": 2,
-  "updatedAt": "2026-12-17T18:53:25.012000-03:00"
+  "updatedAt": "2026-12-17T19:03:14.711000-03:00"
 }
