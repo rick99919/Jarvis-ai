@@ -1,8 +1,16 @@
 {
   "atividades_recentes": [
     {
-      "horario": "17/12 18:10",
+      "horario": "17/12 18:22",
+      "texto": "Proposta pronta para Olliveta Pizzaria Delivery"
+    },
+    {
+      "horario": "17/12 18:21",
       "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "17/12 18:20",
+      "texto": "Follow-up D+1 do Reel R$197 para quem já recebeu proposta"
     },
     {
       "horario": "17/12 18:10",
@@ -31,28 +39,20 @@
     {
       "horario": "17/12 17:30",
       "texto": "Negociação Reel R$197: respostas a objeções e fechamento após sim"
-    },
-    {
-      "horario": "17/12 17:20",
-      "texto": "Follow-up final Reel R$197 — sim, não ou data, sem novo pitch frio"
-    },
-    {
-      "horario": "17/12 17:10",
-      "texto": "Abordagem demo 5s Reel R$197 — próxima cliente qualificada"
     }
   ],
   "balance": 144.0,
-  "evolution": 81.6,
+  "evolution": 83.4,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Edição de vídeo curto freelancer",
+  "fazendo_agora": "Acabou de executar: Proposta pronta para Olliveta Pizzaria Delivery · Edição de vídeo curto freelancer",
   "goal": 197.0,
-  "leads": 100,
-  "learning": 82,
+  "leads": 101,
+  "learning": 84.4,
   "life": 28.4,
   "propostas_enviadas": 97,
-  "propostas_liberadas": 2,
+  "propostas_liberadas": 3,
   "state": "Trabalhando",
-  "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "17/12 18:10",
-  "updatedAt": "2026-12-17T18:13:10.397000-03:00"
+  "ultima_atividade": "Proposta pronta para Olliveta Pizzaria Delivery",
+  "ultima_atividade_em": "17/12 18:22",
+  "updatedAt": "2026-12-17T18:23:01.301000-03:00"
 }
