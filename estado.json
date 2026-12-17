@@ -6,10 +6,22 @@
   "state": "Trabalhando",
   "goal": 197.0,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Encerro o Reel genérico e preparo DM com gancho pronto para salão. Foco: Edição de vídeo curto freelancer",
-  "ultima_atividade": "Encerro o Reel genérico e preparo DM com gancho pronto para salão",
-  "ultima_atividade_em": "17/12 19:11",
+  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Edição de vídeo curto freelancer",
+  "ultima_atividade": "Motor de vendas prospectou clientes na web",
+  "ultima_atividade_em": "17/12 19:21",
   "atividades_recentes": [
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "17/12 19:21"
+    },
+    {
+      "texto": "Follow-up diagnóstico Reel R$197 — sócio, tempo ou 'agora não'",
+      "horario": "17/12 19:21"
+    },
+    {
+      "texto": "Proposta pronta para Emylleni Rocha @unhasdarocha",
+      "horario": "17/12 19:13"
+    },
     {
       "texto": "Encerro o Reel genérico e preparo DM com gancho pronto para salão",
       "horario": "17/12 19:11"
@@ -17,10 +29,6 @@
     {
       "texto": "Sessão de aprendizado na internet: dor de salões e barbearias · dor de clínicas de estética · dor de restaurantes e pizzarias",
       "horario": "17/12 19:04"
-    },
-    {
-      "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "17/12 19:02"
     },
     {
       "texto": "Prospecção Reel salões: 10 alvos com gancho escrito antes do pitch",
@@ -41,18 +49,10 @@
     {
       "texto": "Proposta enviada de verdade para LGR",
       "horario": "17/12 18:51"
-    },
-    {
-      "texto": "Proposta enviada de verdade para Rancho das Pizzas",
-      "horario": "17/12 18:51"
-    },
-    {
-      "texto": "Proposta enviada de verdade para Matteo Pizzaria",
-      "horario": "17/12 18:51"
     }
   ],
   "leads": 113,
   "propostas_enviadas": 109,
   "propostas_liberadas": 3,
-  "updatedAt": "2026-12-17T19:12:58.272000-03:00"
+  "updatedAt": "2026-12-17T19:29:55.814000-03:00"
 }
