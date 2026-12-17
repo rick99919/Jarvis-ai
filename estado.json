@@ -3,13 +3,21 @@
   "balance": 144.0,
   "evolution": 87,
   "learning": 89.2,
-  "state": "Trabalhando",
+  "state": "Pesquisando",
   "goal": 197.0,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Edição de vídeo curto freelancer",
+  "fazendo_agora": "Pesquisando na internet agora: Instagram para negócio local · reativação de cliente sumido · venda consultiva descoberta. Foco: Edição de vídeo curto freelancer",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "17/12 19:51",
+  "ultima_atividade_em": "17/12 20:02",
   "atividades_recentes": [
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "17/12 20:02"
+    },
+    {
+      "texto": "Defini os 9 alvos qualificados para fechar o teste do Reel em salões",
+      "horario": "17/12 20:01"
+    },
     {
       "texto": "Motor de vendas prospectou clientes na web",
       "horario": "17/12 19:51"
@@ -41,18 +49,10 @@
     {
       "texto": "Sessão de aprendizado na internet: dor de salões e barbearias · dor de clínicas de estética · dor de restaurantes e pizzarias",
       "horario": "17/12 19:04"
-    },
-    {
-      "texto": "Prospecção Reel salões: 10 alvos com gancho escrito antes do pitch",
-      "horario": "17/12 19:01"
-    },
-    {
-      "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "17/12 18:52"
     }
   ],
   "leads": 113,
   "propostas_enviadas": 109,
   "propostas_liberadas": 3,
-  "updatedAt": "2026-12-17T19:52:53.340000-03:00"
+  "updatedAt": "2026-12-17T20:02:52.058000-03:00"
 }
