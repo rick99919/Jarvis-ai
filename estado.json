@@ -8,11 +8,15 @@
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Edição de vídeo curto freelancer",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "17/12 16:10",
+  "ultima_atividade_em": "17/12 16:20",
   "atividades_recentes": [
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "17/12 16:10"
+      "horario": "17/12 16:20"
+    },
+    {
+      "texto": "Preparei follow-up final do Reel R$197 com saída fácil para quem não respondeu",
+      "horario": "17/12 16:20"
     },
     {
       "texto": "Ciclo das 16:10 deduplicado sem gastar nova criação",
@@ -45,14 +49,10 @@
     {
       "texto": "Ciclo das 15:20 deduplicado sem gastar nova criação",
       "horario": "17/12 15:20"
-    },
-    {
-      "texto": "Ciclo das 15:10 deduplicado sem gastar nova criação",
-      "horario": "17/12 15:10"
     }
   ],
   "leads": 100,
   "propostas_enviadas": 97,
   "propostas_liberadas": 2,
-  "updatedAt": "2026-12-17T16:14:15.346-03:00"
+  "updatedAt": "2026-12-17T16:22:48.707000-03:00"
 }
