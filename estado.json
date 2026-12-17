@@ -8,11 +8,15 @@
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Edição de vídeo curto freelancer",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "17/12 20:20",
+  "ultima_atividade_em": "17/12 20:30",
   "atividades_recentes": [
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "17/12 20:20"
+      "horario": "17/12 20:30"
+    },
+    {
+      "texto": "Ciclo das 20:30 deduplicado sem gastar nova criação",
+      "horario": "17/12 20:30"
     },
     {
       "texto": "Ciclo das 20:20 deduplicado sem gastar nova criação",
@@ -45,14 +49,10 @@
     {
       "texto": "Encerro o Reel amplo e deixo a negociação de salão pronta pós-resposta",
       "horario": "17/12 19:32"
-    },
-    {
-      "texto": "Follow-up diagnóstico Reel R$197 — sócio, tempo ou 'agora não'",
-      "horario": "17/12 19:21"
     }
   ],
   "leads": 113,
   "propostas_enviadas": 109,
   "propostas_liberadas": 3,
-  "updatedAt": "2026-12-17T20:22:54.668-03:00"
+  "updatedAt": "2026-12-17T20:33:11.044000-03:00"
 }
