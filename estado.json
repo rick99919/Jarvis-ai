@@ -1,1 +1,58 @@
-{"atividades_recentes": [{"horario": "17/12 11:10", "texto": "Motor de vendas prospectou clientes na web"}, {"horario": "17/12 11:10", "texto": "Ciclo das 11:10 deduplicado sem gastar nova criação"}, {"horario": "17/12 11:04", "texto": "Sessão de aprendizado na internet: Google perfil de empresa local · Instagram para negócio local · reativação de cliente sumido"}, {"horario": "17/12 11:00", "texto": "Ciclo das 11:00 deduplicado sem gastar nova criação"}, {"horario": "17/12 10:51", "texto": "Motor de vendas prospectou clientes na web"}, {"horario": "17/12 10:50", "texto": "Estudo aulas online descartado por prazo; roteiro objeção do sócio para Reel R$197"}, {"horario": "17/12 10:44", "texto": "Sessão de aprendizado na internet: dor de clínicas de estética · dor de restaurantes e pizzarias · agendamento online que converte"}, {"horario": "17/12 10:40", "texto": "Ciclo das 10:40 deduplicado sem gastar nova criação"}, {"horario": "17/12 10:30", "texto": "Ciclo das 10:30 deduplicado sem gastar nova criação"}, {"horario": "17/12 10:24", "texto": "Sessão de aprendizado na internet: precificação de serviço local · copy curta que vende · dor de salões e barbearias"}], "balance": 144.0, "evolution": 75.8, "executando": true, "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Edição de vídeo curto freelancer", "goal": 197.0, "leads": 62, "learning": 82, "life": 28.4, "propostas_enviadas": 59, "propostas_liberadas": 2, "state": "Trabalhando", "ultima_atividade": "Motor de vendas prospectou clientes na web", "ultima_atividade_em": "17/12 11:10", "updatedAt": "2026-12-17T11:12:59.248-03:00"}
+{
+  "atividades_recentes": [
+    {
+      "horario": "17/12 11:20",
+      "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "17/12 11:20",
+      "texto": "Ciclo das 11:20 deduplicado sem gastar nova criação"
+    },
+    {
+      "horario": "17/12 11:10",
+      "texto": "Ciclo das 11:10 deduplicado sem gastar nova criação"
+    },
+    {
+      "horario": "17/12 11:04",
+      "texto": "Sessão de aprendizado na internet: Google perfil de empresa local · Instagram para negócio local · reativação de cliente sumido"
+    },
+    {
+      "horario": "17/12 11:00",
+      "texto": "Ciclo das 11:00 deduplicado sem gastar nova criação"
+    },
+    {
+      "horario": "17/12 10:51",
+      "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "17/12 10:50",
+      "texto": "Estudo aulas online descartado por prazo; roteiro objeção do sócio para Reel R$197"
+    },
+    {
+      "horario": "17/12 10:44",
+      "texto": "Sessão de aprendizado na internet: dor de clínicas de estética · dor de restaurantes e pizzarias · agendamento online que converte"
+    },
+    {
+      "horario": "17/12 10:40",
+      "texto": "Ciclo das 10:40 deduplicado sem gastar nova criação"
+    },
+    {
+      "horario": "17/12 10:30",
+      "texto": "Ciclo das 10:30 deduplicado sem gastar nova criação"
+    }
+  ],
+  "balance": 144.0,
+  "evolution": 75.8,
+  "executando": true,
+  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web · Edição de vídeo curto freelancer",
+  "goal": 197.0,
+  "leads": 62,
+  "learning": 82,
+  "life": 28.4,
+  "propostas_enviadas": 59,
+  "propostas_liberadas": 2,
+  "state": "Trabalhando",
+  "ultima_atividade": "Motor de vendas prospectou clientes na web",
+  "ultima_atividade_em": "17/12 11:20",
+  "updatedAt": "2026-12-17T11:22:59.042-03:00"
+}
