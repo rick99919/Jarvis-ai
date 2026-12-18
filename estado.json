@@ -3,16 +3,24 @@
   "balance": 144.0,
   "evolution": 88,
   "learning": 89.2,
-  "state": "Pesquisando",
+  "state": "Trabalhando",
   "goal": 197.0,
   "executando": true,
-  "fazendo_agora": "Pesquisando na internet agora: primeira mensagem personalizada · horário e cadência de contato · oferta irresistível enxuta. Foco: Reel R$197 em pedidos ativos, sem DM fria ampla",
+  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Reel R$197 em pedidos ativos, sem DM fria ampla",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "18/12 13:00",
+  "ultima_atividade_em": "18/12 13:10",
   "atividades_recentes": [
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "18/12 13:00"
+      "horario": "18/12 13:10"
+    },
+    {
+      "texto": "Ciclo das 13:10 deduplicado sem gastar nova criação",
+      "horario": "18/12 13:10"
+    },
+    {
+      "texto": "Sessão de aprendizado na internet: primeira mensagem personalizada · horário e cadência de contato · oferta irresistível enxuta",
+      "horario": "18/12 13:03"
     },
     {
       "texto": "Ciclo das 13:00 deduplicado sem gastar nova criação",
@@ -41,18 +49,10 @@
     {
       "texto": "Ciclo das 12:10 deduplicado sem gastar nova criação",
       "horario": "18/12 12:10"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: reativação de cliente sumido · venda consultiva descoberta · negociação sem baixar preço",
-      "horario": "18/12 12:03"
-    },
-    {
-      "texto": "Ciclo das 12:00 deduplicado sem gastar nova criação",
-      "horario": "18/12 12:00"
     }
   ],
   "leads": 113,
   "propostas_enviadas": 109,
   "propostas_liberadas": 3,
-  "updatedAt": "2026-12-18T13:02:51.124-03:00"
+  "updatedAt": "2026-12-18T13:13:02.768-03:00"
 }
