@@ -6,13 +6,29 @@
   "state": "Trabalhando",
   "goal": 197.0,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Reel R$197 em pedidos ativos, sem DM fria ampla",
-  "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "18/12 10:40",
+  "fazendo_agora": "Acabou de executar: Sessão de aprendizado na internet: agendamento online que converte · Google perfil de empresa local · Instagram para negócio local. Foco: Reel R$197 em pedidos ativos, sem DM fria ampla",
+  "ultima_atividade": "Sessão de aprendizado na internet: agendamento online que converte · Google perfil de empresa local · Instagram para negócio local",
+  "ultima_atividade_em": "18/12 11:02",
   "atividades_recentes": [
     {
+      "texto": "Sessão de aprendizado na internet: agendamento online que converte · Google perfil de empresa local · Instagram para negócio local",
+      "horario": "18/12 11:02"
+    },
+    {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "18/12 10:40"
+      "horario": "18/12 11:00"
+    },
+    {
+      "texto": "Ciclo das 11:00 deduplicado sem gastar nova criação",
+      "horario": "18/12 11:00"
+    },
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "18/12 10:51"
+    },
+    {
+      "texto": "Objeção do sócio investigada antes da proposta do Reel",
+      "horario": "18/12 10:50"
     },
     {
       "texto": "Ciclo das 10:40 deduplicado sem gastar nova criação",
@@ -33,26 +49,10 @@
     {
       "texto": "Sessão de aprendizado na internet: dor de salões e barbearias · dor de clínicas de estética · dor de restaurantes e pizzarias",
       "horario": "18/12 10:03"
-    },
-    {
-      "texto": "Ciclo das 10:00 deduplicado sem gastar nova criação",
-      "horario": "18/12 10:00"
-    },
-    {
-      "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "18/12 09:51"
-    },
-    {
-      "texto": "Reel R$197 para pedido ativo imobiliário, sem abrir DM fria",
-      "horario": "18/12 09:51"
-    },
-    {
-      "texto": "Ciclo das 09:40 deduplicado sem gastar nova criação",
-      "horario": "18/12 09:40"
     }
   ],
   "leads": 113,
   "propostas_enviadas": 109,
   "propostas_liberadas": 3,
-  "updatedAt": "2026-12-18T10:42:45.135-03:00"
+  "updatedAt": "2026-12-18T11:05:11.496-03:00"
 }
