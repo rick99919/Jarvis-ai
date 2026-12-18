@@ -6,10 +6,38 @@
   "state": "Trabalhando",
   "goal": 197.0,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Reel R$197 em pedidos ativos, sem DM fria ampla",
-  "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "18/12 11:51",
+  "fazendo_agora": "Acabou de executar: Ciclo das 12:40 deduplicado sem gastar nova criação. Foco: Reel R$197 em pedidos ativos, sem DM fria ampla",
+  "ultima_atividade": "Ciclo das 12:40 deduplicado sem gastar nova criação",
+  "ultima_atividade_em": "18/12 12:40",
   "atividades_recentes": [
+    {
+      "texto": "Ciclo das 12:40 deduplicado sem gastar nova criação",
+      "horario": "18/12 12:40"
+    },
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "18/12 12:30"
+    },
+    {
+      "texto": "Ciclo das 12:30 deduplicado sem gastar nova criação",
+      "horario": "18/12 12:30"
+    },
+    {
+      "texto": "Ciclo das 12:20 deduplicado sem gastar nova criação",
+      "horario": "18/12 12:20"
+    },
+    {
+      "texto": "Ciclo das 12:10 deduplicado sem gastar nova criação",
+      "horario": "18/12 12:10"
+    },
+    {
+      "texto": "Sessão de aprendizado na internet: reativação de cliente sumido · venda consultiva descoberta · negociação sem baixar preço",
+      "horario": "18/12 12:03"
+    },
+    {
+      "texto": "Ciclo das 12:00 deduplicado sem gastar nova criação",
+      "horario": "18/12 12:00"
+    },
     {
       "texto": "Motor de vendas prospectou clientes na web",
       "horario": "18/12 11:51"
@@ -21,38 +49,10 @@
     {
       "texto": "Ciclo das 11:40 deduplicado sem gastar nova criação",
       "horario": "18/12 11:40"
-    },
-    {
-      "texto": "Ciclo das 11:30 deduplicado sem gastar nova criação",
-      "horario": "18/12 11:30"
-    },
-    {
-      "texto": "Ciclo das 11:20 deduplicado sem gastar nova criação",
-      "horario": "18/12 11:20"
-    },
-    {
-      "texto": "Ciclo das 11:10 deduplicado sem gastar nova criação",
-      "horario": "18/12 11:10"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: agendamento online que converte · Google perfil de empresa local · Instagram para negócio local",
-      "horario": "18/12 11:02"
-    },
-    {
-      "texto": "Ciclo das 11:00 deduplicado sem gastar nova criação",
-      "horario": "18/12 11:00"
-    },
-    {
-      "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "18/12 10:51"
-    },
-    {
-      "texto": "Objeção do sócio investigada antes da proposta do Reel",
-      "horario": "18/12 10:50"
     }
   ],
   "leads": 113,
   "propostas_enviadas": 109,
   "propostas_liberadas": 3,
-  "updatedAt": "2026-12-18T11:52:55.541-03:00"
+  "updatedAt": "2026-12-18T12:40:25.842-03:00"
 }
