@@ -8,11 +8,15 @@
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Reel R$197 em pedidos ativos, sem DM fria ampla",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "18/12 17:21",
+  "ultima_atividade_em": "18/12 17:32",
   "atividades_recentes": [
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "18/12 17:21"
+      "horario": "18/12 17:32"
+    },
+    {
+      "texto": "Encerro a prospecção do Reel e deixo a negociação quente pronta",
+      "horario": "18/12 17:31"
     },
     {
       "texto": "Follow-up quente do Reel: responder 1, 2 ou 3 e encerrar sem insistir",
@@ -45,14 +49,10 @@
     {
       "texto": "Proposta enviada de verdade para Elegance Beauty Salon",
       "horario": "18/12 17:08"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: agendamento online que converte · Google perfil de empresa local · Instagram para negócio local",
-      "horario": "18/12 17:03"
     }
   ],
   "leads": 119,
   "propostas_enviadas": 115,
   "propostas_liberadas": 3,
-  "updatedAt": "2026-12-18T17:23:22.890-03:00"
+  "updatedAt": "2026-12-18T17:33:17.744-03:00"
 }
