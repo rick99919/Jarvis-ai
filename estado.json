@@ -8,11 +8,15 @@
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Reel R$197 em pedidos ativos, sem DM fria ampla",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "18/12 13:40",
+  "ultima_atividade_em": "18/12 13:51",
   "atividades_recentes": [
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "18/12 13:40"
+      "horario": "18/12 13:51"
+    },
+    {
+      "texto": "Copy vira estrutura da proposta do Reel, não oferta nova",
+      "horario": "18/12 13:51"
     },
     {
       "texto": "Ciclo das 13:40 deduplicado sem gastar nova criação",
@@ -45,14 +49,10 @@
     {
       "texto": "Creator economy não muda o foco: causa real do sócio no Reel ativo",
       "horario": "18/12 12:50"
-    },
-    {
-      "texto": "Ciclo das 12:40 deduplicado sem gastar nova criação",
-      "horario": "18/12 12:40"
     }
   ],
   "leads": 113,
   "propostas_enviadas": 109,
   "propostas_liberadas": 3,
-  "updatedAt": "2026-12-18T13:42:46.312-03:00"
+  "updatedAt": "2026-12-18T13:52:43.968-03:00"
 }
