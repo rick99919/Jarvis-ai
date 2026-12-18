@@ -3,13 +3,21 @@
   "balance": 144.0,
   "evolution": 88,
   "learning": 89.2,
-  "state": "Trabalhando",
+  "state": "Pesquisando",
   "goal": 197.0,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Reel R$197 em pedidos ativos, sem DM fria ampla",
+  "fazendo_agora": "Pesquisando na internet agora: recorrência e assinatura local · indicação e boca a boca · atendimento rápido converte. Foco: Reel R$197 em pedidos ativos, sem DM fria ampla",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "18/12 01:51",
+  "ultima_atividade_em": "18/12 02:00",
   "atividades_recentes": [
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "18/12 02:00"
+    },
+    {
+      "texto": "Ciclo das 02:00 deduplicado sem gastar nova criação",
+      "horario": "18/12 02:00"
+    },
     {
       "texto": "Motor de vendas prospectou clientes na web",
       "horario": "18/12 01:51"
@@ -41,18 +49,10 @@
     {
       "texto": "Fila das próximas 4 propostas em pedidos ativos do Reel R$197",
       "horario": "18/12 01:00"
-    },
-    {
-      "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "18/12 00:51"
-    },
-    {
-      "texto": "Pesquisei plataformas e preparei resumo repassável ao sócio",
-      "horario": "18/12 00:50"
     }
   ],
   "leads": 113,
   "propostas_enviadas": 109,
   "propostas_liberadas": 3,
-  "updatedAt": "2026-12-18T01:52:58.051-03:00"
+  "updatedAt": "2026-12-18T02:02:50.534-03:00"
 }
