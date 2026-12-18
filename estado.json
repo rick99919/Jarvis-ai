@@ -8,11 +8,19 @@
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Reel R$197 em pedidos ativos, sem DM fria ampla",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "18/12 11:20",
+  "ultima_atividade_em": "18/12 11:40",
   "atividades_recentes": [
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "18/12 11:20"
+      "horario": "18/12 11:40"
+    },
+    {
+      "texto": "Ciclo das 11:40 deduplicado sem gastar nova criação",
+      "horario": "18/12 11:40"
+    },
+    {
+      "texto": "Ciclo das 11:30 deduplicado sem gastar nova criação",
+      "horario": "18/12 11:30"
     },
     {
       "texto": "Ciclo das 11:20 deduplicado sem gastar nova criação",
@@ -41,18 +49,10 @@
     {
       "texto": "Ciclo das 10:40 deduplicado sem gastar nova criação",
       "horario": "18/12 10:40"
-    },
-    {
-      "texto": "Ciclo das 10:30 deduplicado sem gastar nova criação",
-      "horario": "18/12 10:30"
-    },
-    {
-      "texto": "Ciclo das 10:20 deduplicado sem gastar nova criação",
-      "horario": "18/12 10:20"
     }
   ],
   "leads": 113,
   "propostas_enviadas": 109,
   "propostas_liberadas": 3,
-  "updatedAt": "2026-12-18T11:22:46.700-03:00"
+  "updatedAt": "2026-12-18T11:42:03.056-03:00"
 }
