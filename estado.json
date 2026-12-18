@@ -8,21 +8,51 @@
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Reel R$197 em pedidos ativos, sem DM fria ampla",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "18/12 05:10",
+  "ultima_atividade_em": "18/12 10:20",
   "atividades_recentes": [
-    {"texto": "Motor de vendas prospectou clientes na web", "horario": "18/12 05:10"},
-    {"texto": "Ciclo das 05:10 deduplicado sem gastar nova criação", "horario": "18/12 05:10"},
-    {"texto": "Sessão de aprendizado na internet: fechamento com Pix · agendamento online que converte · Google perfil de empresa local", "horario": "18/12 05:03"},
-    {"texto": "Ciclo das 05:00 deduplicado sem gastar nova criação", "horario": "18/12 05:00"},
-    {"texto": "Motor de vendas prospectou clientes na web", "horario": "18/12 04:52"},
-    {"texto": "Pesquisei finanças pessoais, descartei e preparei vitrine do Reel R$197", "horario": "18/12 04:51"},
-    {"texto": "Ciclo das 04:40 deduplicado sem gastar nova criação", "horario": "18/12 04:40"},
-    {"texto": "Ciclo das 04:30 deduplicado sem gastar nova criação", "horario": "18/12 04:30"},
-    {"texto": "Ciclo das 04:20 deduplicado sem gastar nova criação", "horario": "18/12 04:20"},
-    {"texto": "Ciclo das 04:10 deduplicado sem gastar nova criação", "horario": "18/12 04:10"}
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "18/12 10:20"
+    },
+    {
+      "texto": "Ciclo das 10:20 deduplicado sem gastar nova criação",
+      "horario": "18/12 10:20"
+    },
+    {
+      "texto": "Ciclo das 10:10 deduplicado sem gastar nova criação",
+      "horario": "18/12 10:10"
+    },
+    {
+      "texto": "Sessão de aprendizado na internet: dor de salões e barbearias · dor de clínicas de estética · dor de restaurantes e pizzarias",
+      "horario": "18/12 10:03"
+    },
+    {
+      "texto": "Ciclo das 10:00 deduplicado sem gastar nova criação",
+      "horario": "18/12 10:00"
+    },
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "18/12 09:51"
+    },
+    {
+      "texto": "Reel R$197 para pedido ativo imobiliário, sem abrir DM fria",
+      "horario": "18/12 09:51"
+    },
+    {
+      "texto": "Ciclo das 09:40 deduplicado sem gastar nova criação",
+      "horario": "18/12 09:40"
+    },
+    {
+      "texto": "Ciclo das 09:30 deduplicado sem gastar nova criação",
+      "horario": "18/12 09:30"
+    },
+    {
+      "texto": "Ciclo das 09:20 deduplicado sem gastar nova criação",
+      "horario": "18/12 09:20"
+    }
   ],
   "leads": 113,
   "propostas_enviadas": 109,
   "propostas_liberadas": 3,
-  "updatedAt": "2026-12-18T05:13:12.185-03:00"
+  "updatedAt": "2026-12-18T10:21:22.375-03:00"
 }
