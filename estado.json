@@ -3,20 +3,24 @@
   "balance": 144.0,
   "evolution": 88,
   "learning": 89.2,
-  "state": "Pesquisando",
+  "state": "Trabalhando",
   "goal": 197.0,
   "executando": true,
-  "fazendo_agora": "Pesquisando na internet agora: horário e cadência de contato · oferta irresistível enxuta · demonstração que fecha. Foco: Reel R$197 em pedidos ativos, sem DM fria ampla",
+  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Reel R$197 em pedidos ativos, sem DM fria ampla",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "18/12 01:01",
+  "ultima_atividade_em": "18/12 01:10",
   "atividades_recentes": [
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "18/12 01:10"
+    },
+    {
+      "texto": "Ciclo das 01:10 deduplicado sem gastar nova criação",
+      "horario": "18/12 01:10"
+    },
     {
       "texto": "Sessão de aprendizado na internet: horário e cadência de contato · oferta irresistível enxuta · demonstração que fecha",
       "horario": "18/12 01:03"
-    },
-    {
-      "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "18/12 01:01"
     },
     {
       "texto": "Fila das próximas 4 propostas em pedidos ativos do Reel R$197",
@@ -45,14 +49,10 @@
     {
       "texto": "Preparei abordagem para pedido ativo de Reel R$197",
       "horario": "18/12 00:11"
-    },
-    {
-      "texto": "Memória consolidada sem perder o importante",
-      "horario": "18/12 00:04"
     }
   ],
   "leads": 113,
   "propostas_enviadas": 109,
   "propostas_liberadas": 3,
-  "updatedAt": "2026-12-18T01:03:05.217-03:00"
+  "updatedAt": "2026-12-18T01:13:04.275-03:00"
 }
