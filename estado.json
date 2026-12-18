@@ -8,11 +8,15 @@
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Reel R$197 em pedidos ativos, sem DM fria ampla",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "18/12 00:31",
+  "ultima_atividade_em": "18/12 00:41",
   "atividades_recentes": [
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "18/12 00:31"
+      "horario": "18/12 00:41"
+    },
+    {
+      "texto": "Qualificação em 3 perguntas antes da proposta do Reel R$197",
+      "horario": "18/12 00:40"
     },
     {
       "texto": "Negociação do Reel R$197: objeções e fechamento pós-SIM",
@@ -45,14 +49,10 @@
     {
       "texto": "Executou dentro do app",
       "horario": "18/12 00:03"
-    },
-    {
-      "texto": "Decisão do dia: foco em Reel R$197 em pedidos ativos, sem DM fria ampla",
-      "horario": "18/12 00:03"
     }
   ],
   "leads": 113,
   "propostas_enviadas": 109,
   "propostas_liberadas": 3,
-  "updatedAt": "2026-12-18T00:32:56.196-03:00"
+  "updatedAt": "2026-12-18T00:42:52.649-03:00"
 }
