@@ -3,16 +3,24 @@
   "balance": 144.0,
   "evolution": 88,
   "learning": 89.2,
-  "state": "Pesquisando",
+  "state": "Trabalhando",
   "goal": 197.0,
   "executando": true,
-  "fazendo_agora": "Pesquisando na internet agora: reativação de cliente sumido · venda consultiva descoberta · negociação sem baixar preço. Foco: Reel R$197 em pedidos ativos, sem DM fria ampla",
+  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Reel R$197 em pedidos ativos, sem DM fria ampla",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "18/12 18:01",
+  "ultima_atividade_em": "18/12 18:10",
   "atividades_recentes": [
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "18/12 18:01"
+      "horario": "18/12 18:10"
+    },
+    {
+      "texto": "Ciclo das 18:10 deduplicado sem gastar nova criação",
+      "horario": "18/12 18:10"
+    },
+    {
+      "texto": "Sessão de aprendizado na internet: reativação de cliente sumido · venda consultiva descoberta · negociação sem baixar preço",
+      "horario": "18/12 18:03"
     },
     {
       "texto": "Triagem quente do Reel: prévia do corte antes do Pix",
@@ -41,18 +49,10 @@
     {
       "texto": "Retomada quente de Natal do Reel R$197, sem DM fria",
       "horario": "18/12 17:11"
-    },
-    {
-      "texto": "Proposta enviada de verdade para Perticarrari Reabilitação Animal",
-      "horario": "18/12 17:08"
-    },
-    {
-      "texto": "Proposta enviada de verdade para Clínica de Estética Tânia Fidalgo",
-      "horario": "18/12 17:08"
     }
   ],
   "leads": 119,
   "propostas_enviadas": 115,
   "propostas_liberadas": 3,
-  "updatedAt": "2026-12-18T18:03:03.410-03:00"
+  "updatedAt": "2026-12-18T18:12:49.652-03:00"
 }
