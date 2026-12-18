@@ -8,11 +8,23 @@
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Reel R$197 em pedidos ativos, sem DM fria ampla",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "18/12 18:10",
+  "ultima_atividade_em": "18/12 18:40",
   "atividades_recentes": [
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "18/12 18:10"
+      "horario": "18/12 18:40"
+    },
+    {
+      "texto": "Ciclo das 18:40 deduplicado sem gastar nova criação",
+      "horario": "18/12 18:40"
+    },
+    {
+      "texto": "Ciclo das 18:30 deduplicado sem gastar nova criação",
+      "horario": "18/12 18:30"
+    },
+    {
+      "texto": "Ciclo das 18:20 deduplicado sem gastar nova criação",
+      "horario": "18/12 18:20"
     },
     {
       "texto": "Ciclo das 18:10 deduplicado sem gastar nova criação",
@@ -37,22 +49,10 @@
     {
       "texto": "Encerro a prospecção fria e retomo lead quente com o Reel da vaga real",
       "horario": "18/12 17:41"
-    },
-    {
-      "texto": "Encerro a prospecção do Reel e deixo a negociação quente pronta",
-      "horario": "18/12 17:31"
-    },
-    {
-      "texto": "Follow-up quente do Reel: responder 1, 2 ou 3 e encerrar sem insistir",
-      "horario": "18/12 17:21"
-    },
-    {
-      "texto": "Retomada quente de Natal do Reel R$197, sem DM fria",
-      "horario": "18/12 17:11"
     }
   ],
   "leads": 119,
   "propostas_enviadas": 115,
   "propostas_liberadas": 3,
-  "updatedAt": "2026-12-18T18:12:49.652-03:00"
+  "updatedAt": "2026-12-18T18:42:08.720-03:00"
 }
