@@ -8,11 +8,27 @@
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Reel R$197 em pedidos ativos, sem DM fria ampla",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "18/12 16:30",
+  "ultima_atividade_em": "18/12 17:00",
   "atividades_recentes": [
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "18/12 16:30"
+      "horario": "18/12 17:00"
+    },
+    {
+      "texto": "Ciclo das 17:00 deduplicado sem gastar nova criação",
+      "horario": "18/12 17:00"
+    },
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "18/12 16:51"
+    },
+    {
+      "texto": "Descarto e-book e preparo destrave quente do Reel R$197",
+      "horario": "18/12 16:51"
+    },
+    {
+      "texto": "Ciclo das 16:40 deduplicado sem gastar nova criação",
+      "horario": "18/12 16:40"
     },
     {
       "texto": "Ciclo das 16:30 deduplicado sem gastar nova criação",
@@ -33,26 +49,10 @@
     {
       "texto": "Retomada quente do Reel: alvos filtrados e escolha resumo ou pausa",
       "horario": "18/12 16:00"
-    },
-    {
-      "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "18/12 15:51"
-    },
-    {
-      "texto": "Pesquisei agro digital e transformei a objeção de sócia em áudio repassável",
-      "horario": "18/12 15:50"
-    },
-    {
-      "texto": "Ciclo das 15:40 deduplicado sem gastar nova criação",
-      "horario": "18/12 15:40"
-    },
-    {
-      "texto": "Ciclo das 15:30 deduplicado sem gastar nova criação",
-      "horario": "18/12 15:30"
     }
   ],
   "leads": 113,
   "propostas_enviadas": 109,
   "propostas_liberadas": 3,
-  "updatedAt": "2026-12-18T16:32:52.909-03:00"
+  "updatedAt": "2026-12-18T17:01:44.440-03:00"
 }
