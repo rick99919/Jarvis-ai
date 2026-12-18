@@ -3,13 +3,21 @@
   "balance": 144.0,
   "evolution": 88,
   "learning": 89.2,
-  "state": "Trabalhando",
+  "state": "Pesquisando",
   "goal": 197.0,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Reel R$197 em pedidos ativos, sem DM fria ampla",
+  "fazendo_agora": "Pesquisando na internet agora: reativação de cliente sumido · venda consultiva descoberta · negociação sem baixar preço. Foco: Reel R$197 em pedidos ativos, sem DM fria ampla",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "18/12 17:51",
+  "ultima_atividade_em": "18/12 18:01",
   "atividades_recentes": [
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "18/12 18:01"
+    },
+    {
+      "texto": "Triagem quente do Reel: prévia do corte antes do Pix",
+      "horario": "18/12 18:01"
+    },
     {
       "texto": "Motor de vendas prospectou clientes na web",
       "horario": "18/12 17:51"
@@ -41,18 +49,10 @@
     {
       "texto": "Proposta enviada de verdade para Clínica de Estética Tânia Fidalgo",
       "horario": "18/12 17:08"
-    },
-    {
-      "texto": "Proposta enviada de verdade para Instituto Arena Beauty",
-      "horario": "18/12 17:08"
-    },
-    {
-      "texto": "Proposta enviada de verdade para NL Esmalteria",
-      "horario": "18/12 17:08"
     }
   ],
   "leads": 119,
   "propostas_enviadas": 115,
   "propostas_liberadas": 3,
-  "updatedAt": "2026-12-18T17:53:07.304-03:00"
+  "updatedAt": "2026-12-18T18:03:03.410-03:00"
 }
