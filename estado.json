@@ -8,11 +8,15 @@
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Reel R$197 em pedidos ativos, sem DM fria ampla",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "18/12 18:40",
+  "ultima_atividade_em": "18/12 18:53",
   "atividades_recentes": [
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "18/12 18:40"
+      "horario": "18/12 18:53"
+    },
+    {
+      "texto": "Descarto print on demand agora e diagnostico a objeção da sócia no Reel quente",
+      "horario": "18/12 18:52"
     },
     {
       "texto": "Ciclo das 18:40 deduplicado sem gastar nova criação",
@@ -45,14 +49,10 @@
     {
       "texto": "Produto digital não vira frente; encerro DM fria do Reel e retomo lead quente",
       "horario": "18/12 17:51"
-    },
-    {
-      "texto": "Encerro a prospecção fria e retomo lead quente com o Reel da vaga real",
-      "horario": "18/12 17:41"
     }
   ],
   "leads": 119,
   "propostas_enviadas": 115,
   "propostas_liberadas": 3,
-  "updatedAt": "2026-12-18T18:42:08.720-03:00"
+  "updatedAt": "2026-12-18T18:53:23.582-03:00"
 }
