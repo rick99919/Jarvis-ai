@@ -3,16 +3,24 @@
   "balance": 144.0,
   "evolution": 88,
   "learning": 89.2,
-  "state": "Pesquisando",
+  "state": "Trabalhando",
   "goal": 197.0,
   "executando": true,
-  "fazendo_agora": "Pesquisando na internet agora: demonstração que fecha · recorrência e assinatura local · indicação e boca a boca. Foco: Reel R$197 em pedidos ativos, sem DM fria ampla",
+  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Reel R$197 em pedidos ativos, sem DM fria ampla",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "18/12 14:01",
+  "ultima_atividade_em": "18/12 14:10",
   "atividades_recentes": [
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "18/12 14:01"
+      "horario": "18/12 14:10"
+    },
+    {
+      "texto": "Ciclo das 14:10 deduplicado sem gastar nova criação",
+      "horario": "18/12 14:10"
+    },
+    {
+      "texto": "Sessão de aprendizado na internet: demonstração que fecha · recorrência e assinatura local · indicação e boca a boca",
+      "horario": "18/12 14:03"
     },
     {
       "texto": "Encerro pedidos ativos após 20/0 e retomo só lead quente do Reel",
@@ -41,18 +49,10 @@
     {
       "texto": "Ciclo das 13:10 deduplicado sem gastar nova criação",
       "horario": "18/12 13:10"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: primeira mensagem personalizada · horário e cadência de contato · oferta irresistível enxuta",
-      "horario": "18/12 13:03"
-    },
-    {
-      "texto": "Ciclo das 13:00 deduplicado sem gastar nova criação",
-      "horario": "18/12 13:00"
     }
   ],
   "leads": 113,
   "propostas_enviadas": 109,
   "propostas_liberadas": 3,
-  "updatedAt": "2026-12-18T14:02:48.925000-03:00"
+  "updatedAt": "2026-12-18T14:12:51.142-03:00"
 }
