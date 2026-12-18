@@ -3,13 +3,21 @@
   "balance": 144.0,
   "evolution": 88,
   "learning": 89.2,
-  "state": "Trabalhando",
+  "state": "Pesquisando",
   "goal": 197.0,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Reel R$197 em pedidos ativos, sem DM fria ampla",
+  "fazendo_agora": "Pesquisando na internet agora: fechamento com Pix · agendamento online que converte · Google perfil de empresa local. Foco: Reel R$197 em pedidos ativos, sem DM fria ampla",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "18/12 04:52",
+  "ultima_atividade_em": "18/12 05:00",
   "atividades_recentes": [
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "18/12 05:00"
+    },
+    {
+      "texto": "Ciclo das 05:00 deduplicado sem gastar nova criação",
+      "horario": "18/12 05:00"
+    },
     {
       "texto": "Motor de vendas prospectou clientes na web",
       "horario": "18/12 04:52"
@@ -41,18 +49,10 @@
     {
       "texto": "Ciclo das 04:00 deduplicado sem gastar nova criação",
       "horario": "18/12 04:00"
-    },
-    {
-      "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "18/12 03:51"
-    },
-    {
-      "texto": "Automação não abre frente nova; preparo a 10ª proposta do Reel R$197",
-      "horario": "18/12 03:51"
     }
   ],
   "leads": 113,
   "propostas_enviadas": 109,
   "propostas_liberadas": 3,
-  "updatedAt": "2026-12-18T04:52:59.090-03:00"
+  "updatedAt": "2026-12-18T05:03:02.679-03:00"
 }
