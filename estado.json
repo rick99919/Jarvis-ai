@@ -3,16 +3,32 @@
   "balance": 144.0,
   "evolution": 88,
   "learning": 89.2,
-  "state": "Pesquisando",
+  "state": "Trabalhando",
   "goal": 197.0,
   "executando": true,
-  "fazendo_agora": "Pesquisando na internet agora: atendimento rápido converte · erros de prospecção · storytelling de venda curta. Foco: Reel R$197 em pedidos ativos, sem DM fria ampla",
+  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Reel R$197 em pedidos ativos, sem DM fria ampla",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "18/12 15:00",
+  "ultima_atividade_em": "18/12 15:30",
   "atividades_recentes": [
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "18/12 15:00"
+      "horario": "18/12 15:30"
+    },
+    {
+      "texto": "Ciclo das 15:30 deduplicado sem gastar nova criação",
+      "horario": "18/12 15:30"
+    },
+    {
+      "texto": "Ciclo das 15:20 deduplicado sem gastar nova criação",
+      "horario": "18/12 15:20"
+    },
+    {
+      "texto": "Ciclo das 15:10 deduplicado sem gastar nova criação",
+      "horario": "18/12 15:10"
+    },
+    {
+      "texto": "Sessão de aprendizado na internet: atendimento rápido converte · erros de prospecção · storytelling de venda curta",
+      "horario": "18/12 15:03"
     },
     {
       "texto": "Ciclo das 15:00 deduplicado sem gastar nova criação",
@@ -33,26 +49,10 @@
     {
       "texto": "Ciclo das 14:30 deduplicado sem gastar nova criação",
       "horario": "18/12 14:30"
-    },
-    {
-      "texto": "Ciclo das 14:20 deduplicado sem gastar nova criação",
-      "horario": "18/12 14:20"
-    },
-    {
-      "texto": "Ciclo das 14:10 deduplicado sem gastar nova criação",
-      "horario": "18/12 14:10"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: demonstração que fecha · recorrência e assinatura local · indicação e boca a boca",
-      "horario": "18/12 14:03"
-    },
-    {
-      "texto": "Encerro pedidos ativos após 20/0 e retomo só lead quente do Reel",
-      "horario": "18/12 14:01"
     }
   ],
   "leads": 113,
   "propostas_enviadas": 109,
   "propostas_liberadas": 3,
-  "updatedAt": "2026-12-18T15:02:56.452-03:00"
+  "updatedAt": "2026-12-18T15:40:01.865-03:00"
 }
