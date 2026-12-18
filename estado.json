@@ -6,17 +6,21 @@
   "state": "Trabalhando",
   "goal": 197.0,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Sessão de aprendizado na internet: dor de salões e barbearias · dor de clínicas de estética · dor de restaurantes e pizzarias. Foco: Reel R$197 em pedidos ativos, sem DM fria ampla",
-  "ultima_atividade": "Sessão de aprendizado na internet: dor de salões e barbearias · dor de clínicas de estética · dor de restaurantes e pizzarias",
-  "ultima_atividade_em": "18/12 16:02",
+  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Reel R$197 em pedidos ativos, sem DM fria ampla",
+  "ultima_atividade": "Motor de vendas prospectou clientes na web",
+  "ultima_atividade_em": "18/12 16:10",
   "atividades_recentes": [
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "18/12 16:10"
+    },
+    {
+      "texto": "Ciclo das 16:10 deduplicado sem gastar nova criação",
+      "horario": "18/12 16:10"
+    },
     {
       "texto": "Sessão de aprendizado na internet: dor de salões e barbearias · dor de clínicas de estética · dor de restaurantes e pizzarias",
       "horario": "18/12 16:02"
-    },
-    {
-      "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "18/12 16:01"
     },
     {
       "texto": "Retomada quente do Reel: alvos filtrados e escolha resumo ou pausa",
@@ -45,14 +49,10 @@
     {
       "texto": "Ciclo das 15:10 deduplicado sem gastar nova criação",
       "horario": "18/12 15:10"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: atendimento rápido converte · erros de prospecção · storytelling de venda curta",
-      "horario": "18/12 15:03"
     }
   ],
   "leads": 113,
   "propostas_enviadas": 109,
   "propostas_liberadas": 3,
-  "updatedAt": "2026-12-18T16:03:16.437-03:00"
+  "updatedAt": "2026-12-18T16:12:53.926-03:00"
 }
