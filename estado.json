@@ -6,17 +6,17 @@
   "state": "Trabalhando",
   "goal": 197.0,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Ciclo das 13:40 deduplicado sem gastar nova criação. Foco: Reel R$197 em pedidos ativos, sem DM fria ampla",
-  "ultima_atividade": "Ciclo das 13:40 deduplicado sem gastar nova criação",
+  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Reel R$197 em pedidos ativos, sem DM fria ampla",
+  "ultima_atividade": "Motor de vendas prospectou clientes na web",
   "ultima_atividade_em": "18/12 13:40",
   "atividades_recentes": [
     {
-      "texto": "Ciclo das 13:40 deduplicado sem gastar nova criação",
+      "texto": "Motor de vendas prospectou clientes na web",
       "horario": "18/12 13:40"
     },
     {
-      "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "18/12 13:30"
+      "texto": "Ciclo das 13:40 deduplicado sem gastar nova criação",
+      "horario": "18/12 13:40"
     },
     {
       "texto": "Ciclo das 13:30 deduplicado sem gastar nova criação",
@@ -54,5 +54,5 @@
   "leads": 113,
   "propostas_enviadas": 109,
   "propostas_liberadas": 3,
-  "updatedAt": "2026-12-18T13:40:31.023-03:00"
+  "updatedAt": "2026-12-18T13:42:46.312-03:00"
 }
