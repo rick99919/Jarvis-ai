@@ -8,11 +8,15 @@
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Reel R$197 em pedidos ativos, sem DM fria ampla",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "18/12 17:32",
+  "ultima_atividade_em": "18/12 17:41",
   "atividades_recentes": [
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "18/12 17:32"
+      "horario": "18/12 17:41"
+    },
+    {
+      "texto": "Encerro a prospecção fria e retomo lead quente com o Reel da vaga real",
+      "horario": "18/12 17:41"
     },
     {
       "texto": "Encerro a prospecção do Reel e deixo a negociação quente pronta",
@@ -45,14 +49,10 @@
     {
       "texto": "Proposta enviada de verdade para Salão de Beleza Camila Imhoff Exclusive",
       "horario": "18/12 17:08"
-    },
-    {
-      "texto": "Proposta enviada de verdade para Elegance Beauty Salon",
-      "horario": "18/12 17:08"
     }
   ],
   "leads": 119,
   "propostas_enviadas": 115,
   "propostas_liberadas": 3,
-  "updatedAt": "2026-12-18T17:33:17.744-03:00"
+  "updatedAt": "2026-12-18T17:43:06.390-03:00"
 }
