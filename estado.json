@@ -3,16 +3,32 @@
   "balance": 144.0,
   "evolution": 88,
   "learning": 89.2,
-  "state": "Pesquisando",
+  "state": "Trabalhando",
   "goal": 197.0,
   "executando": true,
-  "fazendo_agora": "Pesquisando na internet agora: prova social que vende · precificação de serviço local · copy curta que vende. Foco: Reel R$197 em pedidos ativos, sem DM fria ampla",
+  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Reel R$197 em pedidos ativos, sem DM fria ampla",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "18/12 19:00",
+  "ultima_atividade_em": "18/12 19:30",
   "atividades_recentes": [
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "18/12 19:00"
+      "horario": "18/12 19:30"
+    },
+    {
+      "texto": "Ciclo das 19:30 deduplicado sem gastar nova criação",
+      "horario": "18/12 19:30"
+    },
+    {
+      "texto": "Ciclo das 19:20 deduplicado sem gastar nova criação",
+      "horario": "18/12 19:20"
+    },
+    {
+      "texto": "Ciclo das 19:10 deduplicado sem gastar nova criação",
+      "horario": "18/12 19:10"
+    },
+    {
+      "texto": "Sessão de aprendizado na internet: prova social que vende · precificação de serviço local · copy curta que vende",
+      "horario": "18/12 19:03"
     },
     {
       "texto": "Ciclo das 19:00 deduplicado sem gastar nova criação",
@@ -33,26 +49,10 @@
     {
       "texto": "Ciclo das 18:30 deduplicado sem gastar nova criação",
       "horario": "18/12 18:30"
-    },
-    {
-      "texto": "Ciclo das 18:20 deduplicado sem gastar nova criação",
-      "horario": "18/12 18:20"
-    },
-    {
-      "texto": "Ciclo das 18:10 deduplicado sem gastar nova criação",
-      "horario": "18/12 18:10"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: reativação de cliente sumido · venda consultiva descoberta · negociação sem baixar preço",
-      "horario": "18/12 18:03"
-    },
-    {
-      "texto": "Triagem quente do Reel: prévia do corte antes do Pix",
-      "horario": "18/12 18:01"
     }
   ],
   "leads": 119,
   "propostas_enviadas": 115,
   "propostas_liberadas": 3,
-  "updatedAt": "2026-12-18T19:03:23.899-03:00"
+  "updatedAt": "2026-12-18T19:33:05.193-03:00"
 }
