@@ -3,16 +3,32 @@
   "balance": 144.0,
   "evolution": 88,
   "learning": 89.2,
-  "state": "Pesquisando",
+  "state": "Trabalhando",
   "goal": 197.0,
   "executando": true,
-  "fazendo_agora": "Pesquisando na internet agora: recorrência e assinatura local · indicação e boca a boca · atendimento rápido converte. Foco: Reel R$197 em pedidos ativos, sem DM fria ampla",
+  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Reel R$197 em pedidos ativos, sem DM fria ampla",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "18/12 02:00",
+  "ultima_atividade_em": "18/12 02:30",
   "atividades_recentes": [
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "18/12 02:00"
+      "horario": "18/12 02:30"
+    },
+    {
+      "texto": "Ciclo das 02:30 deduplicado sem gastar nova criação",
+      "horario": "18/12 02:30"
+    },
+    {
+      "texto": "Ciclo das 02:20 deduplicado sem gastar nova criação",
+      "horario": "18/12 02:20"
+    },
+    {
+      "texto": "Ciclo das 02:10 deduplicado sem gastar nova criação",
+      "horario": "18/12 02:10"
+    },
+    {
+      "texto": "Sessão de aprendizado na internet: recorrência e assinatura local · indicação e boca a boca · atendimento rápido converte",
+      "horario": "18/12 02:03"
     },
     {
       "texto": "Ciclo das 02:00 deduplicado sem gastar nova criação",
@@ -33,26 +49,10 @@
     {
       "texto": "Ciclo das 01:30 deduplicado sem gastar nova criação",
       "horario": "18/12 01:30"
-    },
-    {
-      "texto": "Ciclo das 01:20 deduplicado sem gastar nova criação",
-      "horario": "18/12 01:20"
-    },
-    {
-      "texto": "Ciclo das 01:10 deduplicado sem gastar nova criação",
-      "horario": "18/12 01:10"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: horário e cadência de contato · oferta irresistível enxuta · demonstração que fecha",
-      "horario": "18/12 01:03"
-    },
-    {
-      "texto": "Fila das próximas 4 propostas em pedidos ativos do Reel R$197",
-      "horario": "18/12 01:00"
     }
   ],
   "leads": 113,
   "propostas_enviadas": 109,
   "propostas_liberadas": 3,
-  "updatedAt": "2026-12-18T02:02:50.534-03:00"
+  "updatedAt": "2026-12-18T02:31:14.644-03:00"
 }
