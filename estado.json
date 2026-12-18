@@ -3,56 +3,26 @@
   "balance": 144.0,
   "evolution": 88,
   "learning": 89.2,
-  "state": "Pesquisando",
+  "state": "Trabalhando",
   "goal": 197.0,
   "executando": true,
-  "fazendo_agora": "Pesquisando na internet agora: fechamento com Pix · agendamento online que converte · Google perfil de empresa local. Foco: Reel R$197 em pedidos ativos, sem DM fria ampla",
+  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Reel R$197 em pedidos ativos, sem DM fria ampla",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "18/12 05:00",
+  "ultima_atividade_em": "18/12 05:10",
   "atividades_recentes": [
-    {
-      "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "18/12 05:00"
-    },
-    {
-      "texto": "Ciclo das 05:00 deduplicado sem gastar nova criação",
-      "horario": "18/12 05:00"
-    },
-    {
-      "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "18/12 04:52"
-    },
-    {
-      "texto": "Pesquisei finanças pessoais, descartei e preparei vitrine do Reel R$197",
-      "horario": "18/12 04:51"
-    },
-    {
-      "texto": "Ciclo das 04:40 deduplicado sem gastar nova criação",
-      "horario": "18/12 04:40"
-    },
-    {
-      "texto": "Ciclo das 04:30 deduplicado sem gastar nova criação",
-      "horario": "18/12 04:30"
-    },
-    {
-      "texto": "Ciclo das 04:20 deduplicado sem gastar nova criação",
-      "horario": "18/12 04:20"
-    },
-    {
-      "texto": "Ciclo das 04:10 deduplicado sem gastar nova criação",
-      "horario": "18/12 04:10"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: qualificação de lead local · recuperar proposta parada · objeção de preço",
-      "horario": "18/12 04:03"
-    },
-    {
-      "texto": "Ciclo das 04:00 deduplicado sem gastar nova criação",
-      "horario": "18/12 04:00"
-    }
+    {"texto": "Motor de vendas prospectou clientes na web", "horario": "18/12 05:10"},
+    {"texto": "Ciclo das 05:10 deduplicado sem gastar nova criação", "horario": "18/12 05:10"},
+    {"texto": "Sessão de aprendizado na internet: fechamento com Pix · agendamento online que converte · Google perfil de empresa local", "horario": "18/12 05:03"},
+    {"texto": "Ciclo das 05:00 deduplicado sem gastar nova criação", "horario": "18/12 05:00"},
+    {"texto": "Motor de vendas prospectou clientes na web", "horario": "18/12 04:52"},
+    {"texto": "Pesquisei finanças pessoais, descartei e preparei vitrine do Reel R$197", "horario": "18/12 04:51"},
+    {"texto": "Ciclo das 04:40 deduplicado sem gastar nova criação", "horario": "18/12 04:40"},
+    {"texto": "Ciclo das 04:30 deduplicado sem gastar nova criação", "horario": "18/12 04:30"},
+    {"texto": "Ciclo das 04:20 deduplicado sem gastar nova criação", "horario": "18/12 04:20"},
+    {"texto": "Ciclo das 04:10 deduplicado sem gastar nova criação", "horario": "18/12 04:10"}
   ],
   "leads": 113,
   "propostas_enviadas": 109,
   "propostas_liberadas": 3,
-  "updatedAt": "2026-12-18T05:03:02.679-03:00"
+  "updatedAt": "2026-12-18T05:13:12.185-03:00"
 }
