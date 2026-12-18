@@ -8,11 +8,15 @@
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Reel R$197 em pedidos ativos, sem DM fria ampla",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "18/12 17:11",
+  "ultima_atividade_em": "18/12 17:21",
   "atividades_recentes": [
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "18/12 17:11"
+      "horario": "18/12 17:21"
+    },
+    {
+      "texto": "Follow-up quente do Reel: responder 1, 2 ou 3 e encerrar sem insistir",
+      "horario": "18/12 17:21"
     },
     {
       "texto": "Retomada quente de Natal do Reel R$197, sem DM fria",
@@ -45,14 +49,10 @@
     {
       "texto": "Sessão de aprendizado na internet: agendamento online que converte · Google perfil de empresa local · Instagram para negócio local",
       "horario": "18/12 17:03"
-    },
-    {
-      "texto": "Ciclo das 17:00 deduplicado sem gastar nova criação",
-      "horario": "18/12 17:00"
     }
   ],
   "leads": 119,
   "propostas_enviadas": 115,
   "propostas_liberadas": 3,
-  "updatedAt": "2026-12-18T17:12:55.897-03:00"
+  "updatedAt": "2026-12-18T17:23:22.890-03:00"
 }
