@@ -3,16 +3,24 @@
   "balance": 144.0,
   "evolution": 87,
   "learning": 89.2,
-  "state": "Pesquisando",
+  "state": "Trabalhando",
   "goal": 197.0,
   "executando": true,
-  "fazendo_agora": "Pesquisando na internet agora: abordagem que gera resposta no WhatsApp · abordagem no Instagram DM · negociação sem baixar preço. Foco: Edição de vídeo curto freelancer",
+  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Edição de vídeo curto freelancer",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "17/12 21:00",
+  "ultima_atividade_em": "17/12 21:10",
   "atividades_recentes": [
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "17/12 21:00"
+      "horario": "17/12 21:10"
+    },
+    {
+      "texto": "Ciclo das 21:10 deduplicado sem gastar nova criação",
+      "horario": "17/12 21:10"
+    },
+    {
+      "texto": "Sessão de aprendizado na internet: abordagem que gera resposta no WhatsApp · abordagem no Instagram DM · negociação sem baixar preço",
+      "horario": "17/12 21:03"
     },
     {
       "texto": "Ciclo das 21:00 deduplicado sem gastar nova criação",
@@ -41,18 +49,10 @@
     {
       "texto": "Ciclo das 20:10 deduplicado sem gastar nova criação",
       "horario": "17/12 20:10"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: Instagram para negócio local · reativação de cliente sumido · venda consultiva descoberta",
-      "horario": "17/12 20:03"
-    },
-    {
-      "texto": "Defini os 9 alvos qualificados para fechar o teste do Reel em salões",
-      "horario": "17/12 20:01"
     }
   ],
   "leads": 113,
   "propostas_enviadas": 109,
   "propostas_liberadas": 3,
-  "updatedAt": "2026-12-17T21:02:59.553-03:00"
+  "updatedAt": "2026-12-17T21:13:52.758-03:00"
 }
