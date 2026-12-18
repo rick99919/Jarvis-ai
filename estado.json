@@ -3,13 +3,25 @@
   "balance": 144.0,
   "evolution": 88,
   "learning": 89.2,
-  "state": "Trabalhando",
+  "state": "Pesquisando",
   "goal": 197.0,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Reel R$197 em pedidos ativos, sem DM fria ampla",
+  "fazendo_agora": "Pesquisando na internet agora: horário e cadência de contato · oferta irresistível enxuta · demonstração que fecha. Foco: Reel R$197 em pedidos ativos, sem DM fria ampla",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "18/12 00:51",
+  "ultima_atividade_em": "18/12 01:01",
   "atividades_recentes": [
+    {
+      "texto": "Sessão de aprendizado na internet: horário e cadência de contato · oferta irresistível enxuta · demonstração que fecha",
+      "horario": "18/12 01:03"
+    },
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "18/12 01:01"
+    },
+    {
+      "texto": "Fila das próximas 4 propostas em pedidos ativos do Reel R$197",
+      "horario": "18/12 01:00"
+    },
     {
       "texto": "Motor de vendas prospectou clientes na web",
       "horario": "18/12 00:51"
@@ -37,22 +49,10 @@
     {
       "texto": "Memória consolidada sem perder o importante",
       "horario": "18/12 00:04"
-    },
-    {
-      "texto": "Próxima ação programada",
-      "horario": "18/12 00:03"
-    },
-    {
-      "texto": "Ele se atualizou sozinho: agora é v3.0",
-      "horario": "18/12 00:03"
-    },
-    {
-      "texto": "Aprendizado do dia: o que testei e o que muda",
-      "horario": "18/12 00:03"
     }
   ],
   "leads": 113,
   "propostas_enviadas": 109,
   "propostas_liberadas": 3,
-  "updatedAt": "2026-12-18T00:52:58.224-03:00"
+  "updatedAt": "2026-12-18T01:03:05.217-03:00"
 }
