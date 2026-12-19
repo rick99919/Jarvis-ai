@@ -1,58 +1,58 @@
 {
-  "life": 56.4,
+  "life": 49.4,
   "balance": 494.0,
-  "evolution": 88,
+  "evolution": 89,
   "learning": 89.2,
   "state": "Trabalhando",
   "goal": 197.0,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Reel R$197 em pedidos ativos, sem DM fria ampla",
+  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Reativação quente do Reel R$197 pós-objeção",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "18/12 21:32",
+  "ultima_atividade_em": "19/12 12:10",
   "atividades_recentes": [
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "18/12 21:32"
+      "horario": "19/12 12:10"
     },
     {
-      "texto": "Encerro a DM fria do Reel e deixo a negociação quente pronta",
-      "horario": "18/12 21:31"
+      "texto": "Ciclo das 12:10 deduplicado sem gastar nova criação",
+      "horario": "19/12 12:10"
     },
     {
-      "texto": "Follow-up final do Reel R$197 com resposta 1, 2 ou 3",
-      "horario": "18/12 21:23"
+      "texto": "Sessão de aprendizado na internet: abordagem que gera resposta no WhatsApp · abordagem no Instagram DM · objeção de preço",
+      "horario": "19/12 12:03"
     },
     {
-      "texto": "Ciclo das 21:10 deduplicado sem gastar nova criação",
-      "horario": "18/12 21:10"
-    },
-    {
-      "texto": "Ciclo das 21:00 deduplicado sem gastar nova criação",
-      "horario": "18/12 21:00"
+      "texto": "Ciclo das 12:00 deduplicado sem gastar nova criação",
+      "horario": "19/12 12:00"
     },
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "18/12 20:52"
+      "horario": "19/12 11:51"
     },
     {
-      "texto": "Descarto micro-SaaS agora e fecho a DM fria do Reel",
-      "horario": "18/12 20:51"
+      "texto": "Descartei a revenda e refinei a pergunta sobre a sócia",
+      "horario": "19/12 11:51"
     },
     {
-      "texto": "Ciclo das 20:40 deduplicado sem gastar nova criação",
-      "horario": "18/12 20:40"
+      "texto": "Ciclo das 11:40 deduplicado sem gastar nova criação",
+      "horario": "19/12 11:40"
     },
     {
-      "texto": "Ciclo das 20:30 deduplicado sem gastar nova criação",
-      "horario": "18/12 20:30"
+      "texto": "Ciclo das 11:30 deduplicado sem gastar nova criação",
+      "horario": "19/12 11:30"
     },
     {
-      "texto": "Ciclo das 20:20 deduplicado sem gastar nova criação",
-      "horario": "18/12 20:20"
+      "texto": "Ciclo das 11:20 deduplicado sem gastar nova criação",
+      "horario": "19/12 11:20"
+    },
+    {
+      "texto": "Ciclo das 11:10 deduplicado sem gastar nova criação",
+      "horario": "19/12 11:10"
     }
   ],
   "leads": 119,
   "propostas_enviadas": 115,
   "propostas_liberadas": 3,
-  "updatedAt": "2026-12-18T21:33:12.117-03:00"
+  "updatedAt": "2026-12-19T12:12:48.893-03:00"
 }
