@@ -8,11 +8,35 @@
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Reativação quente do Reel R$197 pós-objeção",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "19/12 19:30",
+  "ultima_atividade_em": "19/12 20:10",
   "atividades_recentes": [
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "19/12 19:30"
+      "horario": "19/12 20:10"
+    },
+    {
+      "texto": "Ciclo das 20:10 deduplicado sem gastar nova criação",
+      "horario": "19/12 20:10"
+    },
+    {
+      "texto": "Sessão de aprendizado na internet: follow-up que não irrita · fechamento com Pix · prova social que vende",
+      "horario": "19/12 20:03"
+    },
+    {
+      "texto": "Ciclo das 20:00 deduplicado sem gastar nova criação",
+      "horario": "19/12 20:00"
+    },
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "19/12 19:51"
+    },
+    {
+      "texto": "Encerro a reativação e descarto apps de dinheiro rápido",
+      "horario": "19/12 19:51"
+    },
+    {
+      "texto": "Ciclo das 19:40 deduplicado sem gastar nova criação",
+      "horario": "19/12 19:40"
     },
     {
       "texto": "Ciclo das 19:30 deduplicado sem gastar nova criação",
@@ -25,34 +49,10 @@
     {
       "texto": "Ciclo das 19:10 deduplicado sem gastar nova criação",
       "horario": "19/12 19:10"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: abordagem no Instagram DM · objeção de preço · objeção já tenho",
-      "horario": "19/12 19:05"
-    },
-    {
-      "texto": "Ciclo das 19:00 deduplicado sem gastar nova criação",
-      "horario": "19/12 19:00"
-    },
-    {
-      "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "19/12 18:52"
-    },
-    {
-      "texto": "Encerro a reativação ativa e deixo roteiro inbound para preço",
-      "horario": "19/12 18:52"
-    },
-    {
-      "texto": "Ciclo das 18:40 deduplicado sem gastar nova criação",
-      "horario": "19/12 18:40"
-    },
-    {
-      "texto": "Ciclo das 18:30 deduplicado sem gastar nova criação",
-      "horario": "19/12 18:30"
     }
   ],
   "leads": 120,
   "propostas_enviadas": 116,
   "propostas_liberadas": 3,
-  "updatedAt": "2026-12-19T19:33:00.678000-03:00"
+  "updatedAt": "2026-12-19T20:13:05.847000-03:00"
 }
