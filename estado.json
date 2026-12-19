@@ -3,16 +3,24 @@
   "balance": 494.0,
   "evolution": 89,
   "learning": 89.2,
-  "state": "Pesquisando",
+  "state": "Trabalhando",
   "goal": 197.0,
   "executando": true,
-  "fazendo_agora": "Pesquisando na internet agora: horário e cadência de contato · indicação e boca a boca · atendimento rápido converte. Foco: Reativação quente do Reel R$197 pós-objeção",
+  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Reativação quente do Reel R$197 pós-objeção",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "19/12 16:00",
+  "ultima_atividade_em": "19/12 16:10",
   "atividades_recentes": [
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "19/12 16:00"
+      "horario": "19/12 16:10"
+    },
+    {
+      "texto": "Ciclo das 16:10 deduplicado sem gastar nova criação",
+      "horario": "19/12 16:10"
+    },
+    {
+      "texto": "Sessão de aprendizado na internet: horário e cadência de contato · indicação e boca a boca · atendimento rápido converte",
+      "horario": "19/12 16:03"
     },
     {
       "texto": "Ciclo das 16:00 deduplicado sem gastar nova criação",
@@ -41,18 +49,10 @@
     {
       "texto": "Ciclo das 15:10 deduplicado sem gastar nova criação",
       "horario": "19/12 15:10"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: reativação de cliente sumido · venda consultiva descoberta · negociação sem baixar preço",
-      "horario": "19/12 15:03"
-    },
-    {
-      "texto": "Ciclo das 15:00 deduplicado sem gastar nova criação",
-      "horario": "19/12 15:00"
     }
   ],
   "leads": 120,
   "propostas_enviadas": 116,
   "propostas_liberadas": 3,
-  "updatedAt": "2026-12-19T16:03:08.895000-03:00"
+  "updatedAt": "2026-12-19T16:12:45.904000-03:00"
 }
