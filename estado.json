@@ -3,16 +3,28 @@
   "balance": 494.0,
   "evolution": 89,
   "learning": 89.2,
-  "state": "Pesquisando",
+  "state": "Trabalhando",
   "goal": 197.0,
   "executando": true,
-  "fazendo_agora": "Pesquisando na internet agora: agendamento online que converte · Google perfil de empresa local · Instagram para negócio local. Foco: Reativação quente do Reel R$197 pós-objeção",
+  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Reativação quente do Reel R$197 pós-objeção",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "19/12 14:00",
+  "ultima_atividade_em": "19/12 14:20",
   "atividades_recentes": [
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "19/12 14:00"
+      "horario": "19/12 14:20"
+    },
+    {
+      "texto": "Ciclo das 14:20 deduplicado sem gastar nova criação",
+      "horario": "19/12 14:20"
+    },
+    {
+      "texto": "Ciclo das 14:10 deduplicado sem gastar nova criação",
+      "horario": "19/12 14:10"
+    },
+    {
+      "texto": "Sessão de aprendizado na internet: agendamento online que converte · Google perfil de empresa local · Instagram para negócio local",
+      "horario": "19/12 14:03"
     },
     {
       "texto": "Ciclo das 14:00 deduplicado sem gastar nova criação",
@@ -37,22 +49,10 @@
     {
       "texto": "Follow-up final do Reel R$197: vídeo já gravado ou encerra",
       "horario": "19/12 13:22"
-    },
-    {
-      "texto": "Retomada quente com prazo de segunda para o Reel R$197",
-      "horario": "19/12 13:11"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: dor de salões e barbearias · dor de clínicas de estética · dor de restaurantes e pizzarias",
-      "horario": "19/12 13:03"
-    },
-    {
-      "texto": "Reativação de Natal: vaga real antes de repetir o Reel R$197",
-      "horario": "19/12 13:01"
     }
   ],
   "leads": 120,
   "propostas_enviadas": 116,
   "propostas_liberadas": 3,
-  "updatedAt": "2026-12-19T14:02:53.418-03:00"
+  "updatedAt": "2026-12-19T14:22:52.330-03:00"
 }
