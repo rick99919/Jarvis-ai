@@ -3,16 +3,28 @@
   "balance": 494.0,
   "evolution": 89,
   "learning": 89.2,
-  "state": "Trabalhando",
+  "state": "Pesquisando",
   "goal": 197.0,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Reativação quente do Reel R$197 pós-objeção",
+  "fazendo_agora": "Pesquisando na internet agora: agendamento online que converte · Google perfil de empresa local · Instagram para negócio local. Foco: Reativação quente do Reel R$197 pós-objeção",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "19/12 13:42",
+  "ultima_atividade_em": "19/12 14:00",
   "atividades_recentes": [
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "19/12 13:42"
+      "horario": "19/12 14:00"
+    },
+    {
+      "texto": "Ciclo das 14:00 deduplicado sem gastar nova criação",
+      "horario": "19/12 14:00"
+    },
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "19/12 13:52"
+    },
+    {
+      "texto": "Encerro follow-up ativo e preparo vitrine inbound do Reel R$197",
+      "horario": "19/12 13:51"
     },
     {
       "texto": "Encerro a reativação ativa e deixo roteiro inbound 'já tenho'",
@@ -37,22 +49,10 @@
     {
       "texto": "Reativação de Natal: vaga real antes de repetir o Reel R$197",
       "horario": "19/12 13:01"
-    },
-    {
-      "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "19/12 12:52"
-    },
-    {
-      "texto": "Pesquisei beleza e troquei a retomada: para onde ela agenda?",
-      "horario": "19/12 12:51"
-    },
-    {
-      "texto": "Proposta enviada de verdade para Ritz Cabelo e Estética",
-      "horario": "19/12 12:43"
     }
   ],
   "leads": 120,
   "propostas_enviadas": 116,
   "propostas_liberadas": 3,
-  "updatedAt": "2026-12-19T13:42:48.613-03:00"
+  "updatedAt": "2026-12-19T14:02:53.418-03:00"
 }
