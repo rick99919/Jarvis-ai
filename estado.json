@@ -8,11 +8,31 @@
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Reativação quente do Reel R$197 pós-objeção",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "19/12 18:40",
+  "ultima_atividade_em": "19/12 19:10",
   "atividades_recentes": [
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "19/12 18:40"
+      "horario": "19/12 19:10"
+    },
+    {
+      "texto": "Ciclo das 19:10 deduplicado sem gastar nova criação",
+      "horario": "19/12 19:10"
+    },
+    {
+      "texto": "Sessão de aprendizado na internet: abordagem no Instagram DM · objeção de preço · objeção já tenho",
+      "horario": "19/12 19:05"
+    },
+    {
+      "texto": "Ciclo das 19:00 deduplicado sem gastar nova criação",
+      "horario": "19/12 19:00"
+    },
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "19/12 18:52"
+    },
+    {
+      "texto": "Encerro a reativação ativa e deixo roteiro inbound para preço",
+      "horario": "19/12 18:52"
     },
     {
       "texto": "Ciclo das 18:40 deduplicado sem gastar nova criação",
@@ -29,30 +49,10 @@
     {
       "texto": "Ciclo das 18:10 deduplicado sem gastar nova criação",
       "horario": "19/12 18:10"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: qualificação de lead local · recuperar proposta parada · abordagem que gera resposta no WhatsApp",
-      "horario": "19/12 18:03"
-    },
-    {
-      "texto": "Ciclo das 18:00 deduplicado sem gastar nova criação",
-      "horario": "19/12 18:00"
-    },
-    {
-      "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "19/12 17:52"
-    },
-    {
-      "texto": "Encerro a reativação ativa e descarto abrir plataforma sem demanda",
-      "horario": "19/12 17:51"
-    },
-    {
-      "texto": "Ciclo das 17:40 deduplicado sem gastar nova criação",
-      "horario": "19/12 17:40"
     }
   ],
   "leads": 120,
   "propostas_enviadas": 116,
   "propostas_liberadas": 3,
-  "updatedAt": "2026-12-19T18:42:56.928000-03:00"
+  "updatedAt": "2026-12-19T19:13:01.302000-03:00"
 }
