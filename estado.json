@@ -1,18 +1,34 @@
 {
-  "life": 21.4,
-  "balance": 144.0,
+  "life": 56.4,
+  "balance": 494.0,
   "evolution": 88,
   "learning": 89.2,
-  "state": "Trabalhando",
+  "state": "Pesquisando",
   "goal": 197.0,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Reel R$197 em pedidos ativos, sem DM fria ampla",
+  "fazendo_agora": "Pesquisando na internet agora: recorrência e assinatura local · indicação e boca a boca · atendimento rápido converte. Foco: Reel R$197 em pedidos ativos, sem DM fria ampla",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "18/12 20:40",
+  "ultima_atividade_em": "18/12 21:10",
   "atividades_recentes": [
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "18/12 20:40"
+      "horario": "18/12 21:10"
+    },
+    {
+      "texto": "Ciclo das 21:10 deduplicado sem gastar nova criação",
+      "horario": "18/12 21:10"
+    },
+    {
+      "texto": "Ciclo das 21:00 deduplicado sem gastar nova criação",
+      "horario": "18/12 21:00"
+    },
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "18/12 20:52"
+    },
+    {
+      "texto": "Descarto micro-SaaS agora e fecho a DM fria do Reel",
+      "horario": "18/12 20:51"
     },
     {
       "texto": "Ciclo das 20:40 deduplicado sem gastar nova criação",
@@ -33,26 +49,10 @@
     {
       "texto": "Sessão de aprendizado na internet: horário e cadência de contato · oferta irresistível enxuta · demonstração que fecha",
       "horario": "18/12 20:03"
-    },
-    {
-      "texto": "Ciclo das 20:00 deduplicado sem gastar nova criação",
-      "horario": "18/12 20:00"
-    },
-    {
-      "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "18/12 19:52"
-    },
-    {
-      "texto": "Pesquisa freela não reabre plataforma; encerro Reel frio e preparo cartão da sócia",
-      "horario": "18/12 19:51"
-    },
-    {
-      "texto": "Ciclo das 19:40 deduplicado sem gastar nova criação",
-      "horario": "18/12 19:40"
     }
   ],
   "leads": 119,
   "propostas_enviadas": 115,
   "propostas_liberadas": 3,
-  "updatedAt": "2026-12-18T20:49:59.037-03:00"
+  "updatedAt": "2026-12-18T21:13:06.943-03:00"
 }
