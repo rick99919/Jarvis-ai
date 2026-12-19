@@ -8,11 +8,15 @@
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Reativação quente do Reel R$197 pós-objeção",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "19/12 15:30",
+  "ultima_atividade_em": "19/12 15:40",
   "atividades_recentes": [
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "19/12 15:30"
+      "horario": "19/12 15:40"
+    },
+    {
+      "texto": "Ciclo das 15:40 deduplicado sem gastar nova criação",
+      "horario": "19/12 15:40"
     },
     {
       "texto": "Ciclo das 15:30 deduplicado sem gastar nova criação",
@@ -45,14 +49,10 @@
     {
       "texto": "Ciclo das 14:40 deduplicado sem gastar nova criação",
       "horario": "19/12 14:40"
-    },
-    {
-      "texto": "Ciclo das 14:30 deduplicado sem gastar nova criação",
-      "horario": "19/12 14:30"
     }
   ],
   "leads": 120,
   "propostas_enviadas": 116,
   "propostas_liberadas": 3,
-  "updatedAt": "2026-12-19T15:33:22.816000-03:00"
+  "updatedAt": "2026-12-19T15:44:09.623000-03:00"
 }
