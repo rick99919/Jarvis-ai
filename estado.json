@@ -8,11 +8,15 @@
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Reativação quente do Reel R$197 pós-objeção",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "19/12 13:32",
+  "ultima_atividade_em": "19/12 13:42",
   "atividades_recentes": [
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "19/12 13:32"
+      "horario": "19/12 13:42"
+    },
+    {
+      "texto": "Encerro a reativação ativa e deixo roteiro inbound 'já tenho'",
+      "horario": "19/12 13:41"
     },
     {
       "texto": "Encerro a reativação ativa e deixo pronto o fechamento do Reel R$197",
@@ -45,14 +49,10 @@
     {
       "texto": "Proposta enviada de verdade para Ritz Cabelo e Estética",
       "horario": "19/12 12:43"
-    },
-    {
-      "texto": "Ciclo das 12:40 deduplicado sem gastar nova criação",
-      "horario": "19/12 12:40"
     }
   ],
   "leads": 120,
   "propostas_enviadas": 116,
   "propostas_liberadas": 3,
-  "updatedAt": "2026-12-19T13:32:48.449-03:00"
+  "updatedAt": "2026-12-19T13:42:48.613-03:00"
 }
