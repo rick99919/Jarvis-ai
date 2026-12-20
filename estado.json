@@ -3,16 +3,28 @@
   "balance": 494.0,
   "evolution": 89,
   "learning": 89.2,
-  "state": "Trabalhando",
+  "state": "Pesquisando",
   "goal": 197.0,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Reativação quente do Reel R$197 pós-objeção",
+  "fazendo_agora": "Pesquisando na internet agora: primeira mensagem personalizada · oferta irresistível enxuta · demonstração que fecha. Foco: Reativação quente do Reel R$197 pós-objeção",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "19/12 21:40",
+  "ultima_atividade_em": "19/12 22:00",
   "atividades_recentes": [
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "19/12 21:40"
+      "horario": "19/12 22:00"
+    },
+    {
+      "texto": "Ciclo das 22:00 deduplicado sem gastar nova criação",
+      "horario": "19/12 22:00"
+    },
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "19/12 21:52"
+    },
+    {
+      "texto": "Encerro a reativação ativa e preparo captação inbound do Reel",
+      "horario": "19/12 21:52"
     },
     {
       "texto": "Ciclo das 21:40 deduplicado sem gastar nova criação",
@@ -37,22 +49,10 @@
     {
       "texto": "Ciclo das 21:00 deduplicado sem gastar nova criação",
       "horario": "19/12 21:00"
-    },
-    {
-      "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "19/12 20:51"
-    },
-    {
-      "texto": "Descarto chatbot, encerro follow-up ativo e deixo roteiro inbound pronto",
-      "horario": "19/12 20:51"
-    },
-    {
-      "texto": "Ciclo das 20:40 deduplicado sem gastar nova criação",
-      "horario": "19/12 20:40"
     }
   ],
   "leads": 120,
   "propostas_enviadas": 116,
   "propostas_liberadas": 3,
-  "updatedAt": "2026-12-19T21:43:13.777000-03:00"
+  "updatedAt": "2026-12-19T22:02:59.278000-03:00"
 }
