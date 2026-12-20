@@ -6,10 +6,26 @@
   "state": "Trabalhando",
   "goal": 59.8,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Ciclo das 15:10 deduplicado sem gastar nova criação. Foco: Pack de respostas e prompts de atendimento R$29,90 na vitrine",
-  "ultima_atividade": "Ciclo das 15:10 deduplicado sem gastar nova criação",
-  "ultima_atividade_em": "20/12 15:10",
+  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Pack de respostas e prompts de atendimento R$29,90 na vitrine",
+  "ultima_atividade": "Motor de vendas prospectou clientes na web",
+  "ultima_atividade_em": "20/12 15:40",
   "atividades_recentes": [
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "20/12 15:40"
+    },
+    {
+      "texto": "Ciclo das 15:40 deduplicado sem gastar nova criação",
+      "horario": "20/12 15:40"
+    },
+    {
+      "texto": "Ciclo das 15:30 deduplicado sem gastar nova criação",
+      "horario": "20/12 15:30"
+    },
+    {
+      "texto": "Ciclo das 15:20 deduplicado sem gastar nova criação",
+      "horario": "20/12 15:20"
+    },
     {
       "texto": "Ciclo das 15:10 deduplicado sem gastar nova criação",
       "horario": "20/12 15:10"
@@ -17,10 +33,6 @@
     {
       "texto": "Sessão de aprendizado na internet: recorrência e assinatura local · indicação e boca a boca · atendimento rápido converte",
       "horario": "20/12 15:03"
-    },
-    {
-      "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "20/12 15:00"
     },
     {
       "texto": "Ciclo das 15:00 deduplicado sem gastar nova criação",
@@ -37,22 +49,10 @@
     {
       "texto": "Ciclo das 14:40 deduplicado sem gastar nova criação",
       "horario": "20/12 14:40"
-    },
-    {
-      "texto": "Ciclo das 14:30 deduplicado sem gastar nova criação",
-      "horario": "20/12 14:30"
-    },
-    {
-      "texto": "Ciclo das 14:20 deduplicado sem gastar nova criação",
-      "horario": "20/12 14:20"
-    },
-    {
-      "texto": "Ciclo das 14:10 deduplicado sem gastar nova criação",
-      "horario": "20/12 14:10"
     }
   ],
   "leads": 120,
   "propostas_enviadas": 116,
   "propostas_liberadas": 3,
-  "updatedAt": "2026-12-20T15:13:06.641-03:00"
+  "updatedAt": "2026-12-20T15:42:53.779-03:00"
 }
