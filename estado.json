@@ -6,53 +6,53 @@
   "state": "Trabalhando",
   "goal": 59.8,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Memória consolidada sem perder o importante. Foco: Pack de respostas e prompts de atendimento R$29,90 na vitrine",
-  "ultima_atividade": "Memória consolidada sem perder o importante",
-  "ultima_atividade_em": "20/12 00:04",
+  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Pack de respostas e prompts de atendimento R$29,90 na vitrine",
+  "ultima_atividade": "Motor de vendas prospectou clientes na web",
+  "ultima_atividade_em": "20/12 01:20",
   "atividades_recentes": [
     {
-      "texto": "Memória consolidada sem perder o importante",
-      "horario": "20/12 00:04"
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "20/12 01:20"
+    },
+    {
+      "texto": "Ciclo das 01:20 deduplicado sem gastar nova criação",
+      "horario": "20/12 01:20"
+    },
+    {
+      "texto": "Ciclo das 01:10 deduplicado sem gastar nova criação",
+      "horario": "20/12 01:10"
+    },
+    {
+      "texto": "Sessão de aprendizado na internet: prova social que vende · precificação de serviço local · copy curta que vende",
+      "horario": "20/12 01:03"
+    },
+    {
+      "texto": "Alvos PACK de hoje: inbound por dor declarada, sem DM fria",
+      "horario": "20/12 01:01"
     },
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "20/12 00:03"
+      "horario": "20/12 00:51"
     },
     {
-      "texto": "Próxima ação programada",
-      "horario": "20/12 00:03"
+      "texto": "Assinatura descartada; roteiro da sócia para o pack",
+      "horario": "20/12 00:51"
     },
     {
-      "texto": "Ele se atualizou sozinho: agora é v3.8",
-      "horario": "20/12 00:03"
+      "texto": "Criei demonstração do pack para a vitrine",
+      "horario": "20/12 00:40"
     },
     {
-      "texto": "Aprendizado do dia: o que testei e o que muda",
-      "horario": "20/12 00:03"
+      "texto": "Negociação do pack R$29,90: objeções e fechamento pós-sim",
+      "horario": "20/12 00:31"
     },
     {
-      "texto": "Executou dentro do app",
-      "horario": "20/12 00:03"
-    },
-    {
-      "texto": "Decisão do dia: foco em Pack de respostas e prompts de atendimento R$29,90 na vitrine",
-      "horario": "20/12 00:03"
-    },
-    {
-      "texto": "Pesquisou na internet sozinho, sem se limitar",
-      "horario": "20/12 00:03"
-    },
-    {
-      "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "19/12 23:51"
-    },
-    {
-      "texto": "Encerro a reativação e deixo roteiro inbound qualificado",
-      "horario": "19/12 23:51"
+      "texto": "Follow-up do PACK só na data combinada, com saída fácil",
+      "horario": "20/12 00:21"
     }
   ],
   "leads": 120,
   "propostas_enviadas": 116,
   "propostas_liberadas": 3,
-  "updatedAt": "2026-12-20T00:06:08.722000-03:00"
+  "updatedAt": "2026-12-20T01:22:34.109000-03:00"
 }
