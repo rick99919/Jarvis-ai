@@ -6,13 +6,33 @@
   "state": "Trabalhando",
   "goal": 197.0,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Reativação quente do Reel R$197 pós-objeção",
-  "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "19/12 22:30",
+  "fazendo_agora": "Acabou de executar: Sessão de aprendizado na internet: objeção já tenho · follow-up que não irrita · recorrência e assinatura local. Foco: Reativação quente do Reel R$197 pós-objeção",
+  "ultima_atividade": "Sessão de aprendizado na internet: objeção já tenho · follow-up que não irrita · recorrência e assinatura local",
+  "ultima_atividade_em": "19/12 23:03",
   "atividades_recentes": [
     {
+      "texto": "Sessão de aprendizado na internet: objeção já tenho · follow-up que não irrita · recorrência e assinatura local",
+      "horario": "19/12 23:03"
+    },
+    {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "19/12 22:30"
+      "horario": "19/12 23:00"
+    },
+    {
+      "texto": "Ciclo das 23:00 deduplicado sem gastar nova criação",
+      "horario": "19/12 23:00"
+    },
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "19/12 22:52"
+    },
+    {
+      "texto": "Encerro a reativação e preparo resposta à comparação de preço",
+      "horario": "19/12 22:51"
+    },
+    {
+      "texto": "Ciclo das 22:40 deduplicado sem gastar nova criação",
+      "horario": "19/12 22:40"
     },
     {
       "texto": "Ciclo das 22:30 deduplicado sem gastar nova criação",
@@ -29,30 +49,10 @@
     {
       "texto": "Sessão de aprendizado na internet: primeira mensagem personalizada · oferta irresistível enxuta · demonstração que fecha",
       "horario": "19/12 22:03"
-    },
-    {
-      "texto": "Ciclo das 22:00 deduplicado sem gastar nova criação",
-      "horario": "19/12 22:00"
-    },
-    {
-      "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "19/12 21:52"
-    },
-    {
-      "texto": "Encerro a reativação ativa e preparo captação inbound do Reel",
-      "horario": "19/12 21:52"
-    },
-    {
-      "texto": "Ciclo das 21:40 deduplicado sem gastar nova criação",
-      "horario": "19/12 21:40"
-    },
-    {
-      "texto": "Ciclo das 21:30 deduplicado sem gastar nova criação",
-      "horario": "19/12 21:30"
     }
   ],
   "leads": 120,
   "propostas_enviadas": 116,
   "propostas_liberadas": 3,
-  "updatedAt": "2026-12-19T22:33:09.990000-03:00"
+  "updatedAt": "2026-12-19T23:04:25.068000-03:00"
 }
