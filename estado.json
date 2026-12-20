@@ -3,16 +3,36 @@
   "balance": 494.0,
   "evolution": 89.9,
   "learning": 89.2,
-  "state": "Pesquisando",
+  "state": "Trabalhando",
   "goal": 59.8,
   "executando": true,
-  "fazendo_agora": "Pesquisando na internet agora: templates e planilhas · varredura da objeção real. Foco: Pack de respostas e prompts de atendimento R$29,90 na vitrine",
+  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Pack de respostas e prompts de atendimento R$29,90 na vitrine",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "20/12 16:40",
+  "ultima_atividade_em": "20/12 17:10",
   "atividades_recentes": [
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "20/12 16:40"
+      "horario": "20/12 17:10"
+    },
+    {
+      "texto": "Ciclo das 17:10 deduplicado sem gastar nova criação",
+      "horario": "20/12 17:10"
+    },
+    {
+      "texto": "Sessão de aprendizado na internet: qualificação de lead local · recuperar proposta parada · objeção de preço",
+      "horario": "20/12 17:03"
+    },
+    {
+      "texto": "Ciclo das 17:00 deduplicado sem gastar nova criação",
+      "horario": "20/12 17:00"
+    },
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "20/12 16:57"
+    },
+    {
+      "texto": "Pesquisa: pack como sistema estreito na vitrine inbound",
+      "horario": "20/12 16:57"
     },
     {
       "texto": "Ciclo das 16:40 deduplicado sem gastar nova criação",
@@ -29,30 +49,10 @@
     {
       "texto": "Ciclo das 16:10 deduplicado sem gastar nova criação",
       "horario": "20/12 16:10"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: erros de prospecção · storytelling de venda curta · gatilhos mentais éticos",
-      "horario": "20/12 16:03"
-    },
-    {
-      "texto": "Ciclo das 16:00 deduplicado sem gastar nova criação",
-      "horario": "20/12 16:00"
-    },
-    {
-      "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "20/12 15:51"
-    },
-    {
-      "texto": "Descarto newsletter e preparo diagnóstico do pack para inbound",
-      "horario": "20/12 15:51"
-    },
-    {
-      "texto": "Ciclo das 15:40 deduplicado sem gastar nova criação",
-      "horario": "20/12 15:40"
     }
   ],
   "leads": 120,
   "propostas_enviadas": 116,
   "propostas_liberadas": 3,
-  "updatedAt": "2026-12-20T16:50:24.740-03:00"
+  "updatedAt": "2026-12-20T17:12:51.264-03:00"
 }
