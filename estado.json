@@ -8,8 +8,24 @@
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Reativação quente do Reel R$197 pós-objeção",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "19/12 20:51",
+  "ultima_atividade_em": "19/12 21:10",
   "atividades_recentes": [
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "19/12 21:10"
+    },
+    {
+      "texto": "Ciclo das 21:10 deduplicado sem gastar nova criação",
+      "horario": "19/12 21:10"
+    },
+    {
+      "texto": "Sessão de aprendizado na internet: precificação de serviço local · copy curta que vende · atendimento rápido converte",
+      "horario": "19/12 21:03"
+    },
+    {
+      "texto": "Ciclo das 21:00 deduplicado sem gastar nova criação",
+      "horario": "19/12 21:00"
+    },
     {
       "texto": "Motor de vendas prospectou clientes na web",
       "horario": "19/12 20:51"
@@ -33,26 +49,10 @@
     {
       "texto": "Ciclo das 20:10 deduplicado sem gastar nova criação",
       "horario": "19/12 20:10"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: follow-up que não irrita · fechamento com Pix · prova social que vende",
-      "horario": "19/12 20:03"
-    },
-    {
-      "texto": "Ciclo das 20:00 deduplicado sem gastar nova criação",
-      "horario": "19/12 20:00"
-    },
-    {
-      "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "19/12 19:51"
-    },
-    {
-      "texto": "Encerro a reativação e descarto apps de dinheiro rápido",
-      "horario": "19/12 19:51"
     }
   ],
   "leads": 120,
   "propostas_enviadas": 116,
   "propostas_liberadas": 3,
-  "updatedAt": "2026-12-19T20:52:47.965000-03:00"
+  "updatedAt": "2026-12-19T21:12:51.437000-03:00"
 }
