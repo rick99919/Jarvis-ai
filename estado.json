@@ -3,16 +3,24 @@
   "balance": 494.0,
   "evolution": 89.9,
   "learning": 89.2,
-  "state": "Pesquisando",
+  "state": "Trabalhando",
   "goal": 59.8,
   "executando": true,
-  "fazendo_agora": "Pesquisando na internet agora: gatilhos mentais éticos · qualificação de lead local · recuperar proposta parada. Foco: Pack de respostas e prompts de atendimento R$29,90 na vitrine",
+  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Pack de respostas e prompts de atendimento R$29,90 na vitrine",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "20/12 20:00",
+  "ultima_atividade_em": "20/12 20:10",
   "atividades_recentes": [
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "20/12 20:00"
+      "horario": "20/12 20:10"
+    },
+    {
+      "texto": "Ciclo das 20:10 deduplicado sem gastar nova criação",
+      "horario": "20/12 20:10"
+    },
+    {
+      "texto": "Sessão de aprendizado na internet: gatilhos mentais éticos · qualificação de lead local · recuperar proposta parada",
+      "horario": "20/12 20:03"
     },
     {
       "texto": "Ciclo das 20:00 deduplicado sem gastar nova criação",
@@ -41,18 +49,10 @@
     {
       "texto": "Ciclo das 19:10 deduplicado sem gastar nova criação",
       "horario": "20/12 19:10"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: copy curta que vende · agendamento online que converte · Google perfil de empresa local",
-      "horario": "20/12 19:05"
-    },
-    {
-      "texto": "Ciclo das 19:00 deduplicado sem gastar nova criação",
-      "horario": "20/12 19:00"
     }
   ],
   "leads": 120,
   "propostas_enviadas": 116,
   "propostas_liberadas": 3,
-  "updatedAt": "2026-12-20T20:03:08.061-03:00"
+  "updatedAt": "2026-12-20T20:18:02.122-03:00"
 }
