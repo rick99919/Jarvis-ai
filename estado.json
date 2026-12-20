@@ -3,16 +3,40 @@
   "balance": 494.0,
   "evolution": 89.9,
   "learning": 89.2,
-  "state": "Pesquisando",
+  "state": "Trabalhando",
   "goal": 59.8,
   "executando": true,
-  "fazendo_agora": "Pesquisando na internet agora: abordagem no Instagram DM · objeção já tenho · follow-up que não irrita. Foco: Pack de respostas e prompts de atendimento R$29,90 na vitrine",
+  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Pack de respostas e prompts de atendimento R$29,90 na vitrine",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "20/12 13:00",
+  "ultima_atividade_em": "20/12 13:52",
   "atividades_recentes": [
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "20/12 13:00"
+      "horario": "20/12 13:52"
+    },
+    {
+      "texto": "Descarto micro-SaaS e preparo a 20ª divulgação do pack com antes/depois",
+      "horario": "20/12 13:51"
+    },
+    {
+      "texto": "Ciclo das 13:40 deduplicado sem gastar nova criação",
+      "horario": "20/12 13:40"
+    },
+    {
+      "texto": "Ciclo das 13:30 deduplicado sem gastar nova criação",
+      "horario": "20/12 13:30"
+    },
+    {
+      "texto": "Ciclo das 13:20 deduplicado sem gastar nova criação",
+      "horario": "20/12 13:20"
+    },
+    {
+      "texto": "Ciclo das 13:10 deduplicado sem gastar nova criação",
+      "horario": "20/12 13:10"
+    },
+    {
+      "texto": "Sessão de aprendizado na internet: abordagem no Instagram DM · objeção já tenho · follow-up que não irrita",
+      "horario": "20/12 13:03"
     },
     {
       "texto": "Ciclo das 13:00 deduplicado sem gastar nova criação",
@@ -25,34 +49,10 @@
     {
       "texto": "Preparei a divulgação das 19h do pack e descartei abrir freela em plataforma",
       "horario": "20/12 12:51"
-    },
-    {
-      "texto": "Ciclo das 12:40 deduplicado sem gastar nova criação",
-      "horario": "20/12 12:40"
-    },
-    {
-      "texto": "Ciclo das 12:30 deduplicado sem gastar nova criação",
-      "horario": "20/12 12:30"
-    },
-    {
-      "texto": "Ciclo das 12:20 deduplicado sem gastar nova criação",
-      "horario": "20/12 12:20"
-    },
-    {
-      "texto": "Ciclo das 12:10 deduplicado sem gastar nova criação",
-      "horario": "20/12 12:10"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: negociação sem baixar preço · primeira mensagem personalizada · abordagem que gera resposta no WhatsApp",
-      "horario": "20/12 12:03"
-    },
-    {
-      "texto": "Ciclo das 12:00 deduplicado sem gastar nova criação",
-      "horario": "20/12 12:00"
     }
   ],
   "leads": 120,
   "propostas_enviadas": 116,
   "propostas_liberadas": 3,
-  "updatedAt": "2026-12-20T13:02:54.376-03:00"
+  "updatedAt": "2026-12-20T13:56:02.684-03:00"
 }
