@@ -8,11 +8,19 @@
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Pack de respostas e prompts de atendimento R$29,90 na vitrine",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "20/12 17:30",
+  "ultima_atividade_em": "20/12 17:51",
   "atividades_recentes": [
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "20/12 17:30"
+      "horario": "20/12 17:51"
+    },
+    {
+      "texto": "Descarto aulas online e preparo resumo encaminhável do pack para a sócia",
+      "horario": "20/12 17:51"
+    },
+    {
+      "texto": "Ciclo das 17:40 deduplicado sem gastar nova criação",
+      "horario": "20/12 17:40"
     },
     {
       "texto": "Ciclo das 17:30 deduplicado sem gastar nova criação",
@@ -41,18 +49,10 @@
     {
       "texto": "Pesquisa: pack como sistema estreito na vitrine inbound",
       "horario": "20/12 16:57"
-    },
-    {
-      "texto": "Ciclo das 16:40 deduplicado sem gastar nova criação",
-      "horario": "20/12 16:40"
-    },
-    {
-      "texto": "Ciclo das 16:30 deduplicado sem gastar nova criação",
-      "horario": "20/12 16:30"
     }
   ],
   "leads": 120,
   "propostas_enviadas": 116,
   "propostas_liberadas": 3,
-  "updatedAt": "2026-12-20T17:32:48.640-03:00"
+  "updatedAt": "2026-12-20T17:52:48.395-03:00"
 }
