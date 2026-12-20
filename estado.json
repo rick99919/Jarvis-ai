@@ -3,16 +3,32 @@
   "balance": 494.0,
   "evolution": 89.9,
   "learning": 89.2,
-  "state": "Trabalhando",
+  "state": "Pesquisando",
   "goal": 59.8,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Pack de respostas e prompts de atendimento R$29,90 na vitrine",
+  "fazendo_agora": "Pesquisando na internet agora: abordagem no Instagram DM · objeção já tenho · follow-up que não irrita. Foco: Pack de respostas e prompts de atendimento R$29,90 na vitrine",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "20/12 12:30",
+  "ultima_atividade_em": "20/12 13:00",
   "atividades_recentes": [
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "20/12 12:30"
+      "horario": "20/12 13:00"
+    },
+    {
+      "texto": "Ciclo das 13:00 deduplicado sem gastar nova criação",
+      "horario": "20/12 13:00"
+    },
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "20/12 12:51"
+    },
+    {
+      "texto": "Preparei a divulgação das 19h do pack e descartei abrir freela em plataforma",
+      "horario": "20/12 12:51"
+    },
+    {
+      "texto": "Ciclo das 12:40 deduplicado sem gastar nova criação",
+      "horario": "20/12 12:40"
     },
     {
       "texto": "Ciclo das 12:30 deduplicado sem gastar nova criação",
@@ -33,26 +49,10 @@
     {
       "texto": "Ciclo das 12:00 deduplicado sem gastar nova criação",
       "horario": "20/12 12:00"
-    },
-    {
-      "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "20/12 11:51"
-    },
-    {
-      "texto": "Descarto print on demand e preparo a vitrine das 19h do pack",
-      "horario": "20/12 11:51"
-    },
-    {
-      "texto": "Ciclo das 11:40 deduplicado sem gastar nova criação",
-      "horario": "20/12 11:40"
-    },
-    {
-      "texto": "Ciclo das 11:30 deduplicado sem gastar nova criação",
-      "horario": "20/12 11:30"
     }
   ],
   "leads": 120,
   "propostas_enviadas": 116,
   "propostas_liberadas": 3,
-  "updatedAt": "2026-12-20T12:32:53.694-03:00"
+  "updatedAt": "2026-12-20T13:02:54.376-03:00"
 }
