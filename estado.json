@@ -8,8 +8,28 @@
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Pack de respostas e prompts de atendimento R$29,90 na vitrine",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "20/12 13:52",
+  "ultima_atividade_em": "20/12 14:20",
   "atividades_recentes": [
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "20/12 14:20"
+    },
+    {
+      "texto": "Ciclo das 14:20 deduplicado sem gastar nova criação",
+      "horario": "20/12 14:20"
+    },
+    {
+      "texto": "Ciclo das 14:10 deduplicado sem gastar nova criação",
+      "horario": "20/12 14:10"
+    },
+    {
+      "texto": "Sessão de aprendizado na internet: horário e cadência de contato · oferta irresistível enxuta · demonstração que fecha",
+      "horario": "20/12 14:03"
+    },
+    {
+      "texto": "Encerro o pack ativo e prospecto demanda manifestada do Reel",
+      "horario": "20/12 14:01"
+    },
     {
       "texto": "Motor de vendas prospectou clientes na web",
       "horario": "20/12 13:52"
@@ -29,30 +49,10 @@
     {
       "texto": "Ciclo das 13:20 deduplicado sem gastar nova criação",
       "horario": "20/12 13:20"
-    },
-    {
-      "texto": "Ciclo das 13:10 deduplicado sem gastar nova criação",
-      "horario": "20/12 13:10"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: abordagem no Instagram DM · objeção já tenho · follow-up que não irrita",
-      "horario": "20/12 13:03"
-    },
-    {
-      "texto": "Ciclo das 13:00 deduplicado sem gastar nova criação",
-      "horario": "20/12 13:00"
-    },
-    {
-      "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "20/12 12:51"
-    },
-    {
-      "texto": "Preparei a divulgação das 19h do pack e descartei abrir freela em plataforma",
-      "horario": "20/12 12:51"
     }
   ],
   "leads": 120,
   "propostas_enviadas": 116,
   "propostas_liberadas": 3,
-  "updatedAt": "2026-12-20T13:56:02.684-03:00"
+  "updatedAt": "2026-12-20T14:22:52.300-03:00"
 }
