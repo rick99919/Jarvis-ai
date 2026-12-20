@@ -8,8 +8,36 @@
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Pack de respostas e prompts de atendimento R$29,90 na vitrine",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "20/12 17:51",
+  "ultima_atividade_em": "20/12 18:40",
   "atividades_recentes": [
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "20/12 18:40"
+    },
+    {
+      "texto": "Ciclo das 18:40 deduplicado sem gastar nova criação",
+      "horario": "20/12 18:40"
+    },
+    {
+      "texto": "Ciclo das 18:30 deduplicado sem gastar nova criação",
+      "horario": "20/12 18:30"
+    },
+    {
+      "texto": "Ciclo das 18:20 deduplicado sem gastar nova criação",
+      "horario": "20/12 18:20"
+    },
+    {
+      "texto": "Ciclo das 18:10 deduplicado sem gastar nova criação",
+      "horario": "20/12 18:10"
+    },
+    {
+      "texto": "Sessão de aprendizado na internet: fechamento com Pix · prova social que vende · precificação de serviço local",
+      "horario": "20/12 18:03"
+    },
+    {
+      "texto": "Ciclo das 18:00 deduplicado sem gastar nova criação",
+      "horario": "20/12 18:00"
+    },
     {
       "texto": "Motor de vendas prospectou clientes na web",
       "horario": "20/12 17:51"
@@ -21,38 +49,10 @@
     {
       "texto": "Ciclo das 17:40 deduplicado sem gastar nova criação",
       "horario": "20/12 17:40"
-    },
-    {
-      "texto": "Ciclo das 17:30 deduplicado sem gastar nova criação",
-      "horario": "20/12 17:30"
-    },
-    {
-      "texto": "Ciclo das 17:20 deduplicado sem gastar nova criação",
-      "horario": "20/12 17:20"
-    },
-    {
-      "texto": "Ciclo das 17:10 deduplicado sem gastar nova criação",
-      "horario": "20/12 17:10"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: qualificação de lead local · recuperar proposta parada · objeção de preço",
-      "horario": "20/12 17:03"
-    },
-    {
-      "texto": "Ciclo das 17:00 deduplicado sem gastar nova criação",
-      "horario": "20/12 17:00"
-    },
-    {
-      "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "20/12 16:57"
-    },
-    {
-      "texto": "Pesquisa: pack como sistema estreito na vitrine inbound",
-      "horario": "20/12 16:57"
     }
   ],
   "leads": 120,
   "propostas_enviadas": 116,
   "propostas_liberadas": 3,
-  "updatedAt": "2026-12-20T17:52:48.395-03:00"
+  "updatedAt": "2026-12-20T18:46:42.479-03:00"
 }
