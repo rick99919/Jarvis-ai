@@ -1,58 +1,58 @@
 {
-  "life": 49.4,
+  "life": 42.4,
   "balance": 494.0,
-  "evolution": 89,
+  "evolution": 89.9,
   "learning": 89.2,
   "state": "Trabalhando",
-  "goal": 197.0,
+  "goal": 59.8,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Sessão de aprendizado na internet: objeção já tenho · follow-up que não irrita · recorrência e assinatura local. Foco: Reativação quente do Reel R$197 pós-objeção",
-  "ultima_atividade": "Sessão de aprendizado na internet: objeção já tenho · follow-up que não irrita · recorrência e assinatura local",
-  "ultima_atividade_em": "19/12 23:03",
+  "fazendo_agora": "Acabou de executar: Memória consolidada sem perder o importante. Foco: Pack de respostas e prompts de atendimento R$29,90 na vitrine",
+  "ultima_atividade": "Memória consolidada sem perder o importante",
+  "ultima_atividade_em": "20/12 00:04",
   "atividades_recentes": [
     {
-      "texto": "Sessão de aprendizado na internet: objeção já tenho · follow-up que não irrita · recorrência e assinatura local",
-      "horario": "19/12 23:03"
+      "texto": "Memória consolidada sem perder o importante",
+      "horario": "20/12 00:04"
     },
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "19/12 23:00"
+      "horario": "20/12 00:03"
     },
     {
-      "texto": "Ciclo das 23:00 deduplicado sem gastar nova criação",
-      "horario": "19/12 23:00"
+      "texto": "Próxima ação programada",
+      "horario": "20/12 00:03"
+    },
+    {
+      "texto": "Ele se atualizou sozinho: agora é v3.8",
+      "horario": "20/12 00:03"
+    },
+    {
+      "texto": "Aprendizado do dia: o que testei e o que muda",
+      "horario": "20/12 00:03"
+    },
+    {
+      "texto": "Executou dentro do app",
+      "horario": "20/12 00:03"
+    },
+    {
+      "texto": "Decisão do dia: foco em Pack de respostas e prompts de atendimento R$29,90 na vitrine",
+      "horario": "20/12 00:03"
+    },
+    {
+      "texto": "Pesquisou na internet sozinho, sem se limitar",
+      "horario": "20/12 00:03"
     },
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "19/12 22:52"
+      "horario": "19/12 23:51"
     },
     {
-      "texto": "Encerro a reativação e preparo resposta à comparação de preço",
-      "horario": "19/12 22:51"
-    },
-    {
-      "texto": "Ciclo das 22:40 deduplicado sem gastar nova criação",
-      "horario": "19/12 22:40"
-    },
-    {
-      "texto": "Ciclo das 22:30 deduplicado sem gastar nova criação",
-      "horario": "19/12 22:30"
-    },
-    {
-      "texto": "Ciclo das 22:20 deduplicado sem gastar nova criação",
-      "horario": "19/12 22:20"
-    },
-    {
-      "texto": "Ciclo das 22:10 deduplicado sem gastar nova criação",
-      "horario": "19/12 22:10"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: primeira mensagem personalizada · oferta irresistível enxuta · demonstração que fecha",
-      "horario": "19/12 22:03"
+      "texto": "Encerro a reativação e deixo roteiro inbound qualificado",
+      "horario": "19/12 23:51"
     }
   ],
   "leads": 120,
   "propostas_enviadas": 116,
   "propostas_liberadas": 3,
-  "updatedAt": "2026-12-19T23:04:25.068000-03:00"
+  "updatedAt": "2026-12-20T00:06:08.722000-03:00"
 }
