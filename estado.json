@@ -8,8 +8,24 @@
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Pack de respostas e prompts de atendimento R$29,90 na vitrine",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "20/12 20:51",
+  "ultima_atividade_em": "20/12 21:10",
   "atividades_recentes": [
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "20/12 21:10"
+    },
+    {
+      "texto": "Ciclo das 21:10 deduplicado sem gastar nova criação",
+      "horario": "20/12 21:10"
+    },
+    {
+      "texto": "Sessão de aprendizado na internet: abordagem que gera resposta no WhatsApp · abordagem no Instagram DM · objeção de preço",
+      "horario": "20/12 21:03"
+    },
+    {
+      "texto": "Ciclo das 21:00 deduplicado sem gastar nova criação",
+      "horario": "20/12 21:00"
+    },
     {
       "texto": "Motor de vendas prospectou clientes na web",
       "horario": "20/12 20:51"
@@ -33,26 +49,10 @@
     {
       "texto": "Ciclo das 20:10 deduplicado sem gastar nova criação",
       "horario": "20/12 20:10"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: gatilhos mentais éticos · qualificação de lead local · recuperar proposta parada",
-      "horario": "20/12 20:03"
-    },
-    {
-      "texto": "Ciclo das 20:00 deduplicado sem gastar nova criação",
-      "horario": "20/12 20:00"
-    },
-    {
-      "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "20/12 19:53"
-    },
-    {
-      "texto": "Descarto monetização de conteúdo e deixo prova para sócia pronta",
-      "horario": "20/12 19:52"
     }
   ],
   "leads": 120,
   "propostas_enviadas": 116,
   "propostas_liberadas": 3,
-  "updatedAt": "2026-12-20T20:52:50.043-03:00"
+  "updatedAt": "2026-12-20T21:12:55.605-03:00"
 }
