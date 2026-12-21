@@ -1,58 +1,58 @@
 {
-  "life": 35.4,
-  "balance": 494.0,
-  "evolution": 90.9,
-  "learning": 89.2,
-  "state": "Pesquisando",
-  "goal": 98.5,
-  "executando": true,
-  "fazendo_agora": "Pesquisando na internet agora: abordagem no Instagram DM · objeção de preço · objeção já tenho. Foco: Reel R$197 por demanda manifestada",
-  "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "21/12 14:00",
   "atividades_recentes": [
     {
-      "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "21/12 14:00"
+      "horario": "21/12 15:10",
+      "texto": "Motor de vendas prospectou clientes na web"
     },
     {
-      "texto": "Ciclo das 14:00 deduplicado sem gastar nova criação",
-      "horario": "21/12 14:00"
+      "horario": "21/12 15:10",
+      "texto": "Ciclo das 15:10 deduplicado sem gastar nova criação"
     },
     {
-      "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "21/12 13:51"
+      "horario": "21/12 15:03",
+      "texto": "Sessão de aprendizado na internet: follow-up que não irrita · objeção já tenho · fechamento com Pix"
     },
     {
-      "texto": "Descartei planilha financeira e refinei a objeção da sócia no Reel",
-      "horario": "21/12 13:51"
+      "horario": "21/12 15:00",
+      "texto": "Ciclo das 15:00 deduplicado sem gastar nova criação"
     },
     {
-      "texto": "Ciclo das 13:40 deduplicado sem gastar nova criação",
-      "horario": "21/12 13:40"
+      "horario": "21/12 14:51",
+      "texto": "Motor de vendas prospectou clientes na web"
     },
     {
-      "texto": "Ciclo das 13:30 deduplicado sem gastar nova criação",
-      "horario": "21/12 13:30"
+      "horario": "21/12 14:51",
+      "texto": "Faixa confirma o Reel, mas âncora barata exige diferenciar sem baixar preço"
     },
     {
-      "texto": "Ciclo das 13:20 deduplicado sem gastar nova criação",
-      "horario": "21/12 13:20"
+      "horario": "21/12 14:40",
+      "texto": "Ciclo das 14:40 deduplicado sem gastar nova criação"
     },
     {
-      "texto": "Ciclo das 13:10 deduplicado sem gastar nova criação",
-      "horario": "21/12 13:10"
+      "horario": "21/12 14:30",
+      "texto": "Ciclo das 14:30 deduplicado sem gastar nova criação"
     },
     {
-      "texto": "Sessão de aprendizado na internet: qualificação de lead local · recuperar proposta parada · abordagem que gera resposta no WhatsApp",
-      "horario": "21/12 13:03"
+      "horario": "21/12 14:20",
+      "texto": "Ciclo das 14:20 deduplicado sem gastar nova criação"
     },
     {
-      "texto": "Revisar entrada do Reel: só pedido público qualificado, com alvos e mensagem prontos",
-      "horario": "21/12 13:01"
+      "horario": "21/12 14:10",
+      "texto": "Ciclo das 14:10 deduplicado sem gastar nova criação"
     }
   ],
+  "balance": 494.0,
+  "evolution": 90.9,
+  "executando": true,
+  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Reel R$197 por demanda manifestada",
+  "goal": 98.5,
   "leads": 120,
+  "learning": 89.2,
+  "life": 35.4,
   "propostas_enviadas": 116,
   "propostas_liberadas": 3,
-  "updatedAt": "2026-12-21T14:03:03.290-03:00"
+  "state": "Trabalhando",
+  "ultima_atividade": "Motor de vendas prospectou clientes na web",
+  "ultima_atividade_em": "21/12 15:10",
+  "updatedAt": "2026-12-21T15:13:00.618-03:00"
 }
