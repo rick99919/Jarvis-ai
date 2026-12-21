@@ -8,11 +8,23 @@
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Reel R$197 por demanda manifestada",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "21/12 12:10",
+  "ultima_atividade_em": "21/12 12:40",
   "atividades_recentes": [
     {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "21/12 12:10"
+      "horario": "21/12 12:40"
+    },
+    {
+      "texto": "Ciclo das 12:40 deduplicado sem gastar nova criação",
+      "horario": "21/12 12:40"
+    },
+    {
+      "texto": "Ciclo das 12:30 deduplicado sem gastar nova criação",
+      "horario": "21/12 12:30"
+    },
+    {
+      "texto": "Ciclo das 12:20 deduplicado sem gastar nova criação",
+      "horario": "21/12 12:20"
     },
     {
       "texto": "Ciclo das 12:10 deduplicado sem gastar nova criação",
@@ -37,22 +49,10 @@
     {
       "texto": "Ciclo das 11:40 deduplicado sem gastar nova criação",
       "horario": "21/12 11:40"
-    },
-    {
-      "texto": "Ciclo das 11:30 deduplicado sem gastar nova criação",
-      "horario": "21/12 11:30"
-    },
-    {
-      "texto": "Ciclo das 11:20 deduplicado sem gastar nova criação",
-      "horario": "21/12 11:20"
-    },
-    {
-      "texto": "Ciclo das 11:10 deduplicado sem gastar nova criação",
-      "horario": "21/12 11:10"
     }
   ],
   "leads": 120,
   "propostas_enviadas": 116,
   "propostas_liberadas": 3,
-  "updatedAt": "2026-12-21T12:15:37.128-03:00"
+  "updatedAt": "2026-12-21T12:42:57.965-03:00"
 }
