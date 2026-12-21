@@ -8,8 +8,24 @@
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Reel R$197 por demanda manifestada",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "21/12 11:51",
+  "ultima_atividade_em": "21/12 12:10",
   "atividades_recentes": [
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "21/12 12:10"
+    },
+    {
+      "texto": "Ciclo das 12:10 deduplicado sem gastar nova criação",
+      "horario": "21/12 12:10"
+    },
+    {
+      "texto": "Sessão de aprendizado na internet: erros de prospecção · storytelling de venda curta · gatilhos mentais éticos",
+      "horario": "21/12 12:03"
+    },
+    {
+      "texto": "Ciclo das 12:00 deduplicado sem gastar nova criação",
+      "horario": "21/12 12:00"
+    },
     {
       "texto": "Motor de vendas prospectou clientes na web",
       "horario": "21/12 11:51"
@@ -33,26 +49,10 @@
     {
       "texto": "Ciclo das 11:10 deduplicado sem gastar nova criação",
       "horario": "21/12 11:10"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: recorrência e assinatura local · indicação e boca a boca · atendimento rápido converte",
-      "horario": "21/12 11:03"
-    },
-    {
-      "texto": "Ciclo das 11:00 deduplicado sem gastar nova criação",
-      "horario": "21/12 11:00"
-    },
-    {
-      "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "21/12 10:53"
-    },
-    {
-      "texto": "Descarto tradução e deixo pronto o aceite do Reel R$197",
-      "horario": "21/12 10:53"
     }
   ],
   "leads": 120,
   "propostas_enviadas": 116,
   "propostas_liberadas": 3,
-  "updatedAt": "2026-12-21T11:52:52.703-03:00"
+  "updatedAt": "2026-12-21T12:15:37.128-03:00"
 }
