@@ -1,8 +1,24 @@
 {
   "atividades_recentes": [
     {
-      "horario": "21/12 16:00",
+      "horario": "21/12 16:30",
       "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "21/12 16:30",
+      "texto": "Ciclo das 16:30 deduplicado sem gastar nova criação"
+    },
+    {
+      "horario": "21/12 16:20",
+      "texto": "Ciclo das 16:20 deduplicado sem gastar nova criação"
+    },
+    {
+      "horario": "21/12 16:10",
+      "texto": "Ciclo das 16:10 deduplicado sem gastar nova criação"
+    },
+    {
+      "horario": "21/12 16:04",
+      "texto": "Sessão de aprendizado na internet: follow-up que não irrita · fechamento com Pix · prova social que vende"
     },
     {
       "horario": "21/12 16:00",
@@ -23,36 +39,20 @@
     {
       "horario": "21/12 15:30",
       "texto": "Ciclo das 15:30 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "21/12 15:20",
-      "texto": "Ciclo das 15:20 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "21/12 15:10",
-      "texto": "Ciclo das 15:10 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "21/12 15:03",
-      "texto": "Sessão de aprendizado na internet: follow-up que não irrita · objeção já tenho · fechamento com Pix"
-    },
-    {
-      "horario": "21/12 15:00",
-      "texto": "Ciclo das 15:00 deduplicado sem gastar nova criação"
     }
   ],
   "balance": 494.0,
   "evolution": 90.9,
   "executando": true,
-  "fazendo_agora": "Pesquisando na internet agora: follow-up que não irrita · fechamento com Pix · prova social que vende. Foco: Reel R$197 por demanda manifestada",
+  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Reel R$197 por demanda manifestada",
   "goal": 98.5,
   "leads": 120,
   "learning": 89.2,
   "life": 35.4,
   "propostas_enviadas": 116,
   "propostas_liberadas": 3,
-  "state": "Pesquisando",
+  "state": "Trabalhando",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "21/12 16:00",
-  "updatedAt": "2026-12-21T16:03:09.719-03:00"
+  "ultima_atividade_em": "21/12 16:30",
+  "updatedAt": "2026-12-21T16:33:05.419-03:00"
 }
