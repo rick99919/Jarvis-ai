@@ -3,16 +3,32 @@
   "balance": 494.0,
   "evolution": 89.9,
   "learning": 89.2,
-  "state": "Trabalhando",
+  "state": "Pesquisando",
   "goal": 59.8,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Pack de respostas e prompts de atendimento R$29,90 na vitrine",
+  "fazendo_agora": "Pesquisando na internet agora: objeção já tenho · follow-up que não irrita · fechamento com Pix. Foco: Pack de respostas e prompts de atendimento R$29,90 na vitrine",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "20/12 21:40",
+  "ultima_atividade_em": "20/12 22:00",
   "atividades_recentes": [
     {
+      "texto": "Sessão de aprendizado na internet: objeção já tenho · follow-up que não irrita · fechamento com Pix",
+      "horario": "20/12 22:02"
+    },
+    {
       "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "20/12 21:40"
+      "horario": "20/12 22:00"
+    },
+    {
+      "texto": "Ciclo das 22:00 deduplicado sem gastar nova criação",
+      "horario": "20/12 22:00"
+    },
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "20/12 21:51"
+    },
+    {
+      "texto": "Valido o pack por compromisso real, não por elogio",
+      "horario": "20/12 21:50"
     },
     {
       "texto": "Ciclo das 21:40 deduplicado sem gastar nova criação",
@@ -33,26 +49,10 @@
     {
       "texto": "Sessão de aprendizado na internet: abordagem que gera resposta no WhatsApp · abordagem no Instagram DM · objeção de preço",
       "horario": "20/12 21:03"
-    },
-    {
-      "texto": "Ciclo das 21:00 deduplicado sem gastar nova criação",
-      "horario": "20/12 21:00"
-    },
-    {
-      "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "20/12 20:51"
-    },
-    {
-      "texto": "Descarto automação cara e crio triagem inbound para o pack",
-      "horario": "20/12 20:51"
-    },
-    {
-      "texto": "Ciclo das 20:40 deduplicado sem gastar nova criação",
-      "horario": "20/12 20:40"
     }
   ],
   "leads": 120,
   "propostas_enviadas": 116,
   "propostas_liberadas": 3,
-  "updatedAt": "2026-12-20T21:42:55.232-03:00"
+  "updatedAt": "2026-12-20T22:02:59.116-03:00"
 }
