@@ -1,8 +1,32 @@
 {
   "atividades_recentes": [
     {
-      "horario": "22/12 11:30",
+      "horario": "22/12 12:10",
       "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "22/12 12:10",
+      "texto": "Ciclo das 12:10 deduplicado sem gastar nova criação"
+    },
+    {
+      "horario": "22/12 12:03",
+      "texto": "Sessão de aprendizado na internet: precificação de serviço local · copy curta que vende · primeira mensagem personalizada"
+    },
+    {
+      "horario": "22/12 12:00",
+      "texto": "Ciclo das 12:00 deduplicado sem gastar nova criação"
+    },
+    {
+      "horario": "22/12 11:51",
+      "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "22/12 11:50",
+      "texto": "Descarto monetização de conteúdo e preparo triagem IMOVEL da copy"
+    },
+    {
+      "horario": "22/12 11:40",
+      "texto": "Ciclo das 11:40 deduplicado sem gastar nova criação"
     },
     {
       "horario": "22/12 11:30",
@@ -15,30 +39,6 @@
     {
       "horario": "22/12 11:10",
       "texto": "Ciclo das 11:10 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "22/12 11:03",
-      "texto": "Sessão de aprendizado na internet: objeção já tenho · follow-up que não irrita · prova social que vende"
-    },
-    {
-      "horario": "22/12 11:00",
-      "texto": "Ciclo das 11:00 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "22/12 10:51",
-      "texto": "Motor de vendas prospectou clientes na web"
-    },
-    {
-      "horario": "22/12 10:51",
-      "texto": "Descarto agência mensal e preparo roteiro pós-sócio da copy"
-    },
-    {
-      "horario": "22/12 10:40",
-      "texto": "Ciclo das 10:40 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "22/12 10:30",
-      "texto": "Ciclo das 10:30 deduplicado sem gastar nova criação"
     }
   ],
   "balance": 494.0,
@@ -53,6 +53,6 @@
   "propostas_liberadas": 3,
   "state": "Trabalhando",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "22/12 11:30",
-  "updatedAt": "2026-12-22T11:32:51.094-03:00"
+  "ultima_atividade_em": "22/12 12:10",
+  "updatedAt": "2026-12-22T12:12:58.707-03:00"
 }
