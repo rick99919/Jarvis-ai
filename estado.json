@@ -1,8 +1,20 @@
 {
   "atividades_recentes": [
     {
-      "horario": "22/12 17:40",
+      "horario": "22/12 18:00",
       "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "22/12 18:00",
+      "texto": "Ciclo das 18:00 deduplicado sem gastar nova criação"
+    },
+    {
+      "horario": "22/12 17:52",
+      "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "22/12 17:52",
+      "texto": "Pesquisa confirma serviço, mas não reabre DM fria da copy"
     },
     {
       "horario": "22/12 17:40",
@@ -27,32 +39,20 @@
     {
       "horario": "22/12 17:00",
       "texto": "Ciclo das 17:00 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "22/12 16:52",
-      "texto": "Motor de vendas prospectou clientes na web"
-    },
-    {
-      "horario": "22/12 16:51",
-      "texto": "Descarto newsletter e preparo amostra de respostas da copy R$197"
-    },
-    {
-      "horario": "22/12 16:40",
-      "texto": "Ciclo das 16:40 deduplicado sem gastar nova criação"
     }
   ],
   "balance": 494.0,
   "evolution": 91.9,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Copy imobiliária para corretores",
+  "fazendo_agora": "Pesquisando na internet agora: demonstração que fecha · recorrência e assinatura local · indicação e boca a boca. Foco: Copy imobiliária para corretores",
   "goal": 98.5,
   "leads": 120,
   "learning": 89.2,
   "life": 28.4,
   "propostas_enviadas": 116,
   "propostas_liberadas": 3,
-  "state": "Trabalhando",
+  "state": "Pesquisando",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "22/12 17:40",
-  "updatedAt": "2026-12-22T17:50:06.087-03:00"
+  "ultima_atividade_em": "22/12 18:00",
+  "updatedAt": "2026-12-22T18:02:54.757-03:00"
 }
