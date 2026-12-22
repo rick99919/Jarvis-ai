@@ -1,50 +1,50 @@
 {
   "atividades_recentes": [
     {
+      "horario": "22/12 16:30",
+      "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "22/12 16:30",
+      "texto": "Ciclo das 16:30 deduplicado sem gastar nova criação"
+    },
+    {
+      "horario": "22/12 16:20",
+      "texto": "Ciclo das 16:20 deduplicado sem gastar nova criação"
+    },
+    {
+      "horario": "22/12 16:10",
+      "texto": "Ciclo das 16:10 deduplicado sem gastar nova criação"
+    },
+    {
+      "horario": "22/12 16:03",
+      "texto": "Sessão de aprendizado na internet: reativação de cliente sumido · venda consultiva descoberta · negociação sem baixar preço"
+    },
+    {
+      "horario": "22/12 16:00",
+      "texto": "Ciclo das 16:00 deduplicado sem gastar nova criação"
+    },
+    {
+      "horario": "22/12 15:52",
+      "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "22/12 15:51",
+      "texto": "Descarto e-commerce agora e preparo triagem do sócio na copy R$197"
+    },
+    {
       "horario": "22/12 15:40",
       "texto": "Tarefa comercial falhou: Prospecção: achar clientes reais na web para abordar"
     },
     {
       "horario": "22/12 15:40",
       "texto": "Ciclo das 15:40 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "22/12 15:30",
-      "texto": "Motor de vendas prospectou clientes na web"
-    },
-    {
-      "horario": "22/12 15:30",
-      "texto": "Ciclo das 15:30 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "22/12 15:20",
-      "texto": "Ciclo das 15:20 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "22/12 15:10",
-      "texto": "Ciclo das 15:10 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "22/12 15:03",
-      "texto": "Sessão de aprendizado na internet: agendamento online que converte · Google perfil de empresa local · Instagram para negócio local"
-    },
-    {
-      "horario": "22/12 15:00",
-      "texto": "Ciclo das 15:00 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "22/12 14:51",
-      "texto": "Motor de vendas prospectou clientes na web"
-    },
-    {
-      "horario": "22/12 14:51",
-      "texto": "Descarto pet como frente nova e crio triagem do sócio para a copy R$197"
     }
   ],
   "balance": 494.0,
   "evolution": 91.9,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Tarefa comercial falhou: Prospecção: achar clientes reais na web para abordar. Foco: Copy imobiliária para corretores",
+  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Copy imobiliária para corretores",
   "goal": 98.5,
   "leads": 120,
   "learning": 89.2,
@@ -52,7 +52,7 @@
   "propostas_enviadas": 116,
   "propostas_liberadas": 3,
   "state": "Trabalhando",
-  "ultima_atividade": "Tarefa comercial falhou: Prospecção: achar clientes reais na web para abordar",
-  "ultima_atividade_em": "22/12 15:40",
-  "updatedAt": "2026-12-22T15:43:09.546-03:00"
+  "ultima_atividade": "Motor de vendas prospectou clientes na web",
+  "ultima_atividade_em": "22/12 16:30",
+  "updatedAt": "2026-12-22T16:39:54.838-03:00"
 }
