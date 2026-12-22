@@ -1,8 +1,32 @@
 {
   "atividades_recentes": [
     {
-      "horario": "22/12 19:30",
+      "horario": "22/12 20:11",
       "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "22/12 20:11",
+      "texto": "Copy R$197 só com link, decisor e prazo"
+    },
+    {
+      "horario": "22/12 20:04",
+      "texto": "Sessão de aprendizado na internet: qualificação de lead local · recuperar proposta parada · abordagem que gera resposta no WhatsApp"
+    },
+    {
+      "horario": "22/12 20:01",
+      "texto": "Pós-post 19h: resgate qualificado da copy R$197 sem DM fria"
+    },
+    {
+      "horario": "22/12 19:52",
+      "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "22/12 19:52",
+      "texto": "Sem workshop sem audiência: triagem sócio/preço pronta para inbound"
+    },
+    {
+      "horario": "22/12 19:40",
+      "texto": "Ciclo das 19:40 deduplicado sem gastar nova criação"
     },
     {
       "horario": "22/12 19:30",
@@ -15,44 +39,20 @@
     {
       "horario": "22/12 19:10",
       "texto": "Ciclo das 19:10 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "22/12 19:03",
-      "texto": "Sessão de aprendizado na internet: erros de prospecção · storytelling de venda curta · gatilhos mentais éticos"
-    },
-    {
-      "horario": "22/12 19:00",
-      "texto": "Ciclo das 19:00 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "22/12 18:52",
-      "texto": "Motor de vendas prospectou clientes na web"
-    },
-    {
-      "horario": "22/12 18:52",
-      "texto": "Descarto comunidade paga e preparo fechamento com sócio"
-    },
-    {
-      "horario": "22/12 18:40",
-      "texto": "Ciclo das 18:40 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "22/12 18:30",
-      "texto": "Ciclo das 18:30 deduplicado sem gastar nova criação"
     }
   ],
-  "balance": 494.0,
+  "balance": 694.0,
   "evolution": 91.9,
   "executando": true,
   "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Copy imobiliária para corretores",
   "goal": 98.5,
   "leads": 120,
   "learning": 89.2,
-  "life": 28.4,
+  "life": 48.4,
   "propostas_enviadas": 116,
   "propostas_liberadas": 3,
   "state": "Trabalhando",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "22/12 19:30",
-  "updatedAt": "2026-12-22T19:32:59.635-03:00"
+  "ultima_atividade_em": "22/12 20:11",
+  "updatedAt": "2026-12-22T20:13:07.678-03:00"
 }
