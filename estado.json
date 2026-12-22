@@ -1,8 +1,16 @@
 {
   "atividades_recentes": [
     {
-      "horario": "21/12 23:00",
+      "horario": "21/12 23:10",
       "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "21/12 23:10",
+      "texto": "Ciclo das 23:10 deduplicado sem gastar nova criação"
+    },
+    {
+      "horario": "21/12 23:03",
+      "texto": "Sessão de aprendizado na internet: atendimento rápido converte · erros de prospecção · storytelling de venda curta"
     },
     {
       "horario": "21/12 23:00",
@@ -31,28 +39,20 @@
     {
       "horario": "21/12 22:10",
       "texto": "Ciclo das 22:10 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "21/12 22:03",
-      "texto": "Sessão de aprendizado na internet: demonstração que fecha · recorrência e assinatura local · indicação e boca a boca"
-    },
-    {
-      "horario": "21/12 22:00",
-      "texto": "Ciclo das 22:00 deduplicado sem gastar nova criação"
     }
   ],
   "balance": 494.0,
   "evolution": 90.9,
   "executando": true,
-  "fazendo_agora": "Pesquisando na internet agora: atendimento rápido converte · erros de prospecção · storytelling de venda curta. Foco: Reel R$197 por demanda manifestada",
+  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Reel R$197 por demanda manifestada",
   "goal": 98.5,
   "leads": 120,
   "learning": 89.2,
   "life": 35.4,
   "propostas_enviadas": 116,
   "propostas_liberadas": 3,
-  "state": "Pesquisando",
+  "state": "Trabalhando",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "21/12 23:00",
-  "updatedAt": "2026-12-21T23:02:57.085-03:00"
+  "ultima_atividade_em": "21/12 23:10",
+  "updatedAt": "2026-12-21T23:12:53.287-03:00"
 }
