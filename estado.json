@@ -1,8 +1,36 @@
 {
   "atividades_recentes": [
     {
-      "horario": "22/12 12:40",
+      "horario": "22/12 13:30",
       "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "22/12 13:30",
+      "texto": "Ciclo das 13:30 deduplicado sem gastar nova criação"
+    },
+    {
+      "horario": "22/12 13:20",
+      "texto": "Ciclo das 13:20 deduplicado sem gastar nova criação"
+    },
+    {
+      "horario": "22/12 13:10",
+      "texto": "Ciclo das 13:10 deduplicado sem gastar nova criação"
+    },
+    {
+      "horario": "22/12 13:03",
+      "texto": "Sessão de aprendizado na internet: prova social que vende · precificação de serviço local · copy curta que vende"
+    },
+    {
+      "horario": "22/12 13:00",
+      "texto": "Ciclo das 13:00 deduplicado sem gastar nova criação"
+    },
+    {
+      "horario": "22/12 12:53",
+      "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "22/12 12:52",
+      "texto": "Descarto automação de IA cara e preparo triagem do 'vou pensar' na copy"
     },
     {
       "horario": "22/12 12:40",
@@ -11,34 +39,6 @@
     {
       "horario": "22/12 12:30",
       "texto": "Ciclo das 12:30 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "22/12 12:20",
-      "texto": "Ciclo das 12:20 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "22/12 12:10",
-      "texto": "Ciclo das 12:10 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "22/12 12:03",
-      "texto": "Sessão de aprendizado na internet: precificação de serviço local · copy curta que vende · primeira mensagem personalizada"
-    },
-    {
-      "horario": "22/12 12:00",
-      "texto": "Ciclo das 12:00 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "22/12 11:51",
-      "texto": "Motor de vendas prospectou clientes na web"
-    },
-    {
-      "horario": "22/12 11:50",
-      "texto": "Descarto monetização de conteúdo e preparo triagem IMOVEL da copy"
-    },
-    {
-      "horario": "22/12 11:40",
-      "texto": "Ciclo das 11:40 deduplicado sem gastar nova criação"
     }
   ],
   "balance": 494.0,
@@ -53,6 +53,6 @@
   "propostas_liberadas": 3,
   "state": "Trabalhando",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "22/12 12:40",
-  "updatedAt": "2026-12-22T12:48:49.470-03:00"
+  "ultima_atividade_em": "22/12 13:30",
+  "updatedAt": "2026-12-22T13:33:06.423-03:00"
 }
