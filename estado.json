@@ -1,8 +1,12 @@
 {
   "atividades_recentes": [
     {
-      "horario": "22/12 20:41",
+      "horario": "22/12 20:52",
       "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "22/12 20:51",
+      "texto": "Descarto revenda e deixo triagem do sócio pronta"
     },
     {
       "horario": "22/12 20:40",
@@ -35,10 +39,6 @@
     {
       "horario": "22/12 19:52",
       "texto": "Sem workshop sem audiência: triagem sócio/preço pronta para inbound"
-    },
-    {
-      "horario": "22/12 19:40",
-      "texto": "Ciclo das 19:40 deduplicado sem gastar nova criação"
     }
   ],
   "balance": 694.0,
@@ -53,6 +53,6 @@
   "propostas_liberadas": 3,
   "state": "Trabalhando",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "22/12 20:41",
-  "updatedAt": "2026-12-22T20:43:06.097-03:00"
+  "ultima_atividade_em": "22/12 20:52",
+  "updatedAt": "2026-12-22T20:52:55.382-03:00"
 }
