@@ -1,8 +1,16 @@
 {
   "atividades_recentes": [
     {
-      "horario": "22/12 14:01",
+      "horario": "22/12 14:10",
       "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "22/12 14:10",
+      "texto": "Ciclo das 14:10 deduplicado sem gastar nova criação"
+    },
+    {
+      "horario": "22/12 14:04",
+      "texto": "Sessão de aprendizado na internet: dor de salões e barbearias · dor de clínicas de estética · dor de restaurantes e pizzarias"
     },
     {
       "horario": "22/12 14:01",
@@ -31,28 +39,20 @@
     {
       "horario": "22/12 13:10",
       "texto": "Ciclo das 13:10 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "22/12 13:03",
-      "texto": "Sessão de aprendizado na internet: prova social que vende · precificação de serviço local · copy curta que vende"
-    },
-    {
-      "horario": "22/12 13:00",
-      "texto": "Ciclo das 13:00 deduplicado sem gastar nova criação"
     }
   ],
   "balance": 494.0,
   "evolution": 91.9,
   "executando": true,
-  "fazendo_agora": "Pesquisando na internet agora: dor de salões e barbearias · dor de clínicas de estética · dor de restaurantes e pizzarias. Foco: Copy imobiliária para corretores",
+  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Copy imobiliária para corretores",
   "goal": 98.5,
   "leads": 120,
   "learning": 89.2,
   "life": 28.4,
   "propostas_enviadas": 116,
   "propostas_liberadas": 3,
-  "state": "Pesquisando",
+  "state": "Trabalhando",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "22/12 14:01",
-  "updatedAt": "2026-12-22T14:03:01.623-03:00"
+  "ultima_atividade_em": "22/12 14:10",
+  "updatedAt": "2026-12-22T14:12:58.562-03:00"
 }
