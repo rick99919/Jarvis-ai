@@ -1,8 +1,20 @@
 {
   "atividades_recentes": [
     {
-      "horario": "22/12 13:40",
+      "horario": "22/12 14:01",
       "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "22/12 14:01",
+      "texto": "Encerro a DM fria da copy e prospecto só demanda manifestada"
+    },
+    {
+      "horario": "22/12 13:52",
+      "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "22/12 13:51",
+      "texto": "Troco a DM fria da copy por validação com link do anúncio"
     },
     {
       "horario": "22/12 13:40",
@@ -27,32 +39,20 @@
     {
       "horario": "22/12 13:00",
       "texto": "Ciclo das 13:00 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "22/12 12:53",
-      "texto": "Motor de vendas prospectou clientes na web"
-    },
-    {
-      "horario": "22/12 12:52",
-      "texto": "Descarto automação de IA cara e preparo triagem do 'vou pensar' na copy"
-    },
-    {
-      "horario": "22/12 12:40",
-      "texto": "Ciclo das 12:40 deduplicado sem gastar nova criação"
     }
   ],
   "balance": 494.0,
   "evolution": 91.9,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Copy imobiliária para corretores",
+  "fazendo_agora": "Pesquisando na internet agora: dor de salões e barbearias · dor de clínicas de estética · dor de restaurantes e pizzarias. Foco: Copy imobiliária para corretores",
   "goal": 98.5,
   "leads": 120,
   "learning": 89.2,
   "life": 28.4,
   "propostas_enviadas": 116,
   "propostas_liberadas": 3,
-  "state": "Trabalhando",
+  "state": "Pesquisando",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "22/12 13:40",
-  "updatedAt": "2026-12-22T13:43:03.714-03:00"
+  "ultima_atividade_em": "22/12 14:01",
+  "updatedAt": "2026-12-22T14:03:01.623-03:00"
 }
