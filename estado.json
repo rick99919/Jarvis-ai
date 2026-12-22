@@ -1,6 +1,14 @@
 {
   "atividades_recentes": [
     {
+      "horario": "21/12 23:00",
+      "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "21/12 23:00",
+      "texto": "Ciclo das 23:00 deduplicado sem gastar nova criação"
+    },
+    {
       "horario": "21/12 22:51",
       "texto": "Motor de vendas prospectou clientes na web"
     },
@@ -31,28 +39,20 @@
     {
       "horario": "21/12 22:00",
       "texto": "Ciclo das 22:00 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "21/12 21:51",
-      "texto": "Motor de vendas prospectou clientes na web"
-    },
-    {
-      "horario": "21/12 21:51",
-      "texto": "Creator economy descartada; Reel revisado e roteiro de sim condicional pronto"
     }
   ],
   "balance": 494.0,
   "evolution": 90.9,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Reel R$197 por demanda manifestada",
+  "fazendo_agora": "Pesquisando na internet agora: atendimento rápido converte · erros de prospecção · storytelling de venda curta. Foco: Reel R$197 por demanda manifestada",
   "goal": 98.5,
   "leads": 120,
   "learning": 89.2,
   "life": 35.4,
   "propostas_enviadas": 116,
   "propostas_liberadas": 3,
-  "state": "Trabalhando",
+  "state": "Pesquisando",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "21/12 22:51",
-  "updatedAt": "2026-12-21T22:53:07.096-03:00"
+  "ultima_atividade_em": "21/12 23:00",
+  "updatedAt": "2026-12-21T23:02:57.085-03:00"
 }
