@@ -1,8 +1,16 @@
 {
   "atividades_recentes": [
     {
-      "horario": "22/12 12:10",
+      "horario": "22/12 12:30",
       "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "22/12 12:30",
+      "texto": "Ciclo das 12:30 deduplicado sem gastar nova criação"
+    },
+    {
+      "horario": "22/12 12:20",
+      "texto": "Ciclo das 12:20 deduplicado sem gastar nova criação"
     },
     {
       "horario": "22/12 12:10",
@@ -31,14 +39,6 @@
     {
       "horario": "22/12 11:30",
       "texto": "Ciclo das 11:30 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "22/12 11:20",
-      "texto": "Ciclo das 11:20 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "22/12 11:10",
-      "texto": "Ciclo das 11:10 deduplicado sem gastar nova criação"
     }
   ],
   "balance": 494.0,
@@ -53,6 +53,6 @@
   "propostas_liberadas": 3,
   "state": "Trabalhando",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "22/12 12:10",
-  "updatedAt": "2026-12-22T12:12:58.707-03:00"
+  "ultima_atividade_em": "22/12 12:30",
+  "updatedAt": "2026-12-22T12:33:12.603-03:00"
 }
