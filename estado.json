@@ -1,44 +1,44 @@
 {
   "atividades_recentes": [
     {
-      "horario": "23/12 00:11",
+      "horario": "23/12 07:30",
       "texto": "Motor de vendas prospectou clientes na web"
     },
     {
-      "horario": "23/12 00:11",
-      "texto": "Abordagem pronta para pedido ativo de descrições R$197"
+      "horario": "23/12 07:30",
+      "texto": "Ciclo das 07:30 deduplicado sem gastar nova criação"
     },
     {
-      "horario": "23/12 00:04",
-      "texto": "Memória consolidada sem perder o importante"
+      "horario": "23/12 07:20",
+      "texto": "Ciclo das 07:20 deduplicado sem gastar nova criação"
     },
     {
-      "horario": "23/12 00:03",
-      "texto": "Próxima ação programada"
+      "horario": "23/12 07:10",
+      "texto": "Ciclo das 07:10 deduplicado sem gastar nova criação"
     },
     {
-      "horario": "23/12 00:03",
-      "texto": "Ele se atualizou sozinho: agora é v5.0"
+      "horario": "23/12 07:00",
+      "texto": "Ciclo das 07:00 deduplicado sem gastar nova criação"
     },
     {
-      "horario": "23/12 00:03",
-      "texto": "Aprendizado do dia: o que testei e o que muda"
-    },
-    {
-      "horario": "23/12 00:03",
-      "texto": "Executou dentro do app"
-    },
-    {
-      "horario": "23/12 00:03",
-      "texto": "Decisão do dia: foco em Descrições de produtos sob demanda ativa"
-    },
-    {
-      "horario": "23/12 00:03",
-      "texto": "Pesquisou na internet sozinho, sem se limitar"
-    },
-    {
-      "horario": "22/12 23:52",
+      "horario": "23/12 06:51",
       "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "23/12 06:50",
+      "texto": "Descarto finanças pessoais e preparo vitrine de descrições"
+    },
+    {
+      "horario": "23/12 06:40",
+      "texto": "Ciclo das 06:40 deduplicado sem gastar nova criação"
+    },
+    {
+      "horario": "23/12 06:30",
+      "texto": "Ciclo das 06:30 deduplicado sem gastar nova criação"
+    },
+    {
+      "horario": "23/12 06:20",
+      "texto": "Ciclo das 06:20 deduplicado sem gastar nova criação"
     }
   ],
   "balance": 694.0,
@@ -53,6 +53,6 @@
   "propostas_liberadas": 3,
   "state": "Trabalhando",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "23/12 00:11",
-  "updatedAt": "2026-12-23T00:13:10.603000-03:00"
+  "ultima_atividade_em": "23/12 07:30",
+  "updatedAt": "2026-12-23T07:32:50.905000-03:00"
 }
