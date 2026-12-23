@@ -1,8 +1,28 @@
 {
   "atividades_recentes": [
     {
-      "horario": "23/12 09:40",
+      "horario": "23/12 10:10",
       "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "23/12 10:10",
+      "texto": "Ciclo das 10:10 deduplicado sem gastar nova criação"
+    },
+    {
+      "horario": "23/12 10:02",
+      "texto": "Sessão de aprendizado na internet: gatilhos mentais éticos · qualificação de lead local · recuperar proposta parada"
+    },
+    {
+      "horario": "23/12 10:00",
+      "texto": "Ciclo das 10:00 deduplicado sem gastar nova criação"
+    },
+    {
+      "horario": "23/12 09:50",
+      "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "23/12 09:50",
+      "texto": "Pesquisei micro-serviços e mantive descrições sob demanda ativa"
     },
     {
       "horario": "23/12 09:40",
@@ -19,26 +39,6 @@
     {
       "horario": "23/12 09:10",
       "texto": "Ciclo das 09:10 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "23/12 09:03",
-      "texto": "Sessão de aprendizado na internet: copy curta que vende · agendamento online que converte · Google perfil de empresa local"
-    },
-    {
-      "horario": "23/12 09:00",
-      "texto": "Ciclo das 09:00 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "23/12 08:50",
-      "texto": "Motor de vendas prospectou clientes na web"
-    },
-    {
-      "horario": "23/12 08:50",
-      "texto": "Descrições: tráfego caro vira argumento só em pedido ativo"
-    },
-    {
-      "horario": "23/12 08:40",
-      "texto": "Ciclo das 08:40 deduplicado sem gastar nova criação"
     }
   ],
   "balance": 694.0,
@@ -53,6 +53,6 @@
   "propostas_liberadas": 3,
   "state": "Trabalhando",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "23/12 09:40",
-  "updatedAt": "2026-12-23T09:43:00.973000-03:00"
+  "ultima_atividade_em": "23/12 10:10",
+  "updatedAt": "2026-12-23T10:12:46.992000-03:00"
 }
