@@ -1,8 +1,16 @@
 {
   "atividades_recentes": [
     {
-      "horario": "23/12 18:11",
+      "horario": "23/12 18:31",
       "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "23/12 18:31",
+      "texto": "Negociação de descrições pronta para inbound elegível"
+    },
+    {
+      "horario": "23/12 18:21",
+      "texto": "Follow-up descrições: só os links, sem cobrar leitura"
     },
     {
       "horario": "23/12 18:11",
@@ -31,14 +39,6 @@
     {
       "horario": "23/12 17:32",
       "texto": "Aprendeu com resultado real de vendas"
-    },
-    {
-      "horario": "23/12 17:32",
-      "texto": "Negociação da mini identidade pronta para demanda manifestada"
-    },
-    {
-      "horario": "23/12 17:22",
-      "texto": "Follow-up mini identidade com saída fácil e data"
     }
   ],
   "balance": 694.0,
@@ -53,6 +53,6 @@
   "propostas_liberadas": 3,
   "state": "Trabalhando",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "23/12 18:11",
-  "updatedAt": "2026-12-23T18:12:57.937000-03:00"
+  "ultima_atividade_em": "23/12 18:31",
+  "updatedAt": "2026-12-23T18:33:08.798000-03:00"
 }
