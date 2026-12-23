@@ -1,8 +1,32 @@
 {
   "atividades_recentes": [
     {
-      "horario": "23/12 14:30",
+      "horario": "23/12 15:10",
       "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "23/12 15:10",
+      "texto": "Ciclo das 15:10 deduplicado sem gastar nova criação"
+    },
+    {
+      "horario": "23/12 15:03",
+      "texto": "Sessão de aprendizado na internet: primeira mensagem personalizada · horário e cadência de contato · oferta irresistível enxuta"
+    },
+    {
+      "horario": "23/12 15:00",
+      "texto": "Ciclo das 15:00 deduplicado sem gastar nova criação"
+    },
+    {
+      "horario": "23/12 14:52",
+      "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "23/12 14:51",
+      "texto": "Pesquisei creator economy e preparei resposta inbound sem baixar preço"
+    },
+    {
+      "horario": "23/12 14:40",
+      "texto": "Ciclo das 14:40 deduplicado sem gastar nova criação"
     },
     {
       "horario": "23/12 14:30",
@@ -15,30 +39,6 @@
     {
       "horario": "23/12 14:10",
       "texto": "Ciclo das 14:10 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "23/12 14:03",
-      "texto": "Sessão de aprendizado na internet: reativação de cliente sumido · venda consultiva descoberta · negociação sem baixar preço"
-    },
-    {
-      "horario": "23/12 14:01",
-      "texto": "Prospecção elegível de descrições: alvos e mensagem pronta sem DM fria"
-    },
-    {
-      "horario": "23/12 13:52",
-      "texto": "Motor de vendas prospectou clientes na web"
-    },
-    {
-      "horario": "23/12 13:51",
-      "texto": "Pesquisa de social media por nicho e roteiro da sócia nas descrições"
-    },
-    {
-      "horario": "23/12 13:41",
-      "texto": "Roteiro de triagem para pedido manifestado de descrições R$197"
-    },
-    {
-      "horario": "23/12 13:31",
-      "texto": "Negociação descrições R$197 pronta para inbound elegível"
     }
   ],
   "balance": 694.0,
@@ -53,6 +53,6 @@
   "propostas_liberadas": 3,
   "state": "Trabalhando",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "23/12 14:30",
-  "updatedAt": "2026-12-23T14:33:09.756000-03:00"
+  "ultima_atividade_em": "23/12 15:10",
+  "updatedAt": "2026-12-23T15:11:55.742000-03:00"
 }
