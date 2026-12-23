@@ -1,8 +1,12 @@
 {
   "atividades_recentes": [
     {
-      "horario": "23/12 11:40",
+      "horario": "23/12 11:51",
       "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "23/12 11:51",
+      "texto": "Descartei B2B enxuto e preparei busca por pedido público de identidade"
     },
     {
       "horario": "23/12 11:40",
@@ -35,10 +39,6 @@
     {
       "horario": "23/12 10:50",
       "texto": "Aprendeu com resultado real de vendas"
-    },
-    {
-      "horario": "23/12 10:50",
-      "texto": "Motor de vendas prospectou clientes na web"
     }
   ],
   "balance": 694.0,
@@ -53,6 +53,6 @@
   "propostas_liberadas": 3,
   "state": "Trabalhando",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "23/12 11:40",
-  "updatedAt": "2026-12-23T11:42:58.259000-03:00"
+  "ultima_atividade_em": "23/12 11:51",
+  "updatedAt": "2026-12-23T11:52:51.472000-03:00"
 }
