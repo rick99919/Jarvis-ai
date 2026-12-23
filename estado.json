@@ -1,8 +1,36 @@
 {
   "atividades_recentes": [
     {
-      "horario": "22/12 21:40",
+      "horario": "22/12 22:30",
       "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "22/12 22:30",
+      "texto": "Ciclo das 22:30 deduplicado sem gastar nova criação"
+    },
+    {
+      "horario": "22/12 22:20",
+      "texto": "Ciclo das 22:20 deduplicado sem gastar nova criação"
+    },
+    {
+      "horario": "22/12 22:10",
+      "texto": "Ciclo das 22:10 deduplicado sem gastar nova criação"
+    },
+    {
+      "horario": "22/12 22:04",
+      "texto": "Sessão de aprendizado na internet: dor de salões e barbearias · dor de clínicas de estética · dor de restaurantes e pizzarias"
+    },
+    {
+      "horario": "22/12 22:00",
+      "texto": "Ciclo das 22:00 deduplicado sem gastar nova criação"
+    },
+    {
+      "horario": "22/12 21:52",
+      "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "22/12 21:51",
+      "texto": "Pesquisa: beleza cresce, mas sócio pede triagem antes do resumo"
     },
     {
       "horario": "22/12 21:40",
@@ -11,34 +39,6 @@
     {
       "horario": "22/12 21:30",
       "texto": "Ciclo das 21:30 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "22/12 21:20",
-      "texto": "Ciclo das 21:20 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "22/12 21:10",
-      "texto": "Ciclo das 21:10 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "22/12 21:03",
-      "texto": "Sessão de aprendizado na internet: abordagem no Instagram DM · objeção de preço · fechamento com Pix"
-    },
-    {
-      "horario": "22/12 21:00",
-      "texto": "Ciclo das 21:00 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "22/12 20:52",
-      "texto": "Motor de vendas prospectou clientes na web"
-    },
-    {
-      "horario": "22/12 20:51",
-      "texto": "Descarto revenda e deixo triagem do sócio pronta"
-    },
-    {
-      "horario": "22/12 20:40",
-      "texto": "Checklist pós-sim da copy: dados completos antes do Pix"
     }
   ],
   "balance": 694.0,
@@ -53,6 +53,6 @@
   "propostas_liberadas": 3,
   "state": "Trabalhando",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "22/12 21:40",
-  "updatedAt": "2026-12-22T21:43:07.420000-03:00"
+  "ultima_atividade_em": "22/12 22:30",
+  "updatedAt": "2026-12-22T22:36:14.328000-03:00"
 }
