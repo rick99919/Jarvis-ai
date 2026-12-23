@@ -1,12 +1,16 @@
 {
   "atividades_recentes": [
     {
-      "horario": "23/12 11:30",
-      "texto": "Aprendeu com resultado real de vendas"
+      "horario": "23/12 11:40",
+      "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "23/12 11:40",
+      "texto": "Roteiro pós-sim para iniciar as 10 descrições sem reabrir prospecção"
     },
     {
       "horario": "23/12 11:30",
-      "texto": "Motor de vendas prospectou clientes na web"
+      "texto": "Aprendeu com resultado real de vendas"
     },
     {
       "horario": "23/12 11:30",
@@ -35,16 +39,12 @@
     {
       "horario": "23/12 10:50",
       "texto": "Motor de vendas prospectou clientes na web"
-    },
-    {
-      "horario": "23/12 10:50",
-      "texto": "Afiliados não resolvem agora; triagem pronta para descrições"
     }
   ],
   "balance": 694.0,
   "evolution": 91.9,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Aprendeu com resultado real de vendas. Foco: Descrições de produtos sob demanda ativa",
+  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Descrições de produtos sob demanda ativa",
   "goal": 98.5,
   "leads": 120,
   "learning": 89.2,
@@ -52,7 +52,7 @@
   "propostas_enviadas": 116,
   "propostas_liberadas": 3,
   "state": "Trabalhando",
-  "ultima_atividade": "Aprendeu com resultado real de vendas",
-  "ultima_atividade_em": "23/12 11:30",
-  "updatedAt": "2026-12-23T11:32:07.021000-03:00"
+  "ultima_atividade": "Motor de vendas prospectou clientes na web",
+  "ultima_atividade_em": "23/12 11:40",
+  "updatedAt": "2026-12-23T11:42:58.259000-03:00"
 }
