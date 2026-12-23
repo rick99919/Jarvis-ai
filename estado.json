@@ -1,8 +1,20 @@
 {
   "atividades_recentes": [
     {
-      "horario": "23/12 12:11",
+      "horario": "23/12 12:40",
       "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "23/12 12:40",
+      "texto": "Ciclo das 12:40 deduplicado sem gastar nova criação"
+    },
+    {
+      "horario": "23/12 12:32",
+      "texto": "Negociação da mini identidade R$197 pronta para objeções e fechamento"
+    },
+    {
+      "horario": "23/12 12:21",
+      "texto": "Follow-up de mini identidade pronto para elegível, sem DM fria"
     },
     {
       "horario": "23/12 12:10",
@@ -27,18 +39,6 @@
     {
       "horario": "23/12 11:40",
       "texto": "Roteiro pós-sim para iniciar as 10 descrições sem reabrir prospecção"
-    },
-    {
-      "horario": "23/12 11:30",
-      "texto": "Aprendeu com resultado real de vendas"
-    },
-    {
-      "horario": "23/12 11:30",
-      "texto": "Encerro propostas ativas de descrições e deixo negociação pronta para inbound"
-    },
-    {
-      "horario": "23/12 11:20",
-      "texto": "Preparei follow-up diagnóstico para proposta de descrições sem resposta"
     }
   ],
   "balance": 694.0,
@@ -53,6 +53,6 @@
   "propostas_liberadas": 3,
   "state": "Trabalhando",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "23/12 12:11",
-  "updatedAt": "2026-12-23T12:12:48.548000-03:00"
+  "ultima_atividade_em": "23/12 12:40",
+  "updatedAt": "2026-12-23T12:42:57.395000-03:00"
 }
