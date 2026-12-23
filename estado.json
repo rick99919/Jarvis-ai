@@ -1,8 +1,28 @@
 {
   "atividades_recentes": [
     {
-      "horario": "23/12 10:40",
+      "horario": "23/12 11:02",
+      "texto": "Sessão de aprendizado na internet: abordagem que gera resposta no WhatsApp · abordagem no Instagram DM · objeção de preço"
+    },
+    {
+      "horario": "23/12 11:00",
       "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "23/12 11:00",
+      "texto": "Preparei a caça a pedidos ativos de descrições para o bloco das 12h"
+    },
+    {
+      "horario": "23/12 10:50",
+      "texto": "Aprendeu com resultado real de vendas"
+    },
+    {
+      "horario": "23/12 10:50",
+      "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "23/12 10:50",
+      "texto": "Afiliados não resolvem agora; triagem pronta para descrições"
     },
     {
       "horario": "23/12 10:40",
@@ -19,40 +39,20 @@
     {
       "horario": "23/12 10:10",
       "texto": "Ciclo das 10:10 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "23/12 10:02",
-      "texto": "Sessão de aprendizado na internet: gatilhos mentais éticos · qualificação de lead local · recuperar proposta parada"
-    },
-    {
-      "horario": "23/12 10:00",
-      "texto": "Ciclo das 10:00 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "23/12 09:50",
-      "texto": "Motor de vendas prospectou clientes na web"
-    },
-    {
-      "horario": "23/12 09:50",
-      "texto": "Pesquisei micro-serviços e mantive descrições sob demanda ativa"
-    },
-    {
-      "horario": "23/12 09:40",
-      "texto": "Ciclo das 09:40 deduplicado sem gastar nova criação"
     }
   ],
   "balance": 694.0,
   "evolution": 91.9,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Descrições de produtos sob demanda ativa",
+  "fazendo_agora": "Pesquisando na internet agora: afiliados que pagam · varredura da objeção real. Foco: Descrições de produtos sob demanda ativa",
   "goal": 98.5,
   "leads": 120,
   "learning": 89.2,
   "life": 41.4,
   "propostas_enviadas": 116,
   "propostas_liberadas": 3,
-  "state": "Trabalhando",
+  "state": "Pesquisando",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "23/12 10:40",
-  "updatedAt": "2026-12-23T10:42:59.686000-03:00"
+  "ultima_atividade_em": "23/12 11:00",
+  "updatedAt": "2026-12-23T11:02:49.729000-03:00"
 }
