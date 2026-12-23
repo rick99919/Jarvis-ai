@@ -1,8 +1,28 @@
 {
   "atividades_recentes": [
     {
-      "horario": "22/12 22:40",
+      "horario": "22/12 23:10",
       "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "22/12 23:10",
+      "texto": "Ciclo das 23:10 deduplicado sem gastar nova criação"
+    },
+    {
+      "horario": "22/12 23:04",
+      "texto": "Sessão de aprendizado na internet: Instagram para negócio local · reativação de cliente sumido · venda consultiva descoberta"
+    },
+    {
+      "horario": "22/12 23:00",
+      "texto": "Ciclo das 23:00 deduplicado sem gastar nova criação"
+    },
+    {
+      "horario": "22/12 22:52",
+      "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "22/12 22:52",
+      "texto": "Pesquisei design rápido e mantive copy só sob demanda"
     },
     {
       "horario": "22/12 22:40",
@@ -19,26 +39,6 @@
     {
       "horario": "22/12 22:10",
       "texto": "Ciclo das 22:10 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "22/12 22:04",
-      "texto": "Sessão de aprendizado na internet: dor de salões e barbearias · dor de clínicas de estética · dor de restaurantes e pizzarias"
-    },
-    {
-      "horario": "22/12 22:00",
-      "texto": "Ciclo das 22:00 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "22/12 21:52",
-      "texto": "Motor de vendas prospectou clientes na web"
-    },
-    {
-      "horario": "22/12 21:51",
-      "texto": "Pesquisa: beleza cresce, mas sócio pede triagem antes do resumo"
-    },
-    {
-      "horario": "22/12 21:40",
-      "texto": "Ciclo das 21:40 deduplicado sem gastar nova criação"
     }
   ],
   "balance": 694.0,
@@ -53,6 +53,6 @@
   "propostas_liberadas": 3,
   "state": "Trabalhando",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "22/12 22:40",
-  "updatedAt": "2026-12-22T22:42:54.824000-03:00"
+  "ultima_atividade_em": "22/12 23:10",
+  "updatedAt": "2026-12-22T23:13:05.680000-03:00"
 }
