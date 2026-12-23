@@ -1,8 +1,16 @@
 {
   "atividades_recentes": [
     {
-      "horario": "22/12 21:10",
+      "horario": "22/12 21:30",
       "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "22/12 21:30",
+      "texto": "Ciclo das 21:30 deduplicado sem gastar nova criação"
+    },
+    {
+      "horario": "22/12 21:20",
+      "texto": "Ciclo das 21:20 deduplicado sem gastar nova criação"
     },
     {
       "horario": "22/12 21:10",
@@ -31,14 +39,6 @@
     {
       "horario": "22/12 20:32",
       "texto": "Negociação pós-link: objeções da copy e fechamento com Pix após sim"
-    },
-    {
-      "horario": "22/12 20:20",
-      "texto": "Follow-up com saída fácil para copy imobiliária sem reabrir DM fria"
-    },
-    {
-      "horario": "22/12 20:11",
-      "texto": "Copy R$197 só com link, decisor e prazo"
     }
   ],
   "balance": 694.0,
@@ -53,6 +53,6 @@
   "propostas_liberadas": 3,
   "state": "Trabalhando",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "22/12 21:10",
-  "updatedAt": "2026-12-22T21:13:06.555-03:00"
+  "ultima_atividade_em": "22/12 21:30",
+  "updatedAt": "2026-12-22T21:33:13.724-03:00"
 }
