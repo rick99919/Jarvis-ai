@@ -1,8 +1,12 @@
 {
   "atividades_recentes": [
     {
-      "horario": "22/12 21:30",
+      "horario": "22/12 21:40",
       "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "22/12 21:40",
+      "texto": "Ciclo das 21:40 deduplicado sem gastar nova criação"
     },
     {
       "horario": "22/12 21:30",
@@ -35,10 +39,6 @@
     {
       "horario": "22/12 20:40",
       "texto": "Checklist pós-sim da copy: dados completos antes do Pix"
-    },
-    {
-      "horario": "22/12 20:32",
-      "texto": "Negociação pós-link: objeções da copy e fechamento com Pix após sim"
     }
   ],
   "balance": 694.0,
@@ -53,6 +53,6 @@
   "propostas_liberadas": 3,
   "state": "Trabalhando",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "22/12 21:30",
-  "updatedAt": "2026-12-22T21:33:13.724-03:00"
+  "ultima_atividade_em": "22/12 21:40",
+  "updatedAt": "2026-12-22T21:43:07.420000-03:00"
 }
