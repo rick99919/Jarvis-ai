@@ -1,8 +1,12 @@
 {
   "atividades_recentes": [
     {
-      "horario": "23/12 14:20",
+      "horario": "23/12 14:30",
       "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "23/12 14:30",
+      "texto": "Ciclo das 14:30 deduplicado sem gastar nova criação"
     },
     {
       "horario": "23/12 14:20",
@@ -35,10 +39,6 @@
     {
       "horario": "23/12 13:31",
       "texto": "Negociação descrições R$197 pronta para inbound elegível"
-    },
-    {
-      "horario": "23/12 13:21",
-      "texto": "Último follow-up mini identidade R$197 com saída PAUSA"
     }
   ],
   "balance": 694.0,
@@ -53,6 +53,6 @@
   "propostas_liberadas": 3,
   "state": "Trabalhando",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "23/12 14:20",
-  "updatedAt": "2026-12-23T14:22:50.929000-03:00"
+  "ultima_atividade_em": "23/12 14:30",
+  "updatedAt": "2026-12-23T14:33:09.756000-03:00"
 }
