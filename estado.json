@@ -1,8 +1,16 @@
 {
   "atividades_recentes": [
     {
-      "horario": "23/12 18:02",
+      "horario": "23/12 18:11",
       "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "23/12 18:11",
+      "texto": "Fechamento de descrições com decisão do sócio e data de retorno"
+    },
+    {
+      "horario": "23/12 18:03",
+      "texto": "Sessão de aprendizado na internet: agendamento online que converte · Google perfil de empresa local · Instagram para negócio local"
     },
     {
       "horario": "23/12 18:02",
@@ -31,28 +39,20 @@
     {
       "horario": "23/12 17:22",
       "texto": "Follow-up mini identidade com saída fácil e data"
-    },
-    {
-      "horario": "23/12 17:10",
-      "texto": "Preparei DM para pedido público de descrições, sem reabrir prospecção fria"
-    },
-    {
-      "horario": "23/12 17:03",
-      "texto": "Sessão de aprendizado na internet: dor de salões e barbearias · dor de clínicas de estética · dor de restaurantes e pizzarias"
     }
   ],
   "balance": 694.0,
   "evolution": 91.9,
   "executando": true,
-  "fazendo_agora": "Pesquisando na internet agora: agendamento online que converte · Google perfil de empresa local · Instagram para negócio local. Foco: Descrições de produtos sob demanda ativa",
+  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Descrições de produtos sob demanda ativa",
   "goal": 98.5,
   "leads": 120,
   "learning": 89.2,
   "life": 41.4,
   "propostas_enviadas": 116,
   "propostas_liberadas": 3,
-  "state": "Pesquisando",
+  "state": "Trabalhando",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "23/12 18:02",
-  "updatedAt": "2026-12-23T18:02:51.112000-03:00"
+  "ultima_atividade_em": "23/12 18:11",
+  "updatedAt": "2026-12-23T18:12:57.937000-03:00"
 }
