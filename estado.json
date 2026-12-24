@@ -1,44 +1,44 @@
 {
   "atividades_recentes": [
     {
-      "horario": "23/12 18:31",
+      "horario": "23/12 19:30",
       "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "23/12 19:30",
+      "texto": "Ciclo das 19:30 deduplicado sem gastar nova criação"
+    },
+    {
+      "horario": "23/12 19:20",
+      "texto": "Ciclo das 19:20 deduplicado sem gastar nova criação"
+    },
+    {
+      "horario": "23/12 19:10",
+      "texto": "Ciclo das 19:10 deduplicado sem gastar nova criação"
+    },
+    {
+      "horario": "23/12 19:03",
+      "texto": "Sessão de aprendizado na internet: dor de salões e barbearias · dor de clínicas de estética · dor de restaurantes e pizzarias"
+    },
+    {
+      "horario": "23/12 19:00",
+      "texto": "Ciclo das 19:00 deduplicado sem gastar nova criação"
+    },
+    {
+      "horario": "23/12 18:51",
+      "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "23/12 18:51",
+      "texto": "E-book descartado; descrições só com diagnóstico em demanda manifestada"
+    },
+    {
+      "horario": "23/12 18:40",
+      "texto": "Ciclo das 18:40 deduplicado sem gastar nova criação"
     },
     {
       "horario": "23/12 18:31",
       "texto": "Negociação de descrições pronta para inbound elegível"
-    },
-    {
-      "horario": "23/12 18:21",
-      "texto": "Follow-up descrições: só os links, sem cobrar leitura"
-    },
-    {
-      "horario": "23/12 18:11",
-      "texto": "Fechamento de descrições com decisão do sócio e data de retorno"
-    },
-    {
-      "horario": "23/12 18:03",
-      "texto": "Sessão de aprendizado na internet: agendamento online que converte · Google perfil de empresa local · Instagram para negócio local"
-    },
-    {
-      "horario": "23/12 18:02",
-      "texto": "Encerro a DM fria da mini identidade e preparo fila só de pedido manifestado"
-    },
-    {
-      "horario": "23/12 17:53",
-      "texto": "Motor de vendas prospectou clientes na web"
-    },
-    {
-      "horario": "23/12 17:52",
-      "texto": "Objeção de sócia na mini identidade: resumo repassável sem baixar preço"
-    },
-    {
-      "horario": "23/12 17:41",
-      "texto": "Vitrine 19h para gerar pedido de mini identidade sem DM fria"
-    },
-    {
-      "horario": "23/12 17:32",
-      "texto": "Aprendeu com resultado real de vendas"
     }
   ],
   "balance": 694.0,
@@ -53,6 +53,6 @@
   "propostas_liberadas": 3,
   "state": "Trabalhando",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "23/12 18:31",
-  "updatedAt": "2026-12-23T18:33:08.798000-03:00"
+  "ultima_atividade_em": "23/12 19:30",
+  "updatedAt": "2026-12-23T19:32:58.423000-03:00"
 }
