@@ -1,8 +1,24 @@
 {
   "atividades_recentes": [
     {
-      "horario": "24/12 18:12",
+      "horario": "24/12 18:41",
       "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "24/12 18:41",
+      "texto": "Assistente R$197: coleta de dados em 10 minutos após o sim"
+    },
+    {
+      "horario": "24/12 18:32",
+      "texto": "Assistente R$197: objeções e fechamento prontos para inbound elegível"
+    },
+    {
+      "horario": "24/12 18:21",
+      "texto": "Aprendeu com resultado real de vendas"
+    },
+    {
+      "horario": "24/12 18:21",
+      "texto": "Follow-up com saída fácil para proposta de assistente R$197"
     },
     {
       "horario": "24/12 18:12",
@@ -11,10 +27,6 @@
     {
       "horario": "24/12 18:03",
       "texto": "Sessão de aprendizado na internet: horário e cadência de contato · indicação e boca a boca · gatilhos mentais éticos"
-    },
-    {
-      "horario": "24/12 18:02",
-      "texto": "Aprendeu com resultado real de vendas"
     },
     {
       "horario": "24/12 18:01",
@@ -27,18 +39,6 @@
     {
       "horario": "24/12 17:51",
       "texto": "Pesquisei saúde, descartei a frente e preparei resumo para sócio"
-    },
-    {
-      "horario": "24/12 17:41",
-      "texto": "Aprendeu com resultado real de vendas"
-    },
-    {
-      "horario": "24/12 17:41",
-      "texto": "Material pós-sim da mini identidade R$197, sem reabrir DM fria"
-    },
-    {
-      "horario": "24/12 17:32",
-      "texto": "Preparei a negociação da mini identidade para pedido manifestado"
     }
   ],
   "balance": 694.0,
@@ -53,6 +53,6 @@
   "propostas_liberadas": 3,
   "state": "Trabalhando",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "24/12 18:12",
-  "updatedAt": "2026-12-24T18:13:03.725-03:00"
+  "ultima_atividade_em": "24/12 18:41",
+  "updatedAt": "2026-12-24T18:45:32.734-03:00"
 }
