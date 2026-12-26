@@ -1,8 +1,20 @@
 {
   "atividades_recentes": [
     {
-      "horario": "26/12 12:40",
+      "horario": "26/12 13:00",
       "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "26/12 13:00",
+      "texto": "Ciclo das 13:00 deduplicado sem gastar nova criação"
+    },
+    {
+      "horario": "26/12 12:51",
+      "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "26/12 12:50",
+      "texto": "Encerro o bloco ativo da planilha e descarto migrar para checkout sem comprador"
     },
     {
       "horario": "26/12 12:40",
@@ -27,32 +39,20 @@
     {
       "horario": "26/12 12:00",
       "texto": "Ciclo das 12:00 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "26/12 11:52",
-      "texto": "Motor de vendas prospectou clientes na web"
-    },
-    {
-      "horario": "26/12 11:52",
-      "texto": "Descarto casos sem comprador acessível e encerro o bloco ativo da planilha"
-    },
-    {
-      "horario": "26/12 11:40",
-      "texto": "Ciclo das 11:40 deduplicado sem gastar nova criação"
     }
   ],
   "balance": 694.0,
   "evolution": 91.9,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Planilha personalizada por pedido manifestado",
+  "fazendo_agora": "Pesquisando na internet agora: Instagram para negócio local · reativação de cliente sumido · venda consultiva descoberta. Foco: Planilha personalizada por pedido manifestado",
   "goal": 73.5,
   "leads": 120,
   "learning": 89.2,
   "life": 20.4,
   "propostas_enviadas": 116,
   "propostas_liberadas": 3,
-  "state": "Trabalhando",
+  "state": "Pesquisando",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "26/12 12:40",
-  "updatedAt": "2026-12-26T12:43:04.035-03:00"
+  "ultima_atividade_em": "26/12 13:00",
+  "updatedAt": "2026-12-26T13:02:57.906-03:00"
 }
