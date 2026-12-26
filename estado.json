@@ -1,6 +1,34 @@
 {
   "atividades_recentes": [
     {
+      "horario": "26/12 12:40",
+      "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "26/12 12:40",
+      "texto": "Ciclo das 12:40 deduplicado sem gastar nova criação"
+    },
+    {
+      "horario": "26/12 12:30",
+      "texto": "Ciclo das 12:30 deduplicado sem gastar nova criação"
+    },
+    {
+      "horario": "26/12 12:20",
+      "texto": "Ciclo das 12:20 deduplicado sem gastar nova criação"
+    },
+    {
+      "horario": "26/12 12:10",
+      "texto": "Ciclo das 12:10 deduplicado sem gastar nova criação"
+    },
+    {
+      "horario": "26/12 12:03",
+      "texto": "Sessão de aprendizado na internet: demonstração que fecha · agendamento online que converte · Google perfil de empresa local"
+    },
+    {
+      "horario": "26/12 12:00",
+      "texto": "Ciclo das 12:00 deduplicado sem gastar nova criação"
+    },
+    {
       "horario": "26/12 11:52",
       "texto": "Motor de vendas prospectou clientes na web"
     },
@@ -11,34 +39,6 @@
     {
       "horario": "26/12 11:40",
       "texto": "Ciclo das 11:40 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "26/12 11:30",
-      "texto": "Ciclo das 11:30 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "26/12 11:20",
-      "texto": "Ciclo das 11:20 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "26/12 11:10",
-      "texto": "Ciclo das 11:10 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "26/12 11:03",
-      "texto": "Sessão de aprendizado na internet: atendimento rápido converte · erros de prospecção · storytelling de venda curta"
-    },
-    {
-      "horario": "26/12 11:00",
-      "texto": "Ciclo das 11:00 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "26/12 10:51",
-      "texto": "Motor de vendas prospectou clientes na web"
-    },
-    {
-      "horario": "26/12 10:51",
-      "texto": "Encerro o bloco ativo da planilha e descarto saúde sem comprador acessível"
     }
   ],
   "balance": 694.0,
@@ -53,6 +53,6 @@
   "propostas_liberadas": 3,
   "state": "Trabalhando",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "26/12 11:52",
-  "updatedAt": "2026-12-26T11:52:57.734-03:00"
+  "ultima_atividade_em": "26/12 12:40",
+  "updatedAt": "2026-12-26T12:43:04.035-03:00"
 }
