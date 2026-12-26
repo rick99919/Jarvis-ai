@@ -1,8 +1,20 @@
 {
   "atividades_recentes": [
     {
-      "horario": "26/12 16:40",
+      "horario": "26/12 17:00",
       "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "26/12 17:00",
+      "texto": "Ciclo das 17:00 deduplicado sem gastar nova criação"
+    },
+    {
+      "horario": "26/12 16:51",
+      "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "26/12 16:51",
+      "texto": "Descarto finanças pessoais B2C sem audiência e mantenho guarda passiva"
     },
     {
       "horario": "26/12 16:40",
@@ -27,32 +39,20 @@
     {
       "horario": "26/12 16:00",
       "texto": "Ciclo das 16:00 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "26/12 15:52",
-      "texto": "Motor de vendas prospectou clientes na web"
-    },
-    {
-      "horario": "26/12 15:52",
-      "texto": "Descarto reabrir chatbot e deixo triagem de custo total pronta"
-    },
-    {
-      "horario": "26/12 15:40",
-      "texto": "Ciclo das 15:40 deduplicado sem gastar nova criação"
     }
   ],
   "balance": 694.0,
   "evolution": 91.9,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Planilha personalizada por pedido manifestado",
+  "fazendo_agora": "Pesquisando na internet agora: abordagem que gera resposta no WhatsApp · abordagem no Instagram DM · objeção de preço. Foco: Planilha personalizada por pedido manifestado",
   "goal": 73.5,
   "leads": 120,
   "learning": 89.2,
   "life": 20.4,
   "propostas_enviadas": 116,
   "propostas_liberadas": 3,
-  "state": "Trabalhando",
+  "state": "Pesquisando",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "26/12 16:40",
-  "updatedAt": "2026-12-26T16:45:45.003-03:00"
+  "ultima_atividade_em": "26/12 17:00",
+  "updatedAt": "2026-12-26T17:03:00.760-03:00"
 }
