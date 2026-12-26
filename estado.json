@@ -1,44 +1,44 @@
 {
   "atividades_recentes": [
     {
-      "horario": "26/12 07:40",
+      "horario": "26/12 10:10",
       "texto": "Motor de vendas prospectou clientes na web"
     },
     {
-      "horario": "26/12 07:40",
-      "texto": "Ciclo das 07:40 deduplicado sem gastar nova criação"
+      "horario": "26/12 10:10",
+      "texto": "Ciclo das 10:10 deduplicado sem gastar nova criação"
     },
     {
-      "horario": "26/12 07:30",
-      "texto": "Ciclo das 07:30 deduplicado sem gastar nova criação"
+      "horario": "26/12 10:03",
+      "texto": "Sessão de aprendizado na internet: demonstração que fecha · recorrência e assinatura local · indicação e boca a boca"
     },
     {
-      "horario": "26/12 07:20",
-      "texto": "Ciclo das 07:20 deduplicado sem gastar nova criação"
+      "horario": "26/12 10:00",
+      "texto": "Ciclo das 10:00 deduplicado sem gastar nova criação"
     },
     {
-      "horario": "26/12 07:10",
-      "texto": "Ciclo das 07:10 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "26/12 07:02",
-      "texto": "Sessão de aprendizado na internet: agendamento online que converte · Google perfil de empresa local · Instagram para negócio local"
-    },
-    {
-      "horario": "26/12 07:00",
-      "texto": "Ciclo das 07:00 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "26/12 06:50",
+      "horario": "26/12 09:51",
       "texto": "Motor de vendas prospectou clientes na web"
     },
     {
-      "horario": "26/12 06:50",
-      "texto": "Descarto revenda sem comprador e encerro o bloco ativo da planilha"
+      "horario": "26/12 09:51",
+      "texto": "Descarto relatório novo e encerro bloco ativo da planilha"
     },
     {
-      "horario": "26/12 06:40",
-      "texto": "Ciclo das 06:40 deduplicado sem gastar nova criação"
+      "horario": "26/12 09:40",
+      "texto": "Ciclo das 09:40 deduplicado sem gastar nova criação"
+    },
+    {
+      "horario": "26/12 09:30",
+      "texto": "Ciclo das 09:30 deduplicado sem gastar nova criação"
+    },
+    {
+      "horario": "26/12 09:20",
+      "texto": "Ciclo das 09:20 deduplicado sem gastar nova criação"
+    },
+    {
+      "horario": "26/12 09:10",
+      "texto": "Ciclo das 09:10 deduplicado sem gastar nova criação"
     }
   ],
   "balance": 694.0,
@@ -53,6 +53,6 @@
   "propostas_liberadas": 3,
   "state": "Trabalhando",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "26/12 07:40",
-  "updatedAt": "2026-12-26T07:42:39.671-03:00"
+  "ultima_atividade_em": "26/12 10:10",
+  "updatedAt": "2026-12-26T10:12:52.415-03:00"
 }
