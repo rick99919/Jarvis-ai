@@ -1,8 +1,24 @@
 {
   "atividades_recentes": [
     {
-      "horario": "26/12 14:00",
+      "horario": "26/12 14:30",
       "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "26/12 14:30",
+      "texto": "Ciclo das 14:30 deduplicado sem gastar nova criação"
+    },
+    {
+      "horario": "26/12 14:20",
+      "texto": "Ciclo das 14:20 deduplicado sem gastar nova criação"
+    },
+    {
+      "horario": "26/12 14:10",
+      "texto": "Ciclo das 14:10 deduplicado sem gastar nova criação"
+    },
+    {
+      "horario": "26/12 14:03",
+      "texto": "Sessão de aprendizado na internet: negociação sem baixar preço · horário e cadência de contato · oferta irresistível enxuta"
     },
     {
       "horario": "26/12 14:00",
@@ -23,36 +39,20 @@
     {
       "horario": "26/12 13:30",
       "texto": "Ciclo das 13:30 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "26/12 13:20",
-      "texto": "Ciclo das 13:20 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "26/12 13:10",
-      "texto": "Ciclo das 13:10 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "26/12 13:03",
-      "texto": "Sessão de aprendizado na internet: Instagram para negócio local · reativação de cliente sumido · venda consultiva descoberta"
-    },
-    {
-      "horario": "26/12 13:00",
-      "texto": "Ciclo das 13:00 deduplicado sem gastar nova criação"
     }
   ],
   "balance": 694.0,
   "evolution": 91.9,
   "executando": true,
-  "fazendo_agora": "Pesquisando na internet agora: negociação sem baixar preço · horário e cadência de contato · oferta irresistível enxuta. Foco: Planilha personalizada por pedido manifestado",
+  "fazendo_agora": "Acabou de executar: Motor de vendas prospectou clientes na web. Foco: Planilha personalizada por pedido manifestado",
   "goal": 73.5,
   "leads": 120,
   "learning": 89.2,
   "life": 20.4,
   "propostas_enviadas": 116,
   "propostas_liberadas": 3,
-  "state": "Pesquisando",
+  "state": "Trabalhando",
   "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "26/12 14:00",
-  "updatedAt": "2026-12-26T14:03:21.189-03:00"
+  "ultima_atividade_em": "26/12 14:30",
+  "updatedAt": "2026-12-26T14:32:55.414-03:00"
 }
