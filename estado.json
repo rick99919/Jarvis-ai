@@ -1,8 +1,24 @@
 {
   "atividades_recentes": [
     {
-      "horario": "27/12 14:02",
+      "horario": "27/12 14:31",
       "texto": "Aprendeu com resultado real de vendas"
+    },
+    {
+      "horario": "27/12 14:31",
+      "texto": "Negociação R$97 só pós-resposta: objeções e fechamento Pix"
+    },
+    {
+      "horario": "27/12 14:22",
+      "texto": "Encerro a busca ativa do R$97 e deixo follow-up só pós-resposta"
+    },
+    {
+      "horario": "27/12 14:11",
+      "texto": "Encerro a busca ativa do R$97 e deixo resposta inbound pronta"
+    },
+    {
+      "horario": "27/12 14:03",
+      "texto": "Sessão de aprendizado na internet: abordagem que gera resposta no WhatsApp · abordagem no Instagram DM · objeção de preço"
     },
     {
       "horario": "27/12 14:01",
@@ -23,36 +39,20 @@
     {
       "horario": "27/12 13:31",
       "texto": "Negociação R$97 pronta: objeção tratada e Pix no sim"
-    },
-    {
-      "horario": "27/12 13:21",
-      "texto": "Follow-up fecha/mostra para proposta R$97 sem resposta"
-    },
-    {
-      "horario": "27/12 13:11",
-      "texto": "Reviso a fila R$97: só microcriadora de beleza solo com nota 8/10"
-    },
-    {
-      "horario": "27/12 13:03",
-      "texto": "Sessão de aprendizado na internet: storytelling de venda curta · qualificação de lead local · recuperar proposta parada"
-    },
-    {
-      "horario": "27/12 13:01",
-      "texto": "Defini os alvos inbound R$97 e a mensagem pós-OFERTA"
     }
   ],
   "balance": 854.0,
   "evolution": 91.9,
   "executando": true,
-  "fazendo_agora": "Pesquisando na internet agora: abordagem que gera resposta no WhatsApp · abordagem no Instagram DM · objeção de preço. Foco: Oferta vendável para microcriador",
+  "fazendo_agora": "Acabou de executar: Aprendeu com resultado real de vendas. Foco: Oferta vendável para microcriador",
   "goal": 97.0,
   "leads": 124,
   "learning": 89.2,
   "life": 29.4,
   "propostas_enviadas": 116,
   "propostas_liberadas": 6,
-  "state": "Pesquisando",
+  "state": "Trabalhando",
   "ultima_atividade": "Aprendeu com resultado real de vendas",
-  "ultima_atividade_em": "27/12 14:02",
-  "updatedAt": "2026-12-27T14:03:00.078-03:00"
+  "ultima_atividade_em": "27/12 14:31",
+  "updatedAt": "2026-12-27T14:32:57.020-03:00"
 }
