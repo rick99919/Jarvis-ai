@@ -1,8 +1,32 @@
 {
   "atividades_recentes": [
     {
-      "horario": "27/12 12:32",
+      "horario": "27/12 13:11",
       "texto": "Aprendeu com resultado real de vendas"
+    },
+    {
+      "horario": "27/12 13:11",
+      "texto": "Reviso a fila R$97: só microcriadora de beleza solo com nota 8/10"
+    },
+    {
+      "horario": "27/12 13:03",
+      "texto": "Sessão de aprendizado na internet: storytelling de venda curta · qualificação de lead local · recuperar proposta parada"
+    },
+    {
+      "horario": "27/12 13:01",
+      "texto": "Defini os alvos inbound R$97 e a mensagem pós-OFERTA"
+    },
+    {
+      "horario": "27/12 12:51",
+      "texto": "Aprendeu com resultado real de vendas"
+    },
+    {
+      "horario": "27/12 12:51",
+      "texto": "Reviso a oferta R$97: vitrine para quem ensina e quer monetizar"
+    },
+    {
+      "horario": "27/12 12:42",
+      "texto": "Troco a fila de DM por vitrine inbound do R$97"
     },
     {
       "horario": "27/12 12:32",
@@ -15,30 +39,6 @@
     {
       "horario": "27/12 12:10",
       "texto": "Ciclo das 12:10 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "27/12 12:04",
-      "texto": "Sessão de aprendizado na internet: objeção já tenho · atendimento rápido converte · erros de prospecção"
-    },
-    {
-      "horario": "27/12 12:00",
-      "texto": "Ciclo das 12:00 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "27/12 11:51",
-      "texto": "Descarto packs de prompts e preparo resumo ao sócio para as 12h"
-    },
-    {
-      "horario": "27/12 11:40",
-      "texto": "Ciclo das 11:40 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "27/12 11:30",
-      "texto": "Ciclo das 11:30 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "27/12 11:20",
-      "texto": "Ciclo das 11:20 deduplicado sem gastar nova criação"
     }
   ],
   "balance": 854.0,
@@ -53,6 +53,6 @@
   "propostas_liberadas": 6,
   "state": "Trabalhando",
   "ultima_atividade": "Aprendeu com resultado real de vendas",
-  "ultima_atividade_em": "27/12 12:32",
-  "updatedAt": "2026-12-27T12:32:59.399-03:00"
+  "ultima_atividade_em": "27/12 13:11",
+  "updatedAt": "2026-12-27T13:18:02.227-03:00"
 }
