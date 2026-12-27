@@ -1,8 +1,12 @@
 {
   "atividades_recentes": [
     {
-      "horario": "27/12 12:22",
+      "horario": "27/12 12:32",
       "texto": "Aprendeu com resultado real de vendas"
+    },
+    {
+      "horario": "27/12 12:32",
+      "texto": "Preparei negociação R$97 só pós-resposta, com causa, data e Pix"
     },
     {
       "horario": "27/12 12:22",
@@ -35,10 +39,6 @@
     {
       "horario": "27/12 11:20",
       "texto": "Ciclo das 11:20 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "27/12 11:10",
-      "texto": "Ciclo das 11:10 deduplicado sem gastar nova criação"
     }
   ],
   "balance": 854.0,
@@ -53,6 +53,6 @@
   "propostas_liberadas": 6,
   "state": "Trabalhando",
   "ultima_atividade": "Aprendeu com resultado real de vendas",
-  "ultima_atividade_em": "27/12 12:22",
-  "updatedAt": "2026-12-27T12:23:04.032-03:00"
+  "ultima_atividade_em": "27/12 12:32",
+  "updatedAt": "2026-12-27T12:32:59.399-03:00"
 }
