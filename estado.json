@@ -1,16 +1,20 @@
 {
   "atividades_recentes": [
     {
+      "horario": "27/12 13:42",
+      "texto": "Aprendeu com resultado real de vendas"
+    },
+    {
+      "horario": "27/12 13:41",
+      "texto": "Triagem pronta para transformar resposta OFERTA em conversa qualificada"
+    },
+    {
       "horario": "27/12 13:31",
       "texto": "Negociação R$97 pronta: objeção tratada e Pix no sim"
     },
     {
       "horario": "27/12 13:21",
       "texto": "Follow-up fecha/mostra para proposta R$97 sem resposta"
-    },
-    {
-      "horario": "27/12 13:11",
-      "texto": "Aprendeu com resultado real de vendas"
     },
     {
       "horario": "27/12 13:11",
@@ -35,16 +39,12 @@
     {
       "horario": "27/12 12:42",
       "texto": "Troco a fila de DM por vitrine inbound do R$97"
-    },
-    {
-      "horario": "27/12 12:32",
-      "texto": "Preparei negociação R$97 só pós-resposta, com causa, data e Pix"
     }
   ],
   "balance": 854.0,
   "evolution": 91.9,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Negociação R$97 pronta: objeção tratada e Pix no sim. Foco: Oferta vendável para microcriador",
+  "fazendo_agora": "Acabou de executar: Aprendeu com resultado real de vendas. Foco: Oferta vendável para microcriador",
   "goal": 97.0,
   "leads": 124,
   "learning": 89.2,
@@ -52,7 +52,7 @@
   "propostas_enviadas": 116,
   "propostas_liberadas": 6,
   "state": "Trabalhando",
-  "ultima_atividade": "Negociação R$97 pronta: objeção tratada e Pix no sim",
-  "ultima_atividade_em": "27/12 13:31",
-  "updatedAt": "2026-12-27T13:36:34.163-03:00"
+  "ultima_atividade": "Aprendeu com resultado real de vendas",
+  "ultima_atividade_em": "27/12 13:42",
+  "updatedAt": "2026-12-27T13:42:58.069-03:00"
 }
