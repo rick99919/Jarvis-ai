@@ -1,6 +1,14 @@
 {
   "atividades_recentes": [
     {
+      "horario": "27/12 01:40",
+      "texto": "Qualificação em 3 perguntas antes da proposta R$97"
+    },
+    {
+      "horario": "27/12 01:32",
+      "texto": "Negociação R$97 pronta: objeções e fechamento com Pix"
+    },
+    {
       "horario": "27/12 01:21",
       "texto": "Follow-up de triagem para proposta R$97 sem resposta"
     },
@@ -31,28 +39,20 @@
     {
       "horario": "27/12 00:52",
       "texto": "Motor de vendas prospectou clientes na web"
-    },
-    {
-      "horario": "27/12 00:51",
-      "texto": "Pesquisei planilha e objeção; preparei triagem sem desconto para microcriador"
-    },
-    {
-      "horario": "27/12 00:40",
-      "texto": "Criei o fechamento em 3 perguntas para o microcriador que pediu monetizar"
     }
   ],
-  "balance": 694.0,
+  "balance": 854.0,
   "evolution": 91.9,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Follow-up de triagem para proposta R$97 sem resposta. Foco: Oferta vendável para microcriador",
+  "fazendo_agora": "Acabou de executar: Qualificação em 3 perguntas antes da proposta R$97. Foco: Oferta vendável para microcriador",
   "goal": 97.0,
   "leads": 124,
   "learning": 89.2,
-  "life": 13.4,
+  "life": 29.4,
   "propostas_enviadas": 116,
   "propostas_liberadas": 6,
   "state": "Trabalhando",
-  "ultima_atividade": "Follow-up de triagem para proposta R$97 sem resposta",
-  "ultima_atividade_em": "27/12 01:21",
-  "updatedAt": "2026-12-27T01:29:04.944-03:00"
+  "ultima_atividade": "Qualificação em 3 perguntas antes da proposta R$97",
+  "ultima_atividade_em": "27/12 01:40",
+  "updatedAt": "2026-12-27T01:42:47.559-03:00"
 }
