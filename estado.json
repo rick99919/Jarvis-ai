@@ -1,8 +1,16 @@
 {
   "atividades_recentes": [
     {
-      "horario": "27/12 19:11",
+      "horario": "27/12 19:30",
+      "texto": "Negociação R$97 pós-proposta: objeções e fechamento no Pix"
+    },
+    {
+      "horario": "27/12 19:20",
       "texto": "Aprendeu com resultado real de vendas"
+    },
+    {
+      "horario": "27/12 19:20",
+      "texto": "Preparei follow-up final com resumo para repassar e saída fácil"
     },
     {
       "horario": "27/12 19:11",
@@ -31,20 +39,12 @@
     {
       "horario": "27/12 18:30",
       "texto": "Ciclo das 18:30 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "27/12 18:20",
-      "texto": "Ciclo das 18:20 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "27/12 18:10",
-      "texto": "Ciclo das 18:10 deduplicado sem gastar nova criação"
     }
   ],
   "balance": 854.0,
   "evolution": 91.9,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Aprendeu com resultado real de vendas. Foco: Oferta vendável para microcriador",
+  "fazendo_agora": "Acabou de executar: Negociação R$97 pós-proposta: objeções e fechamento no Pix. Foco: Oferta vendável para microcriador",
   "goal": 97.0,
   "leads": 124,
   "learning": 89.2,
@@ -52,7 +52,7 @@
   "propostas_enviadas": 116,
   "propostas_liberadas": 6,
   "state": "Trabalhando",
-  "ultima_atividade": "Aprendeu com resultado real de vendas",
-  "ultima_atividade_em": "27/12 19:11",
-  "updatedAt": "2026-12-27T19:19:52.070-03:00"
+  "ultima_atividade": "Negociação R$97 pós-proposta: objeções e fechamento no Pix",
+  "ultima_atividade_em": "27/12 19:30",
+  "updatedAt": "2026-12-27T19:33:02.430-03:00"
 }
