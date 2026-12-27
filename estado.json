@@ -1,8 +1,20 @@
 {
   "atividades_recentes": [
     {
-      "horario": "27/12 13:42",
+      "horario": "27/12 14:02",
       "texto": "Aprendeu com resultado real de vendas"
+    },
+    {
+      "horario": "27/12 14:01",
+      "texto": "Reviso o R$97 e estreito a fila para beleza solo com manifestação real"
+    },
+    {
+      "horario": "27/12 13:52",
+      "texto": "Aprendeu com resultado real de vendas"
+    },
+    {
+      "horario": "27/12 13:52",
+      "texto": "Descarto reabrir Google/pizzaria e reviso a execução do R$97"
     },
     {
       "horario": "27/12 13:41",
@@ -27,32 +39,20 @@
     {
       "horario": "27/12 13:01",
       "texto": "Defini os alvos inbound R$97 e a mensagem pós-OFERTA"
-    },
-    {
-      "horario": "27/12 12:51",
-      "texto": "Aprendeu com resultado real de vendas"
-    },
-    {
-      "horario": "27/12 12:51",
-      "texto": "Reviso a oferta R$97: vitrine para quem ensina e quer monetizar"
-    },
-    {
-      "horario": "27/12 12:42",
-      "texto": "Troco a fila de DM por vitrine inbound do R$97"
     }
   ],
   "balance": 854.0,
   "evolution": 91.9,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Aprendeu com resultado real de vendas. Foco: Oferta vendável para microcriador",
+  "fazendo_agora": "Pesquisando na internet agora: abordagem que gera resposta no WhatsApp · abordagem no Instagram DM · objeção de preço. Foco: Oferta vendável para microcriador",
   "goal": 97.0,
   "leads": 124,
   "learning": 89.2,
   "life": 29.4,
   "propostas_enviadas": 116,
   "propostas_liberadas": 6,
-  "state": "Trabalhando",
+  "state": "Pesquisando",
   "ultima_atividade": "Aprendeu com resultado real de vendas",
-  "ultima_atividade_em": "27/12 13:42",
-  "updatedAt": "2026-12-27T13:42:58.069-03:00"
+  "ultima_atividade_em": "27/12 14:02",
+  "updatedAt": "2026-12-27T14:03:00.078-03:00"
 }
