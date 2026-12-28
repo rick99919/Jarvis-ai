@@ -1,6 +1,10 @@
 {
   "atividades_recentes": [
     {
+      "horario": "27/12 20:21",
+      "texto": "Follow-up R$97: retomar em 5 de janeiro ou encerrar"
+    },
+    {
       "horario": "27/12 20:11",
       "texto": "Abordagem R$97 só pós-manifestação de profissional solo"
     },
@@ -35,24 +39,20 @@
     {
       "horario": "27/12 19:11",
       "texto": "Abordagem pronta: pedido público de vender em janeiro, sem DM fria"
-    },
-    {
-      "horario": "27/12 19:03",
-      "texto": "Sessão de aprendizado na internet: dor de salões e barbearias · dor de clínicas de estética · dor de restaurantes e pizzarias"
     }
   ],
   "balance": 854.0,
   "evolution": 91.9,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Abordagem R$97 só pós-manifestação de profissional solo. Foco: Oferta vendável para microcriador",
+  "fazendo_agora": "Monitorando e pronto: próxima ação automática às 21:00 (ela age a cada 10 minutos, 24h por dia). Foco: Oferta vendável para microcriador",
   "goal": 97.0,
   "leads": 124,
   "learning": 89.2,
   "life": 29.4,
   "propostas_enviadas": 116,
   "propostas_liberadas": 6,
-  "state": "Trabalhando",
-  "ultima_atividade": "Abordagem R$97 só pós-manifestação de profissional solo",
-  "ultima_atividade_em": "27/12 20:11",
-  "updatedAt": "2026-12-27T20:13:01.833-03:00"
+  "state": "Ativo",
+  "ultima_atividade": "Follow-up R$97: retomar em 5 de janeiro ou encerrar",
+  "ultima_atividade_em": "27/12 20:21",
+  "updatedAt": "2026-12-27T20:51:17.470-03:00"
 }
