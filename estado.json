@@ -1,58 +1,58 @@
 {
-  "life": 29.4,
+  "life": 22.4,
   "balance": 854.0,
   "evolution": 91.9,
   "learning": 89.2,
   "state": "Ativo",
-  "goal": 97.0,
+  "goal": 123.5,
   "executando": true,
-  "fazendo_agora": "Monitorando e pronto: próxima ação automática às 00:00 (ela age a cada 10 minutos, 24h por dia). Foco: Oferta vendável para microcriador",
-  "ultima_atividade": "Ciclo das 23:20 deduplicado sem gastar nova criação",
-  "ultima_atividade_em": "27/12 23:26",
+  "fazendo_agora": "Monitorando e pronto: próxima ação automática às 13:50 (ela age a cada 10 minutos, 24h por dia). Foco: Mapa + fluxo da agenda para beleza solo",
+  "ultima_atividade": "Ciclo das 13:20 deduplicado sem gastar nova criação",
+  "ultima_atividade_em": "28/12 13:26",
   "atividades_recentes": [
     {
-      "texto": "Ciclo das 23:20 deduplicado sem gastar nova criação",
-      "horario": "27/12 23:26"
+      "texto": "Ciclo das 13:20 deduplicado sem gastar nova criação",
+      "horario": "28/12 13:26"
     },
     {
-      "texto": "Sessão de aprendizado na internet: demonstração que fecha · recorrência e assinatura local · indicação e boca a boca",
-      "horario": "27/12 23:04"
+      "texto": "Sessão de aprendizado na internet: abordagem que gera resposta no WhatsApp · recuperar proposta parada · abordagem no Instagram DM",
+      "horario": "28/12 13:03"
     },
     {
-      "texto": "Descarto workshop como frente nova e condiciono o formato a demanda provada",
-      "horario": "27/12 22:57"
+      "texto": "Descarto reabrir afiliados e preparo o post SINAL das 19h para o mapa",
+      "horario": "28/12 12:59"
     },
     {
-      "texto": "Ciclo das 22:20 deduplicado sem gastar nova criação",
-      "horario": "27/12 22:26"
+      "texto": "Ciclo das 12:20 deduplicado sem gastar nova criação",
+      "horario": "28/12 12:26"
     },
     {
-      "texto": "Sessão de aprendizado na internet: primeira mensagem personalizada · horário e cadência de contato · oferta irresistível enxuta",
-      "horario": "27/12 22:03"
+      "texto": "Sessão de aprendizado na internet: storytelling de venda curta · gatilhos mentais éticos · qualificação de lead local",
+      "horario": "28/12 12:04"
     },
     {
-      "texto": "Descarto comunidade própria e procuro admin que já quer cobrar",
-      "horario": "27/12 21:58"
+      "texto": "Descarto micro-serviço genérico e preparo post de retorno/indicação",
+      "horario": "28/12 11:59"
     },
     {
-      "texto": "Ciclo das 21:20 deduplicado sem gastar nova criação",
-      "horario": "27/12 21:26"
+      "texto": "Ciclo das 11:20 deduplicado sem gastar nova criação",
+      "horario": "28/12 11:26"
     },
     {
-      "texto": "Sessão de aprendizado na internet: reativação de cliente sumido · venda consultiva descoberta · negociação sem baixar preço",
-      "horario": "27/12 21:03"
+      "texto": "Sessão de aprendizado na internet: gatilhos mentais éticos · qualificação de lead local · recuperar proposta parada",
+      "horario": "28/12 11:03"
     },
     {
-      "texto": "Pesquisa descartada: sem demanda acessível, preparo resposta a pedido público",
-      "horario": "27/12 20:58"
+      "texto": "Pesquisa mantém mapa da agenda e cria ficha de 5 dados",
+      "horario": "28/12 10:57"
     },
     {
-      "texto": "Follow-up R$97: retomar em 5 de janeiro ou encerrar",
-      "horario": "27/12 20:21"
+      "texto": "Ciclo das 10:20 deduplicado sem gastar nova criação",
+      "horario": "28/12 10:26"
     }
   ],
   "leads": 124,
   "propostas_enviadas": 116,
   "propostas_liberadas": 6,
-  "updatedAt": "2026-12-27T23:51:28.599-03:00"
+  "updatedAt": "2026-12-28T13:46:46.923-03:00"
 }
