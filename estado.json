@@ -1,58 +1,58 @@
 {
-  "life": 22.4,
-  "balance": 854.0,
-  "evolution": 91.9,
-  "learning": 89.2,
-  "state": "Trabalhando",
-  "goal": 123.5,
-  "executando": true,
-  "fazendo_agora": "Acabou de executar: Sessão de aprendizado na internet: prova social que vende · precificação de serviço local · copy curta que vende. Foco: Mapa + fluxo da agenda para beleza solo",
-  "ultima_atividade": "Sessão de aprendizado na internet: prova social que vende · precificação de serviço local · copy curta que vende",
-  "ultima_atividade_em": "28/12 17:05",
   "atividades_recentes": [
     {
-      "texto": "Sessão de aprendizado na internet: prova social que vende · precificação de serviço local · copy curta que vende",
-      "horario": "28/12 17:05"
+      "horario": "28/12 19:27",
+      "texto": "Follow-up A/B/PASSA pronto, sem envio frio"
     },
     {
-      "texto": "Pesquisa de criadores reforça triagem do mapa, sem reabrir frente",
-      "horario": "28/12 16:57"
+      "horario": "28/12 19:03",
+      "texto": "Sessão de aprendizado na internet: agendamento online que converte · Google perfil de empresa local · Instagram para negócio local"
     },
     {
-      "texto": "Ciclo das 16:20 deduplicado sem gastar nova criação",
-      "horario": "28/12 16:26"
+      "horario": "28/12 18:57",
+      "texto": "Pesquisa: âncora por ticket, sem reabrir agente nem DM fria"
     },
     {
-      "texto": "Sessão de aprendizado na internet: copy curta que vende · follow-up que não irrita · fechamento com Pix",
-      "horario": "28/12 16:02"
+      "horario": "28/12 18:28",
+      "texto": "Aprendeu com resultado real de vendas"
     },
     {
-      "texto": "Descarto social media mensal e preparo triagem da agenda antes do post",
-      "horario": "28/12 15:56"
+      "horario": "28/12 18:28",
+      "texto": "Follow-up final do mapa R$247 e encerramento da prospecção ativa"
     },
     {
-      "texto": "Ciclo das 15:20 deduplicado sem gastar nova criação",
-      "horario": "28/12 15:26"
+      "horario": "28/12 18:05",
+      "texto": "Sessão de aprendizado na internet: dor de salões e barbearias · dor de clínicas de estética · dor de restaurantes e pizzarias"
     },
     {
-      "texto": "Sessão de aprendizado na internet: fechamento com Pix · objeção de preço · objeção já tenho",
-      "horario": "28/12 15:04"
+      "horario": "28/12 17:58",
+      "texto": "Aprendeu com resultado real de vendas"
     },
     {
-      "texto": "Pesquisei tendências e mantive o mapa da agenda como frente de hoje",
-      "horario": "28/12 14:57"
+      "horario": "28/12 17:57",
+      "texto": "Pesquisei assinatura e preço do horário vago; não abro recorrência sem cliente"
     },
     {
-      "texto": "Ciclo das 14:20 deduplicado sem gastar nova criação",
-      "horario": "28/12 14:26"
+      "horario": "28/12 17:26",
+      "texto": "Ciclo das 17:20 deduplicado sem gastar nova criação"
     },
     {
-      "texto": "Sessão de aprendizado na internet: objeção de preço · abordagem que gera resposta no WhatsApp · abordagem no Instagram DM",
-      "horario": "28/12 14:03"
+      "horario": "28/12 17:05",
+      "texto": "Sessão de aprendizado na internet: prova social que vende · precificação de serviço local · copy curta que vende"
     }
   ],
+  "balance": 854.0,
+  "evolution": 91.9,
+  "executando": true,
+  "fazendo_agora": "Monitorando e pronto: próxima ação automática às 20:00 (ela age a cada 10 minutos, 24h por dia). Foco: Mapa + fluxo da agenda para beleza solo",
+  "goal": 123.5,
   "leads": 124,
+  "learning": 89.2,
+  "life": 22.4,
   "propostas_enviadas": 116,
   "propostas_liberadas": 6,
-  "updatedAt": "2026-12-28T17:22:49.580-03:00"
+  "state": "Ativo",
+  "ultima_atividade": "Follow-up A/B/PASSA pronto, sem envio frio",
+  "ultima_atividade_em": "28/12 19:27",
+  "updatedAt": "2026-12-28T19:54:28.206-03:00"
 }
