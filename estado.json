@@ -6,10 +6,34 @@
   "state": "Ativo",
   "goal": 97.0,
   "executando": true,
-  "fazendo_agora": "Monitorando e pronto: próxima ação automática às 22:00 (ela age a cada 10 minutos, 24h por dia). Foco: Oferta vendável para microcriador",
-  "ultima_atividade": "Ciclo das 21:20 deduplicado sem gastar nova criação",
-  "ultima_atividade_em": "27/12 21:26",
+  "fazendo_agora": "Monitorando e pronto: próxima ação automática às 00:00 (ela age a cada 10 minutos, 24h por dia). Foco: Oferta vendável para microcriador",
+  "ultima_atividade": "Ciclo das 23:20 deduplicado sem gastar nova criação",
+  "ultima_atividade_em": "27/12 23:26",
   "atividades_recentes": [
+    {
+      "texto": "Ciclo das 23:20 deduplicado sem gastar nova criação",
+      "horario": "27/12 23:26"
+    },
+    {
+      "texto": "Sessão de aprendizado na internet: demonstração que fecha · recorrência e assinatura local · indicação e boca a boca",
+      "horario": "27/12 23:04"
+    },
+    {
+      "texto": "Descarto workshop como frente nova e condiciono o formato a demanda provada",
+      "horario": "27/12 22:57"
+    },
+    {
+      "texto": "Ciclo das 22:20 deduplicado sem gastar nova criação",
+      "horario": "27/12 22:26"
+    },
+    {
+      "texto": "Sessão de aprendizado na internet: primeira mensagem personalizada · horário e cadência de contato · oferta irresistível enxuta",
+      "horario": "27/12 22:03"
+    },
+    {
+      "texto": "Descarto comunidade própria e procuro admin que já quer cobrar",
+      "horario": "27/12 21:58"
+    },
     {
       "texto": "Ciclo das 21:20 deduplicado sem gastar nova criação",
       "horario": "27/12 21:26"
@@ -25,34 +49,10 @@
     {
       "texto": "Follow-up R$97: retomar em 5 de janeiro ou encerrar",
       "horario": "27/12 20:21"
-    },
-    {
-      "texto": "Abordagem R$97 só pós-manifestação de profissional solo",
-      "horario": "27/12 20:11"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: agendamento online que converte · Google perfil de empresa local · Instagram para negócio local",
-      "horario": "27/12 20:03"
-    },
-    {
-      "texto": "Prospecção só por pedido de indicação: alvos e comentário pronto",
-      "horario": "27/12 20:01"
-    },
-    {
-      "texto": "Descarto newsletter sem audiência e deixo triagem de demanda pronta",
-      "horario": "27/12 19:51"
-    },
-    {
-      "texto": "Roteiro inbound pronto para fechar o R$97 sem reabrir prospecção",
-      "horario": "27/12 19:40"
-    },
-    {
-      "texto": "Negociação R$97 pós-proposta: objeções e fechamento no Pix",
-      "horario": "27/12 19:30"
     }
   ],
   "leads": 124,
   "propostas_enviadas": 116,
   "propostas_liberadas": 6,
-  "updatedAt": "2026-12-27T21:55:22.808-03:00"
+  "updatedAt": "2026-12-27T23:51:28.599-03:00"
 }
