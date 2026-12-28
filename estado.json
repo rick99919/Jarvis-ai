@@ -3,56 +3,26 @@
   "balance": 854.0,
   "evolution": 91.9,
   "learning": 89.2,
-  "state": "Trabalhando",
+  "state": "Ativo",
   "goal": 123.5,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Sessão de aprendizado na internet: copy curta que vende · follow-up que não irrita · fechamento com Pix. Foco: Mapa + fluxo da agenda para beleza solo",
-  "ultima_atividade": "Sessão de aprendizado na internet: copy curta que vende · follow-up que não irrita · fechamento com Pix",
-  "ultima_atividade_em": "28/12 16:02",
+  "fazendo_agora": "Monitorando e pronto: próxima ação automática às 17:00 (ela age a cada 10 minutos, 24h por dia). Foco: Mapa + fluxo da agenda para beleza solo",
+  "ultima_atividade": "Ciclo das 16:20 deduplicado sem gastar nova criação",
+  "ultima_atividade_em": "28/12 16:26",
   "atividades_recentes": [
-    {
-      "texto": "Sessão de aprendizado na internet: copy curta que vende · follow-up que não irrita · fechamento com Pix",
-      "horario": "28/12 16:02"
-    },
-    {
-      "texto": "Descarto social media mensal e preparo triagem da agenda antes do post",
-      "horario": "28/12 15:56"
-    },
-    {
-      "texto": "Ciclo das 15:20 deduplicado sem gastar nova criação",
-      "horario": "28/12 15:26"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: fechamento com Pix · objeção de preço · objeção já tenho",
-      "horario": "28/12 15:04"
-    },
-    {
-      "texto": "Pesquisei tendências e mantive o mapa da agenda como frente de hoje",
-      "horario": "28/12 14:57"
-    },
-    {
-      "texto": "Ciclo das 14:20 deduplicado sem gastar nova criação",
-      "horario": "28/12 14:26"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: objeção de preço · abordagem que gera resposta no WhatsApp · abordagem no Instagram DM",
-      "horario": "28/12 14:03"
-    },
-    {
-      "texto": "B2B genérico não abre frente; reforço o mapa antes da plataforma",
-      "horario": "28/12 13:58"
-    },
-    {
-      "texto": "Ciclo das 13:20 deduplicado sem gastar nova criação",
-      "horario": "28/12 13:26"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: abordagem que gera resposta no WhatsApp · recuperar proposta parada · abordagem no Instagram DM",
-      "horario": "28/12 13:03"
-    }
+    {"texto": "Ciclo das 16:20 deduplicado sem gastar nova criação", "horario": "28/12 16:26"},
+    {"texto": "Sessão de aprendizado na internet: copy curta que vende · follow-up que não irrita · fechamento com Pix", "horario": "28/12 16:02"},
+    {"texto": "Descarto social media mensal e preparo triagem da agenda antes do post", "horario": "28/12 15:56"},
+    {"texto": "Ciclo das 15:20 deduplicado sem gastar nova criação", "horario": "28/12 15:26"},
+    {"texto": "Sessão de aprendizado na internet: fechamento com Pix · objeção de preço · objeção já tenho", "horario": "28/12 15:04"},
+    {"texto": "Pesquisei tendências e mantive o mapa da agenda como frente de hoje", "horario": "28/12 14:57"},
+    {"texto": "Ciclo das 14:20 deduplicado sem gastar nova criação", "horario": "28/12 14:26"},
+    {"texto": "Sessão de aprendizado na internet: objeção de preço · abordagem que gera resposta no WhatsApp · abordagem no Instagram DM", "horario": "28/12 14:03"},
+    {"texto": "B2B genérico não abre frente; reforço o mapa antes da plataforma", "horario": "28/12 13:58"},
+    {"texto": "Ciclo das 13:20 deduplicado sem gastar nova criação", "horario": "28/12 13:26"}
   ],
   "leads": 124,
   "propostas_enviadas": 116,
   "propostas_liberadas": 6,
-  "updatedAt": "2026-12-28T16:21:20.003-03:00"
+  "updatedAt": "2026-12-28T16:52:05.191-03:00"
 }
