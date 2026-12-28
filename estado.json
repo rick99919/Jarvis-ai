@@ -3,13 +3,21 @@
   "balance": 854.0,
   "evolution": 91.9,
   "learning": 89.2,
-  "state": "Ativo",
+  "state": "Trabalhando",
   "goal": 123.5,
   "executando": true,
-  "fazendo_agora": "Monitorando e pronto: próxima ação automática às 13:50 (ela age a cada 10 minutos, 24h por dia). Foco: Mapa + fluxo da agenda para beleza solo",
-  "ultima_atividade": "Ciclo das 13:20 deduplicado sem gastar nova criação",
-  "ultima_atividade_em": "28/12 13:26",
+  "fazendo_agora": "Acabou de executar: Sessão de aprendizado na internet: objeção de preço · abordagem que gera resposta no WhatsApp · abordagem no Instagram DM. Foco: Mapa + fluxo da agenda para beleza solo",
+  "ultima_atividade": "Sessão de aprendizado na internet: objeção de preço · abordagem que gera resposta no WhatsApp · abordagem no Instagram DM",
+  "ultima_atividade_em": "28/12 14:03",
   "atividades_recentes": [
+    {
+      "texto": "Sessão de aprendizado na internet: objeção de preço · abordagem que gera resposta no WhatsApp · abordagem no Instagram DM",
+      "horario": "28/12 14:03"
+    },
+    {
+      "texto": "B2B genérico não abre frente; reforço o mapa antes da plataforma",
+      "horario": "28/12 13:58"
+    },
     {
       "texto": "Ciclo das 13:20 deduplicado sem gastar nova criação",
       "horario": "28/12 13:26"
@@ -41,18 +49,10 @@
     {
       "texto": "Sessão de aprendizado na internet: gatilhos mentais éticos · qualificação de lead local · recuperar proposta parada",
       "horario": "28/12 11:03"
-    },
-    {
-      "texto": "Pesquisa mantém mapa da agenda e cria ficha de 5 dados",
-      "horario": "28/12 10:57"
-    },
-    {
-      "texto": "Ciclo das 10:20 deduplicado sem gastar nova criação",
-      "horario": "28/12 10:26"
     }
   ],
   "leads": 124,
   "propostas_enviadas": 116,
   "propostas_liberadas": 6,
-  "updatedAt": "2026-12-28T13:46:46.923-03:00"
+  "updatedAt": "2026-12-28T14:21:52.184-03:00"
 }
