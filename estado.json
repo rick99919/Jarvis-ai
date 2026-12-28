@@ -6,10 +6,18 @@
   "state": "Trabalhando",
   "goal": 123.5,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Ciclo das 15:20 deduplicado sem gastar nova criação. Foco: Mapa + fluxo da agenda para beleza solo",
-  "ultima_atividade": "Ciclo das 15:20 deduplicado sem gastar nova criação",
-  "ultima_atividade_em": "28/12 15:26",
+  "fazendo_agora": "Acabou de executar: Sessão de aprendizado na internet: copy curta que vende · follow-up que não irrita · fechamento com Pix. Foco: Mapa + fluxo da agenda para beleza solo",
+  "ultima_atividade": "Sessão de aprendizado na internet: copy curta que vende · follow-up que não irrita · fechamento com Pix",
+  "ultima_atividade_em": "28/12 16:02",
   "atividades_recentes": [
+    {
+      "texto": "Sessão de aprendizado na internet: copy curta que vende · follow-up que não irrita · fechamento com Pix",
+      "horario": "28/12 16:02"
+    },
+    {
+      "texto": "Descarto social media mensal e preparo triagem da agenda antes do post",
+      "horario": "28/12 15:56"
+    },
     {
       "texto": "Ciclo das 15:20 deduplicado sem gastar nova criação",
       "horario": "28/12 15:26"
@@ -41,18 +49,10 @@
     {
       "texto": "Sessão de aprendizado na internet: abordagem que gera resposta no WhatsApp · recuperar proposta parada · abordagem no Instagram DM",
       "horario": "28/12 13:03"
-    },
-    {
-      "texto": "Descarto reabrir afiliados e preparo o post SINAL das 19h para o mapa",
-      "horario": "28/12 12:59"
-    },
-    {
-      "texto": "Ciclo das 12:20 deduplicado sem gastar nova criação",
-      "horario": "28/12 12:26"
     }
   ],
   "leads": 124,
   "propostas_enviadas": 116,
   "propostas_liberadas": 6,
-  "updatedAt": "2026-12-28T15:42:17.263-03:00"
+  "updatedAt": "2026-12-28T16:21:20.003-03:00"
 }
