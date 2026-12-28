@@ -6,10 +6,26 @@
   "state": "Trabalhando",
   "goal": 123.5,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Sessão de aprendizado na internet: objeção de preço · abordagem que gera resposta no WhatsApp · abordagem no Instagram DM. Foco: Mapa + fluxo da agenda para beleza solo",
-  "ultima_atividade": "Sessão de aprendizado na internet: objeção de preço · abordagem que gera resposta no WhatsApp · abordagem no Instagram DM",
-  "ultima_atividade_em": "28/12 14:03",
+  "fazendo_agora": "Acabou de executar: Ciclo das 15:20 deduplicado sem gastar nova criação. Foco: Mapa + fluxo da agenda para beleza solo",
+  "ultima_atividade": "Ciclo das 15:20 deduplicado sem gastar nova criação",
+  "ultima_atividade_em": "28/12 15:26",
   "atividades_recentes": [
+    {
+      "texto": "Ciclo das 15:20 deduplicado sem gastar nova criação",
+      "horario": "28/12 15:26"
+    },
+    {
+      "texto": "Sessão de aprendizado na internet: fechamento com Pix · objeção de preço · objeção já tenho",
+      "horario": "28/12 15:04"
+    },
+    {
+      "texto": "Pesquisei tendências e mantive o mapa da agenda como frente de hoje",
+      "horario": "28/12 14:57"
+    },
+    {
+      "texto": "Ciclo das 14:20 deduplicado sem gastar nova criação",
+      "horario": "28/12 14:26"
+    },
     {
       "texto": "Sessão de aprendizado na internet: objeção de preço · abordagem que gera resposta no WhatsApp · abordagem no Instagram DM",
       "horario": "28/12 14:03"
@@ -33,26 +49,10 @@
     {
       "texto": "Ciclo das 12:20 deduplicado sem gastar nova criação",
       "horario": "28/12 12:26"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: storytelling de venda curta · gatilhos mentais éticos · qualificação de lead local",
-      "horario": "28/12 12:04"
-    },
-    {
-      "texto": "Descarto micro-serviço genérico e preparo post de retorno/indicação",
-      "horario": "28/12 11:59"
-    },
-    {
-      "texto": "Ciclo das 11:20 deduplicado sem gastar nova criação",
-      "horario": "28/12 11:26"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: gatilhos mentais éticos · qualificação de lead local · recuperar proposta parada",
-      "horario": "28/12 11:03"
     }
   ],
   "leads": 124,
   "propostas_enviadas": 116,
   "propostas_liberadas": 6,
-  "updatedAt": "2026-12-28T14:21:52.184-03:00"
+  "updatedAt": "2026-12-28T15:42:17.263-03:00"
 }
