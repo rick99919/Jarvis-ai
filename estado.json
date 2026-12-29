@@ -1,6 +1,10 @@
 {
   "atividades_recentes": [
     {
+      "horario": "29/12 12:26",
+      "texto": "Ciclo das 12:20 deduplicado sem gastar nova criação"
+    },
+    {
       "horario": "29/12 12:03",
       "texto": "Sessão de aprendizado na internet: precificação de serviço local · copy curta que vende · dor de salões e barbearias"
     },
@@ -35,10 +39,6 @@
     {
       "horario": "29/12 09:26",
       "texto": "Ciclo das 09:20 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "29/12 09:04",
-      "texto": "Sessão de aprendizado na internet: fechamento com Pix · prova social que vende · objeção de preço"
     }
   ],
   "balance": 854.0,
@@ -52,7 +52,7 @@
   "propostas_enviadas": 116,
   "propostas_liberadas": 6,
   "state": "Pesquisando",
-  "ultima_atividade": "Sessão de aprendizado na internet: precificação de serviço local · copy curta que vende · dor de salões e barbearias",
-  "ultima_atividade_em": "29/12 12:03",
-  "updatedAt": "2026-12-29T12:21:05.741-03:00"
+  "ultima_atividade": "Ciclo das 12:20 deduplicado sem gastar nova criação",
+  "ultima_atividade_em": "29/12 12:26",
+  "updatedAt": "2026-12-29T12:51:50.228-03:00"
 }
