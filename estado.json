@@ -1,6 +1,18 @@
 {
   "atividades_recentes": [
     {
+      "horario": "29/12 16:02",
+      "texto": "Sessão de aprendizado na internet: dor de salões e barbearias · dor de clínicas de estética · dor de restaurantes e pizzarias"
+    },
+    {
+      "horario": "29/12 15:57",
+      "texto": "Descarto revenda e preparo pergunta de sinal para MEI beleza"
+    },
+    {
+      "horario": "29/12 15:26",
+      "texto": "Ciclo das 15:20 deduplicado sem gastar nova criação"
+    },
+    {
       "horario": "29/12 15:03",
       "texto": "Sessão de aprendizado na internet: primeira mensagem personalizada · venda consultiva descoberta · negociação sem baixar preço"
     },
@@ -27,24 +39,12 @@
     {
       "horario": "29/12 13:26",
       "texto": "Ciclo das 13:20 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "29/12 13:03",
-      "texto": "Sessão de aprendizado na internet: dor de clínicas de estética · dor de restaurantes e pizzarias · agendamento online que converte"
-    },
-    {
-      "horario": "29/12 12:57",
-      "texto": "Ciclo das 12:50 falhou — ela tenta de novo em 10 minutos"
-    },
-    {
-      "horario": "29/12 12:26",
-      "texto": "Ciclo das 12:20 deduplicado sem gastar nova criação"
     }
   ],
   "balance": 854.0,
   "evolution": 91.9,
   "executando": true,
-  "fazendo_agora": "Pesquisando na internet agora: primeira mensagem personalizada · venda consultiva descoberta · negociação sem baixar preço. Foco: Nova frente descoberta",
+  "fazendo_agora": "Pesquisando na internet agora: dor de salões e barbearias · dor de clínicas de estética · dor de restaurantes e pizzarias. Foco: Nova frente descoberta",
   "goal": 123.5,
   "leads": 124,
   "learning": 89.2,
@@ -52,7 +52,7 @@
   "propostas_enviadas": 116,
   "propostas_liberadas": 6,
   "state": "Pesquisando",
-  "ultima_atividade": "Sessão de aprendizado na internet: primeira mensagem personalizada · venda consultiva descoberta · negociação sem baixar preço",
-  "ultima_atividade_em": "29/12 15:03",
-  "updatedAt": "2026-12-29T15:21:10.738-03:00"
+  "ultima_atividade": "Sessão de aprendizado na internet: dor de salões e barbearias · dor de clínicas de estética · dor de restaurantes e pizzarias",
+  "ultima_atividade_em": "29/12 16:02",
+  "updatedAt": "2026-12-29T16:21:31.881-03:00"
 }
