@@ -1,6 +1,22 @@
 {
   "atividades_recentes": [
     {
+      "horario": "29/12 18:26",
+      "texto": "Ciclo das 18:20 deduplicado sem gastar nova criação"
+    },
+    {
+      "horario": "29/12 18:03",
+      "texto": "Sessão de aprendizado na internet: reativação de cliente sumido · venda consultiva descoberta · negociação sem baixar preço"
+    },
+    {
+      "horario": "29/12 17:58",
+      "texto": "Descarto design rápido e preparo âncora por ticket para demanda manifestada"
+    },
+    {
+      "horario": "29/12 17:26",
+      "texto": "Ciclo das 17:20 deduplicado sem gastar nova criação"
+    },
+    {
       "horario": "29/12 17:03",
       "texto": "Sessão de aprendizado na internet: agendamento online que converte · Google perfil de empresa local · Instagram para negócio local"
     },
@@ -23,28 +39,12 @@
     {
       "horario": "29/12 15:26",
       "texto": "Ciclo das 15:20 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "29/12 15:03",
-      "texto": "Sessão de aprendizado na internet: primeira mensagem personalizada · venda consultiva descoberta · negociação sem baixar preço"
-    },
-    {
-      "horario": "29/12 14:58",
-      "texto": "Descarto workshop agora e testo agenda visível no MEI"
-    },
-    {
-      "horario": "29/12 14:27",
-      "texto": "Follow-up do Setup MEI com saída PASSA"
-    },
-    {
-      "horario": "29/12 14:03",
-      "texto": "Sessão de aprendizado na internet: Google perfil de empresa local · Instagram para negócio local · reativação de cliente sumido"
     }
   ],
   "balance": 854.0,
   "evolution": 91.9,
   "executando": true,
-  "fazendo_agora": "Pesquisando na internet agora: agendamento online que converte · Google perfil de empresa local · Instagram para negócio local. Foco: Nova frente descoberta",
+  "fazendo_agora": "Pesquisando na internet agora: reativação de cliente sumido · venda consultiva descoberta · negociação sem baixar preço. Foco: Nova frente descoberta",
   "goal": 123.5,
   "leads": 124,
   "learning": 89.2,
@@ -52,7 +52,7 @@
   "propostas_enviadas": 116,
   "propostas_liberadas": 6,
   "state": "Pesquisando",
-  "ultima_atividade": "Sessão de aprendizado na internet: agendamento online que converte · Google perfil de empresa local · Instagram para negócio local",
-  "ultima_atividade_em": "29/12 17:03",
-  "updatedAt": "2026-12-29T17:21:23.108-03:00"
+  "ultima_atividade": "Ciclo das 18:20 deduplicado sem gastar nova criação",
+  "ultima_atividade_em": "29/12 18:26",
+  "updatedAt": "2026-12-29T18:27:46.867-03:00"
 }
