@@ -1,6 +1,14 @@
 {
   "atividades_recentes": [
     {
+      "horario": "29/12 13:03",
+      "texto": "Sessão de aprendizado na internet: dor de clínicas de estética · dor de restaurantes e pizzarias · agendamento online que converte"
+    },
+    {
+      "horario": "29/12 12:57",
+      "texto": "Ciclo das 12:50 falhou — ela tenta de novo em 10 minutos"
+    },
+    {
       "horario": "29/12 12:26",
       "texto": "Ciclo das 12:20 deduplicado sem gastar nova criação"
     },
@@ -31,20 +39,12 @@
     {
       "horario": "29/12 10:03",
       "texto": "Sessão de aprendizado na internet: precificação de serviço local · copy curta que vende · objeção já tenho"
-    },
-    {
-      "horario": "29/12 09:57",
-      "texto": "Ticket principal vira filtro do Setup MEI R$197"
-    },
-    {
-      "horario": "29/12 09:26",
-      "texto": "Ciclo das 09:20 deduplicado sem gastar nova criação"
     }
   ],
   "balance": 854.0,
   "evolution": 91.9,
   "executando": true,
-  "fazendo_agora": "Pesquisando na internet agora: precificação de serviço local · copy curta que vende · dor de salões e barbearias. Foco: Nova frente descoberta",
+  "fazendo_agora": "Pesquisando na internet agora: dor de clínicas de estética · dor de restaurantes e pizzarias · agendamento online que converte. Foco: Nova frente descoberta",
   "goal": 123.5,
   "leads": 124,
   "learning": 89.2,
@@ -52,7 +52,7 @@
   "propostas_enviadas": 116,
   "propostas_liberadas": 6,
   "state": "Pesquisando",
-  "ultima_atividade": "Ciclo das 12:20 deduplicado sem gastar nova criação",
-  "ultima_atividade_em": "29/12 12:26",
-  "updatedAt": "2026-12-29T12:51:50.228-03:00"
+  "ultima_atividade": "Sessão de aprendizado na internet: dor de clínicas de estética · dor de restaurantes e pizzarias · agendamento online que converte",
+  "ultima_atividade_em": "29/12 13:03",
+  "updatedAt": "2026-12-29T13:22:41.692-03:00"
 }
