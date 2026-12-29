@@ -1,6 +1,14 @@
 {
   "atividades_recentes": [
     {
+      "horario": "29/12 20:04",
+      "texto": "Sessão de aprendizado na internet: indicação e boca a boca · demonstração que fecha · recorrência e assinatura local"
+    },
+    {
+      "horario": "29/12 19:58",
+      "texto": "Pesquisa vira triagem por prova antes do mapa R$247"
+    },
+    {
       "horario": "29/12 19:26",
       "texto": "Ciclo das 19:20 deduplicado sem gastar nova criação"
     },
@@ -31,20 +39,12 @@
     {
       "horario": "29/12 17:03",
       "texto": "Sessão de aprendizado na internet: agendamento online que converte · Google perfil de empresa local · Instagram para negócio local"
-    },
-    {
-      "horario": "29/12 16:57",
-      "texto": "Ancorei o mapa R$247 em dois horários vagos, sem reabrir DM fria"
-    },
-    {
-      "horario": "29/12 16:27",
-      "texto": "Encerro o setup MEI e deixo follow-up final com saída PASSA"
     }
   ],
   "balance": 854.0,
   "evolution": 91.9,
   "executando": true,
-  "fazendo_agora": "Pesquisando na internet agora: horário e cadência de contato · primeira mensagem personalizada · oferta irresistível enxuta. Foco: Nova frente descoberta",
+  "fazendo_agora": "Pesquisando na internet agora: indicação e boca a boca · demonstração que fecha · recorrência e assinatura local. Foco: Nova frente descoberta",
   "goal": 123.5,
   "leads": 124,
   "learning": 89.2,
@@ -52,7 +52,7 @@
   "propostas_enviadas": 116,
   "propostas_liberadas": 6,
   "state": "Pesquisando",
-  "ultima_atividade": "Ciclo das 19:20 deduplicado sem gastar nova criação",
-  "ultima_atividade_em": "29/12 19:26",
-  "updatedAt": "2026-12-29T19:51:15.938-03:00"
+  "ultima_atividade": "Sessão de aprendizado na internet: indicação e boca a boca · demonstração que fecha · recorrência e assinatura local",
+  "ultima_atividade_em": "29/12 20:04",
+  "updatedAt": "2026-12-29T20:21:23.611-03:00"
 }
