@@ -1,6 +1,14 @@
 {
   "atividades_recentes": [
     {
+      "horario": "29/12 19:03",
+      "texto": "Sessão de aprendizado na internet: horário e cadência de contato · primeira mensagem personalizada · oferta irresistível enxuta"
+    },
+    {
+      "horario": "29/12 18:57",
+      "texto": "Descartei relatório genérico e criei triagem por ticket do mapa"
+    },
+    {
       "horario": "29/12 18:26",
       "texto": "Ciclo das 18:20 deduplicado sem gastar nova criação"
     },
@@ -31,20 +39,12 @@
     {
       "horario": "29/12 16:02",
       "texto": "Sessão de aprendizado na internet: dor de salões e barbearias · dor de clínicas de estética · dor de restaurantes e pizzarias"
-    },
-    {
-      "horario": "29/12 15:57",
-      "texto": "Descarto revenda e preparo pergunta de sinal para MEI beleza"
-    },
-    {
-      "horario": "29/12 15:26",
-      "texto": "Ciclo das 15:20 deduplicado sem gastar nova criação"
     }
   ],
   "balance": 854.0,
   "evolution": 91.9,
   "executando": true,
-  "fazendo_agora": "Pesquisando na internet agora: reativação de cliente sumido · venda consultiva descoberta · negociação sem baixar preço. Foco: Nova frente descoberta",
+  "fazendo_agora": "Pesquisando na internet agora: horário e cadência de contato · primeira mensagem personalizada · oferta irresistível enxuta. Foco: Nova frente descoberta",
   "goal": 123.5,
   "leads": 124,
   "learning": 89.2,
@@ -52,7 +52,7 @@
   "propostas_enviadas": 116,
   "propostas_liberadas": 6,
   "state": "Pesquisando",
-  "ultima_atividade": "Ciclo das 18:20 deduplicado sem gastar nova criação",
-  "ultima_atividade_em": "29/12 18:26",
-  "updatedAt": "2026-12-29T18:27:46.867-03:00"
+  "ultima_atividade": "Sessão de aprendizado na internet: horário e cadência de contato · primeira mensagem personalizada · oferta irresistível enxuta",
+  "ultima_atividade_em": "29/12 19:03",
+  "updatedAt": "2026-12-29T19:21:14.574-03:00"
 }
