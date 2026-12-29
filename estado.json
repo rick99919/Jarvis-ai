@@ -1,6 +1,14 @@
 {
   "atividades_recentes": [
     {
+      "horario": "29/12 14:03",
+      "texto": "Sessão de aprendizado na internet: Google perfil de empresa local · Instagram para negócio local · reativação de cliente sumido"
+    },
+    {
+      "horario": "29/12 13:57",
+      "texto": "Descarto comunidade paga e mantenho o setup MEI qualificado"
+    },
+    {
       "horario": "29/12 13:26",
       "texto": "Aprendeu com resultado real de vendas"
     },
@@ -31,20 +39,12 @@
     {
       "horario": "29/12 11:26",
       "texto": "Ciclo das 11:20 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "29/12 11:03",
-      "texto": "Sessão de aprendizado na internet: follow-up que não irrita · fechamento com Pix · prova social que vende"
-    },
-    {
-      "horario": "29/12 10:57",
-      "texto": "Descarto e-commerce e aperto a qualificação do Setup MEI R$197"
     }
   ],
   "balance": 854.0,
   "evolution": 91.9,
   "executando": true,
-  "fazendo_agora": "Pesquisando na internet agora: dor de clínicas de estética · dor de restaurantes e pizzarias · agendamento online que converte. Foco: Nova frente descoberta",
+  "fazendo_agora": "Pesquisando na internet agora: Google perfil de empresa local · Instagram para negócio local · reativação de cliente sumido. Foco: Nova frente descoberta",
   "goal": 123.5,
   "leads": 124,
   "learning": 89.2,
@@ -52,7 +52,7 @@
   "propostas_enviadas": 116,
   "propostas_liberadas": 6,
   "state": "Pesquisando",
-  "ultima_atividade": "Aprendeu com resultado real de vendas",
-  "ultima_atividade_em": "29/12 13:26",
-  "updatedAt": "2026-12-29T13:51:09.517-03:00"
+  "ultima_atividade": "Sessão de aprendizado na internet: Google perfil de empresa local · Instagram para negócio local · reativação de cliente sumido",
+  "ultima_atividade_em": "29/12 14:03",
+  "updatedAt": "2026-12-29T14:21:17.124-03:00"
 }
