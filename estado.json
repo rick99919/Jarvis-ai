@@ -1,6 +1,14 @@
 {
   "atividades_recentes": [
     {
+      "horario": "29/12 12:03",
+      "texto": "Sessão de aprendizado na internet: precificação de serviço local · copy curta que vende · dor de salões e barbearias"
+    },
+    {
+      "horario": "29/12 11:57",
+      "texto": "Descarto newsletter e qualifico MEI pelo ticket do serviço"
+    },
+    {
       "horario": "29/12 11:26",
       "texto": "Ciclo das 11:20 deduplicado sem gastar nova criação"
     },
@@ -31,20 +39,12 @@
     {
       "horario": "29/12 09:04",
       "texto": "Sessão de aprendizado na internet: fechamento com Pix · prova social que vende · objeção de preço"
-    },
-    {
-      "horario": "29/12 08:58",
-      "texto": "Validação sem audiência não cria compradora: aperto o Setup MEI"
-    },
-    {
-      "horario": "29/12 08:26",
-      "texto": "Ciclo das 08:20 deduplicado sem gastar nova criação"
     }
   ],
   "balance": 854.0,
   "evolution": 91.9,
   "executando": true,
-  "fazendo_agora": "Pesquisando na internet agora: follow-up que não irrita · fechamento com Pix · prova social que vende. Foco: Nova frente descoberta",
+  "fazendo_agora": "Pesquisando na internet agora: precificação de serviço local · copy curta que vende · dor de salões e barbearias. Foco: Nova frente descoberta",
   "goal": 123.5,
   "leads": 124,
   "learning": 89.2,
@@ -52,7 +52,7 @@
   "propostas_enviadas": 116,
   "propostas_liberadas": 6,
   "state": "Pesquisando",
-  "ultima_atividade": "Ciclo das 11:20 deduplicado sem gastar nova criação",
-  "ultima_atividade_em": "29/12 11:26",
-  "updatedAt": "2026-12-29T11:51:16.043-03:00"
+  "ultima_atividade": "Sessão de aprendizado na internet: precificação de serviço local · copy curta que vende · dor de salões e barbearias",
+  "ultima_atividade_em": "29/12 12:03",
+  "updatedAt": "2026-12-29T12:21:05.741-03:00"
 }
