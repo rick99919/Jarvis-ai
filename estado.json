@@ -1,6 +1,10 @@
 {
   "atividades_recentes": [
     {
+      "horario": "29/12 20:26",
+      "texto": "Ciclo das 20:20 deduplicado sem gastar nova criação"
+    },
+    {
       "horario": "29/12 20:04",
       "texto": "Sessão de aprendizado na internet: indicação e boca a boca · demonstração que fecha · recorrência e assinatura local"
     },
@@ -35,10 +39,6 @@
     {
       "horario": "29/12 17:26",
       "texto": "Ciclo das 17:20 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "29/12 17:03",
-      "texto": "Sessão de aprendizado na internet: agendamento online que converte · Google perfil de empresa local · Instagram para negócio local"
     }
   ],
   "balance": 854.0,
@@ -52,7 +52,7 @@
   "propostas_enviadas": 116,
   "propostas_liberadas": 6,
   "state": "Pesquisando",
-  "ultima_atividade": "Sessão de aprendizado na internet: indicação e boca a boca · demonstração que fecha · recorrência e assinatura local",
-  "ultima_atividade_em": "29/12 20:04",
-  "updatedAt": "2026-12-29T20:21:23.611-03:00"
+  "ultima_atividade": "Ciclo das 20:20 deduplicado sem gastar nova criação",
+  "ultima_atividade_em": "29/12 20:26",
+  "updatedAt": "2026-12-29T20:52:05.025-03:00"
 }
