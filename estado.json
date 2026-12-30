@@ -44,15 +44,15 @@
   "balance": 854.0,
   "evolution": 91.9,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Ciclo das 13:20 deduplicado sem gastar nova criação. Foco: Setup de agenda e respostas em 24h para beleza solo",
+  "fazendo_agora": "Monitorando e pronto: próxima ação automática às 14:00 (ela age a cada 10 minutos, 24h por dia). Foco: Setup de agenda e respostas em 24h para beleza solo",
   "goal": 97.0,
   "leads": 124,
   "learning": 89.2,
   "life": 8.4,
   "propostas_enviadas": 116,
   "propostas_liberadas": 6,
-  "state": "Trabalhando",
+  "state": "Ativo",
   "ultima_atividade": "Ciclo das 13:20 deduplicado sem gastar nova criação",
   "ultima_atividade_em": "30/12 13:26",
-  "updatedAt": "2026-12-30T13:30:27.375-03:00"
+  "updatedAt": "2026-12-30T13:51:17.908-03:00"
 }
