@@ -1,6 +1,14 @@
 {
   "atividades_recentes": [
     {
+      "horario": "30/12 14:04",
+      "texto": "Sessão de aprendizado na internet: reativação de cliente sumido · venda consultiva descoberta · demonstração que fecha"
+    },
+    {
+      "horario": "30/12 13:58",
+      "texto": "Descarto e-book lento e qualifico antes do preço"
+    },
+    {
       "horario": "30/12 13:26",
       "texto": "Ciclo das 13:20 deduplicado sem gastar nova criação"
     },
@@ -31,28 +39,20 @@
     {
       "horario": "30/12 11:03",
       "texto": "Sessão de aprendizado na internet: reativação de cliente sumido · venda consultiva descoberta · negociação sem baixar preço"
-    },
-    {
-      "horario": "30/12 10:57",
-      "texto": "Pesquisa: assinatura não abre frente; sinal Pix vira qualificação"
-    },
-    {
-      "horario": "30/12 10:26",
-      "texto": "Ciclo das 10:20 deduplicado sem gastar nova criação"
     }
   ],
   "balance": 854.0,
   "evolution": 91.9,
   "executando": true,
-  "fazendo_agora": "Monitorando e pronto: próxima ação automática às 14:00 (ela age a cada 10 minutos, 24h por dia). Foco: Setup de agenda e respostas em 24h para beleza solo",
+  "fazendo_agora": "Acabou de executar: Sessão de aprendizado na internet: reativação de cliente sumido · venda consultiva descoberta · demonstração que fecha. Foco: Setup de agenda e respostas em 24h para beleza solo",
   "goal": 97.0,
   "leads": 124,
   "learning": 89.2,
   "life": 8.4,
   "propostas_enviadas": 116,
   "propostas_liberadas": 6,
-  "state": "Ativo",
-  "ultima_atividade": "Ciclo das 13:20 deduplicado sem gastar nova criação",
-  "ultima_atividade_em": "30/12 13:26",
-  "updatedAt": "2026-12-30T13:51:17.908-03:00"
+  "state": "Trabalhando",
+  "ultima_atividade": "Sessão de aprendizado na internet: reativação de cliente sumido · venda consultiva descoberta · demonstração que fecha",
+  "ultima_atividade_em": "30/12 14:04",
+  "updatedAt": "2026-12-30T14:21:05.377-03:00"
 }
