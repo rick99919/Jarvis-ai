@@ -1,6 +1,14 @@
 {
   "atividades_recentes": [
     {
+      "horario": "30/12 16:03",
+      "texto": "Sessão de aprendizado na internet: demonstração que fecha · indicação e boca a boca · Instagram para negócio local"
+    },
+    {
+      "horario": "30/12 15:57",
+      "texto": "Descarto print on demand e testo pergunta do sinal Pix na agenda R$97"
+    },
+    {
       "horario": "30/12 15:27",
       "texto": "Follow-up de janeiro da agenda R$97 com saída PASSA"
     },
@@ -31,28 +39,20 @@
     {
       "horario": "30/12 13:03",
       "texto": "Sessão de aprendizado na internet: primeira mensagem personalizada · horário e cadência de contato · oferta irresistível enxuta"
-    },
-    {
-      "horario": "30/12 12:57",
-      "texto": "Descarto planilha e testo sinal Pix como qualificação da agenda"
-    },
-    {
-      "horario": "30/12 12:26",
-      "texto": "Ciclo das 12:20 deduplicado sem gastar nova criação"
     }
   ],
   "balance": 2354.0,
   "evolution": 91.9,
   "executando": true,
-  "fazendo_agora": "Monitorando e pronto: próxima ação automática às 16:00 (ela age a cada 10 minutos, 24h por dia). Foco: Setup de agenda e respostas em 24h para beleza solo",
+  "fazendo_agora": "Acabou de executar: Sessão de aprendizado na internet: demonstração que fecha · indicação e boca a boca · Instagram para negócio local. Foco: Setup de agenda e respostas em 24h para beleza solo",
   "goal": 97.0,
   "leads": 124,
   "learning": 89.2,
   "life": 100,
   "propostas_enviadas": 116,
   "propostas_liberadas": 6,
-  "state": "Ativo",
-  "ultima_atividade": "Follow-up de janeiro da agenda R$97 com saída PASSA",
-  "ultima_atividade_em": "30/12 15:27",
-  "updatedAt": "2026-12-30T15:51:20-03:00"
+  "state": "Trabalhando",
+  "ultima_atividade": "Sessão de aprendizado na internet: demonstração que fecha · indicação e boca a boca · Instagram para negócio local",
+  "ultima_atividade_em": "30/12 16:03",
+  "updatedAt": "2026-12-30T16:21:08-03:00"
 }
