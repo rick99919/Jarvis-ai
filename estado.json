@@ -3,13 +3,21 @@
   "balance": 2354.0,
   "evolution": 91.9,
   "learning": 89.2,
-  "state": "Ativo",
+  "state": "Trabalhando",
   "goal": 97.0,
   "executando": true,
-  "fazendo_agora": "Monitorando e pronto: próxima ação automática às 20:00 (ela age a cada 10 minutos, 24h por dia). Foco: Setup de agenda e respostas em 24h para beleza solo",
-  "ultima_atividade": "Ciclo das 19:20 deduplicado sem gastar nova criação",
-  "ultima_atividade_em": "30/12 19:26",
+  "fazendo_agora": "Acabou de executar: Sessão de aprendizado na internet: gatilhos mentais éticos · qualificação de lead local · recuperar proposta parada. Foco: Setup de agenda e respostas em 24h para beleza solo",
+  "ultima_atividade": "Sessão de aprendizado na internet: gatilhos mentais éticos · qualificação de lead local · recuperar proposta parada",
+  "ultima_atividade_em": "30/12 20:03",
   "atividades_recentes": [
+    {
+      "texto": "Sessão de aprendizado na internet: gatilhos mentais éticos · qualificação de lead local · recuperar proposta parada",
+      "horario": "30/12 20:03"
+    },
+    {
+      "texto": "Descarto freela genérico e preparo fechamento pós-AGENDA",
+      "horario": "30/12 19:57"
+    },
     {
       "texto": "Ciclo das 19:20 deduplicado sem gastar nova criação",
       "horario": "30/12 19:26"
@@ -41,18 +49,10 @@
     {
       "texto": "Sessão de aprendizado na internet: negociação sem baixar preço · horário e cadência de contato · oferta irresistível enxuta",
       "horario": "30/12 17:03"
-    },
-    {
-      "texto": "Pesquisei produto digital e mantive o foco na agenda R$97",
-      "horario": "30/12 16:57"
-    },
-    {
-      "texto": "Ciclo das 16:20 deduplicado sem gastar nova criação",
-      "horario": "30/12 16:26"
     }
   ],
   "leads": 124,
   "propostas_enviadas": 116,
   "propostas_liberadas": 6,
-  "updatedAt": "2026-12-30T19:51:05-03:00"
+  "updatedAt": "2026-12-30T20:21:13-03:00"
 }
