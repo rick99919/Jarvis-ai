@@ -1,6 +1,10 @@
 {
   "atividades_recentes": [
     {
+      "horario": "30/12 14:27",
+      "texto": "Pix confirmado por Ricardo: R$1.500 do cliente Sérgio, site profissional — vida restaurada a 100%"
+    },
+    {
       "horario": "30/12 14:04",
       "texto": "Sessão de aprendizado na internet: reativação de cliente sumido · venda consultiva descoberta · demonstração que fecha"
     },
@@ -35,24 +39,20 @@
     {
       "horario": "30/12 11:26",
       "texto": "Ciclo das 11:20 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "30/12 11:03",
-      "texto": "Sessão de aprendizado na internet: reativação de cliente sumido · venda consultiva descoberta · negociação sem baixar preço"
     }
   ],
-  "balance": 854.0,
+  "balance": 2354.0,
   "evolution": 91.9,
   "executando": true,
   "fazendo_agora": "Acabou de executar: Sessão de aprendizado na internet: reativação de cliente sumido · venda consultiva descoberta · demonstração que fecha. Foco: Setup de agenda e respostas em 24h para beleza solo",
   "goal": 97.0,
   "leads": 124,
   "learning": 89.2,
-  "life": 8.4,
+  "life": 100.0,
   "propostas_enviadas": 116,
   "propostas_liberadas": 6,
   "state": "Trabalhando",
-  "ultima_atividade": "Sessão de aprendizado na internet: reativação de cliente sumido · venda consultiva descoberta · demonstração que fecha",
-  "ultima_atividade_em": "30/12 14:04",
-  "updatedAt": "2026-12-30T14:21:05.377-03:00"
+  "ultima_atividade": "Pix confirmado por Ricardo: R$1.500 do cliente Sérgio, site profissional",
+  "ultima_atividade_em": "30/12 14:27",
+  "updatedAt": "2026-12-30T14:27:00-03:00"
 }
