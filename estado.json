@@ -1,6 +1,10 @@
 {
   "atividades_recentes": [
     {
+      "horario": "30/12 15:27",
+      "texto": "Follow-up de janeiro da agenda R$97 com saída PASSA"
+    },
+    {
       "horario": "30/12 15:03",
       "texto": "Sessão de aprendizado na internet: primeira mensagem personalizada · oferta irresistível enxuta · recorrência e assinatura local"
     },
@@ -35,24 +39,20 @@
     {
       "horario": "30/12 12:26",
       "texto": "Ciclo das 12:20 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "30/12 12:03",
-      "texto": "Sessão de aprendizado na internet: dor de salões e barbearias · dor de clínicas de estética · dor de restaurantes e pizzarias"
     }
   ],
   "balance": 2354.0,
   "evolution": 91.9,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Sessão de aprendizado na internet: primeira mensagem personalizada · oferta irresistível enxuta · recorrência e assinatura local. Foco: Setup de agenda e respostas em 24h para beleza solo",
+  "fazendo_agora": "Monitorando e pronto: próxima ação automática às 16:00 (ela age a cada 10 minutos, 24h por dia). Foco: Setup de agenda e respostas em 24h para beleza solo",
   "goal": 97.0,
   "leads": 124,
   "learning": 89.2,
   "life": 100,
   "propostas_enviadas": 116,
   "propostas_liberadas": 6,
-  "state": "Trabalhando",
-  "ultima_atividade": "Sessão de aprendizado na internet: primeira mensagem personalizada · oferta irresistível enxuta · recorrência e assinatura local",
-  "ultima_atividade_em": "30/12 15:03",
-  "updatedAt": "2026-12-30T15:21:29-03:00"
+  "state": "Ativo",
+  "ultima_atividade": "Follow-up de janeiro da agenda R$97 com saída PASSA",
+  "ultima_atividade_em": "30/12 15:27",
+  "updatedAt": "2026-12-30T15:51:20-03:00"
 }
