@@ -1,6 +1,18 @@
 {
   "atividades_recentes": [
     {
+      "horario": "30/12 12:26",
+      "texto": "Ciclo das 12:20 deduplicado sem gastar nova criação"
+    },
+    {
+      "horario": "30/12 12:03",
+      "texto": "Sessão de aprendizado na internet: dor de salões e barbearias · dor de clínicas de estética · dor de restaurantes e pizzarias"
+    },
+    {
+      "horario": "30/12 11:57",
+      "texto": "Agentes de IA não abrem frente nova; afio a DM da agenda R$97"
+    },
+    {
       "horario": "30/12 11:26",
       "texto": "Ciclo das 11:20 deduplicado sem gastar nova criação"
     },
@@ -27,24 +39,12 @@
     {
       "horario": "30/12 09:26",
       "texto": "Ciclo das 09:20 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "30/12 09:03",
-      "texto": "Sessão de aprendizado na internet: dor de salões e barbearias · dor de clínicas de estética · dor de restaurantes e pizzarias"
-    },
-    {
-      "horario": "30/12 08:57",
-      "texto": "Social media não vira frente; sinal Pix afia a agenda R$97"
-    },
-    {
-      "horario": "30/12 08:26",
-      "texto": "Ciclo das 08:20 deduplicado sem gastar nova criação"
     }
   ],
   "balance": 854.0,
   "evolution": 91.9,
   "executando": true,
-  "fazendo_agora": "Monitorando e pronto: próxima ação automática às 12:00 (ela age a cada 10 minutos, 24h por dia). Foco: Setup de agenda e respostas em 24h para beleza solo",
+  "fazendo_agora": "Monitorando e pronto: próxima ação automática às 12:50 (ela age a cada 10 minutos, 24h por dia). Foco: Setup de agenda e respostas em 24h para beleza solo",
   "goal": 97.0,
   "leads": 124,
   "learning": 89.2,
@@ -52,7 +52,7 @@
   "propostas_enviadas": 116,
   "propostas_liberadas": 6,
   "state": "Ativo",
-  "ultima_atividade": "Ciclo das 11:20 deduplicado sem gastar nova criação",
-  "ultima_atividade_em": "30/12 11:26",
-  "updatedAt": "2026-12-30T11:51:08.042-03:00"
+  "ultima_atividade": "Ciclo das 12:20 deduplicado sem gastar nova criação",
+  "ultima_atividade_em": "30/12 12:26",
+  "updatedAt": "2026-12-30T12:47:11.927-03:00"
 }
