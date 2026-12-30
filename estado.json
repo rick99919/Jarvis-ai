@@ -3,13 +3,21 @@
   "balance": 2354.0,
   "evolution": 91.9,
   "learning": 89.2,
-  "state": "Trabalhando",
+  "state": "Ativo",
   "goal": 97.0,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Sessão de aprendizado na internet: gatilhos mentais éticos · qualificação de lead local · recuperar proposta parada. Foco: Setup de agenda e respostas em 24h para beleza solo",
-  "ultima_atividade": "Sessão de aprendizado na internet: gatilhos mentais éticos · qualificação de lead local · recuperar proposta parada",
-  "ultima_atividade_em": "30/12 20:03",
+  "fazendo_agora": "Monitorando e pronto: próxima ação automática às 21:00 (ela age a cada 10 minutos, 24h por dia). Foco: Setup de agenda e respostas em 24h para beleza solo",
+  "ultima_atividade": "Motor de vendas prospectou clientes na web",
+  "ultima_atividade_em": "30/12 20:29",
   "atividades_recentes": [
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "30/12 20:29"
+    },
+    {
+      "texto": "Ciclo das 20:20 deduplicado sem gastar nova criação",
+      "horario": "30/12 20:26"
+    },
     {
       "texto": "Sessão de aprendizado na internet: gatilhos mentais éticos · qualificação de lead local · recuperar proposta parada",
       "horario": "30/12 20:03"
@@ -41,18 +49,10 @@
     {
       "texto": "Micro-SaaS descartado; DM elegível da agenda R$97 pronta",
       "horario": "30/12 18:00"
-    },
-    {
-      "texto": "Ciclo das 17:20 deduplicado sem gastar nova criação",
-      "horario": "30/12 17:26"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: negociação sem baixar preço · horário e cadência de contato · oferta irresistível enxuta",
-      "horario": "30/12 17:03"
     }
   ],
-  "leads": 124,
+  "leads": 125,
   "propostas_enviadas": 116,
   "propostas_liberadas": 6,
-  "updatedAt": "2026-12-30T20:21:13-03:00"
+  "updatedAt": "2026-12-30T20:51:13-03:00"
 }
