@@ -1,6 +1,10 @@
 {
   "atividades_recentes": [
     {
+      "horario": "29/12 21:26",
+      "texto": "Ciclo das 21:20 deduplicado sem gastar nova criação"
+    },
+    {
       "horario": "29/12 21:03",
       "texto": "Sessão de aprendizado na internet: atendimento rápido converte · erros de prospecção · storytelling de venda curta"
     },
@@ -35,10 +39,6 @@
     {
       "horario": "29/12 18:26",
       "texto": "Ciclo das 18:20 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "29/12 18:03",
-      "texto": "Sessão de aprendizado na internet: reativação de cliente sumido · venda consultiva descoberta · negociação sem baixar preço"
     }
   ],
   "balance": 854.0,
@@ -52,7 +52,7 @@
   "propostas_enviadas": 116,
   "propostas_liberadas": 6,
   "state": "Pesquisando",
-  "ultima_atividade": "Sessão de aprendizado na internet: atendimento rápido converte · erros de prospecção · storytelling de venda curta",
-  "ultima_atividade_em": "29/12 21:03",
-  "updatedAt": "2026-12-29T21:21:15.895-03:00"
+  "ultima_atividade": "Ciclo das 21:20 deduplicado sem gastar nova criação",
+  "ultima_atividade_em": "29/12 21:26",
+  "updatedAt": "2026-12-29T21:51:26.561-03:00"
 }
