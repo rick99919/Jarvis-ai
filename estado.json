@@ -3,13 +3,17 @@
   "balance": 2354.0,
   "evolution": 91.9,
   "learning": 89.2,
-  "state": "Pesquisando",
+  "state": "Ativo",
   "goal": 197.0,
   "executando": true,
-  "fazendo_agora": "Pesquisando na internet agora: storytelling de venda curta · gatilhos mentais éticos · qualificação de lead local. Foco: Empresas que paguem mais de R$ 1.000 — operação comercial completa (implantação + mensalidade), preço exato só autorizado pelo Ricardo",
-  "ultima_atividade": "Pesquisa Google: preço menor exige prévia local, não desconto",
-  "ultima_atividade_em": "31/12 00:57",
+  "fazendo_agora": "Monitorando e pronto: próxima ação automática às 02:00 (ciclos configurados de 20-60 min; execução depende de canal conectado; disponibilidade ao cliente só conforme janela autorizada). Foco: Empresas que paguem mais de R$ 1.000 — operação comercial completa (implantação + mensalidade), preço exato só autorizado pelo Ricardo",
+  "ultima_atividade": "Follow-up Google: resumo repassável ou encerramento fácil",
+  "ultima_atividade_em": "31/12 01:27",
   "atividades_recentes": [
+    {
+      "texto": "Follow-up Google: resumo repassável ou encerramento fácil",
+      "horario": "31/12 01:27"
+    },
     {
       "texto": "Pesquisa Google: preço menor exige prévia local, não desconto",
       "horario": "31/12 00:57"
@@ -45,14 +49,10 @@
     {
       "texto": "Pesquisou na internet sozinho, sem se limitar",
       "horario": "31/12 00:30"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: gatilhos mentais éticos · qualificação de lead local · recuperar proposta parada",
-      "horario": "31/12 00:04"
     }
   ],
   "leads": 126,
   "propostas_enviadas": 116,
   "propostas_liberadas": 6,
-  "updatedAt": "2026-12-31T01:21:18-03:00"
+  "updatedAt": "2026-12-31T01:55:07-03:00"
 }
