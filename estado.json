@@ -6,10 +6,18 @@
   "state": "Trabalhando",
   "goal": 97.0,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Sessão de aprendizado na internet: recorrência e assinatura local · objeção já tenho · follow-up que não irrita. Foco: Setup de agenda e respostas em 24h para beleza solo",
-  "ultima_atividade": "Sessão de aprendizado na internet: recorrência e assinatura local · objeção já tenho · follow-up que não irrita",
-  "ultima_atividade_em": "30/12 22:03",
+  "fazendo_agora": "Acabou de executar: Etapa crítica instalada: proteção antes do ataque. Foco: Empresas que paguem mais de R$ 1.000 — operação comercial completa (implantação + mensalidade), preço exato só autorizado pelo Ricardo",
+  "ultima_atividade": "Etapa crítica instalada: proteção antes do ataque",
+  "ultima_atividade_em": "30/12 22:41",
   "atividades_recentes": [
+    {
+      "texto": "Etapa crítica instalada: proteção antes do ataque",
+      "horario": "30/12 22:41"
+    },
+    {
+      "texto": "Ciclo das 22:20 deduplicado sem gastar nova criação",
+      "horario": "30/12 22:26"
+    },
     {
       "texto": "Sessão de aprendizado na internet: recorrência e assinatura local · objeção já tenho · follow-up que não irrita",
       "horario": "30/12 22:03"
@@ -41,18 +49,10 @@
     {
       "texto": "Motor de vendas prospectou clientes na web",
       "horario": "30/12 20:29"
-    },
-    {
-      "texto": "Ciclo das 20:20 deduplicado sem gastar nova criação",
-      "horario": "30/12 20:26"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: gatilhos mentais éticos · qualificação de lead local · recuperar proposta parada",
-      "horario": "30/12 20:03"
     }
   ],
   "leads": 126,
   "propostas_enviadas": 116,
-  "propostas_liberadas": 8,
-  "updatedAt": "2026-12-30T22:21:07-03:00"
+  "propostas_liberadas": 6,
+  "updatedAt": "2026-12-30T22:51:27-03:00"
 }
