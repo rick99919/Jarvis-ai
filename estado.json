@@ -3,13 +3,17 @@
   "balance": 2354.0,
   "evolution": 91.9,
   "learning": 89.2,
-  "state": "Trabalhando",
+  "state": "Ativo",
   "goal": 197.0,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Sessão de aprendizado na internet: abordagem que gera resposta no WhatsApp · abordagem no Instagram DM · recuperar proposta parada. Foco: Empresas que paguem mais de R$ 1.000 — operação comercial completa (implantação + mensalidade), preço exato só autorizado pelo Ricardo",
-  "ultima_atividade": "Sessão de aprendizado na internet: abordagem que gera resposta no WhatsApp · abordagem no Instagram DM · recuperar proposta parada",
-  "ultima_atividade_em": "31/12 02:04",
+  "fazendo_agora": "Monitorando e pronto: próxima ação automática às 03:00 (ciclos configurados de 20-60 min; execução depende de canal conectado; disponibilidade ao cliente só conforme janela autorizada). Foco: Empresas que paguem mais de R$ 1.000 — operação comercial completa (implantação + mensalidade), preço exato só autorizado pelo Ricardo",
+  "ultima_atividade": "Ciclo das 02:20 deduplicado sem gastar nova criação",
+  "ultima_atividade_em": "31/12 02:26",
   "atividades_recentes": [
+    {
+      "texto": "Ciclo das 02:20 deduplicado sem gastar nova criação",
+      "horario": "31/12 02:26"
+    },
     {
       "texto": "Sessão de aprendizado na internet: abordagem que gera resposta no WhatsApp · abordagem no Instagram DM · recuperar proposta parada",
       "horario": "31/12 02:04"
@@ -45,14 +49,10 @@
     {
       "texto": "Aprendizado do dia: o que testei e o que muda",
       "horario": "31/12 00:30"
-    },
-    {
-      "texto": "Executou dentro do app",
-      "horario": "31/12 00:30"
     }
   ],
   "leads": 126,
   "propostas_enviadas": 116,
   "propostas_liberadas": 6,
-  "updatedAt": "2026-12-31T02:21:49-03:00"
+  "updatedAt": "2026-12-31T02:51:18-03:00"
 }
