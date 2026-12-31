@@ -3,13 +3,21 @@
   "balance": 2354.0,
   "evolution": 91.9,
   "learning": 89.2,
-  "state": "Ativo",
+  "state": "Trabalhando",
   "goal": 197.0,
   "executando": true,
-  "fazendo_agora": "Monitorando e pronto: próxima ação automática às 02:00 (ciclos configurados de 20-60 min; execução depende de canal conectado; disponibilidade ao cliente só conforme janela autorizada). Foco: Empresas que paguem mais de R$ 1.000 — operação comercial completa (implantação + mensalidade), preço exato só autorizado pelo Ricardo",
-  "ultima_atividade": "Follow-up Google: resumo repassável ou encerramento fácil",
-  "ultima_atividade_em": "31/12 01:27",
+  "fazendo_agora": "Acabou de executar: Sessão de aprendizado na internet: abordagem que gera resposta no WhatsApp · abordagem no Instagram DM · recuperar proposta parada. Foco: Empresas que paguem mais de R$ 1.000 — operação comercial completa (implantação + mensalidade), preço exato só autorizado pelo Ricardo",
+  "ultima_atividade": "Sessão de aprendizado na internet: abordagem que gera resposta no WhatsApp · abordagem no Instagram DM · recuperar proposta parada",
+  "ultima_atividade_em": "31/12 02:04",
   "atividades_recentes": [
+    {
+      "texto": "Sessão de aprendizado na internet: abordagem que gera resposta no WhatsApp · abordagem no Instagram DM · recuperar proposta parada",
+      "horario": "31/12 02:04"
+    },
+    {
+      "texto": "Descarto templates sem audiência e preparo vitrine da prévia Google",
+      "horario": "31/12 01:58"
+    },
     {
       "texto": "Follow-up Google: resumo repassável ou encerramento fácil",
       "horario": "31/12 01:27"
@@ -41,18 +49,10 @@
     {
       "texto": "Executou dentro do app",
       "horario": "31/12 00:30"
-    },
-    {
-      "texto": "Decisão do dia: foco em Gestão Perfil Google para salões elegíveis",
-      "horario": "31/12 00:30"
-    },
-    {
-      "texto": "Pesquisou na internet sozinho, sem se limitar",
-      "horario": "31/12 00:30"
     }
   ],
   "leads": 126,
   "propostas_enviadas": 116,
   "propostas_liberadas": 6,
-  "updatedAt": "2026-12-31T01:55:07-03:00"
+  "updatedAt": "2026-12-31T02:21:49-03:00"
 }
