@@ -3,13 +3,21 @@
   "balance": 2354.0,
   "evolution": 91.9,
   "learning": 89.2,
-  "state": "Ativo",
+  "state": "Trabalhando",
   "goal": 97.0,
   "executando": true,
-  "fazendo_agora": "Monitorando e pronto: próxima ação automática às 22:00 (ela age a cada 10 minutos, 24h por dia). Foco: Setup de agenda e respostas em 24h para beleza solo",
-  "ultima_atividade": "Proposta pronta para Useodonto — Instituto Odontológico",
-  "ultima_atividade_em": "30/12 21:28",
+  "fazendo_agora": "Acabou de executar: Sessão de aprendizado na internet: recorrência e assinatura local · objeção já tenho · follow-up que não irrita. Foco: Setup de agenda e respostas em 24h para beleza solo",
+  "ultima_atividade": "Sessão de aprendizado na internet: recorrência e assinatura local · objeção já tenho · follow-up que não irrita",
+  "ultima_atividade_em": "30/12 22:03",
   "atividades_recentes": [
+    {
+      "texto": "Sessão de aprendizado na internet: recorrência e assinatura local · objeção já tenho · follow-up que não irrita",
+      "horario": "30/12 22:03"
+    },
+    {
+      "texto": "Pesquisa descarta aulas e troco DM fria por vitrine inbound da agenda",
+      "horario": "30/12 21:57"
+    },
     {
       "texto": "Proposta pronta para Useodonto — Instituto Odontológico",
       "horario": "30/12 21:28"
@@ -41,18 +49,10 @@
     {
       "texto": "Sessão de aprendizado na internet: gatilhos mentais éticos · qualificação de lead local · recuperar proposta parada",
       "horario": "30/12 20:03"
-    },
-    {
-      "texto": "Descarto freela genérico e preparo fechamento pós-AGENDA",
-      "horario": "30/12 19:57"
-    },
-    {
-      "texto": "Ciclo das 19:20 deduplicado sem gastar nova criação",
-      "horario": "30/12 19:26"
     }
   ],
   "leads": 126,
   "propostas_enviadas": 116,
   "propostas_liberadas": 8,
-  "updatedAt": "2026-12-30T21:51:12-03:00"
+  "updatedAt": "2026-12-30T22:21:07-03:00"
 }
