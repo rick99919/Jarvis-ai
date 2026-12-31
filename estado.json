@@ -3,13 +3,25 @@
   "balance": 2354.0,
   "evolution": 91.9,
   "learning": 89.2,
-  "state": "Ativo",
+  "state": "Trabalhando",
   "goal": 97.0,
   "executando": true,
-  "fazendo_agora": "Monitorando e pronto: próxima ação automática às 21:00 (ela age a cada 10 minutos, 24h por dia). Foco: Setup de agenda e respostas em 24h para beleza solo",
-  "ultima_atividade": "Motor de vendas prospectou clientes na web",
-  "ultima_atividade_em": "30/12 20:29",
+  "fazendo_agora": "Acabou de executar: Sessão de aprendizado na internet: abordagem que gera resposta no WhatsApp · abordagem no Instagram DM · objeção de preço. Foco: Setup de agenda e respostas em 24h para beleza solo",
+  "ultima_atividade": "Sessão de aprendizado na internet: abordagem que gera resposta no WhatsApp · abordagem no Instagram DM · objeção de preço",
+  "ultima_atividade_em": "30/12 21:03",
   "atividades_recentes": [
+    {
+      "texto": "Sessão de aprendizado na internet: abordagem que gera resposta no WhatsApp · abordagem no Instagram DM · objeção de preço",
+      "horario": "30/12 21:03"
+    },
+    {
+      "texto": "Proposta pronta para Pizza Crek Guarulhos Bosque Maia",
+      "horario": "30/12 20:58"
+    },
+    {
+      "texto": "Pet descartado sem compradora; triagem de demanda manifestada pronta",
+      "horario": "30/12 20:57"
+    },
     {
       "texto": "Motor de vendas prospectou clientes na web",
       "horario": "30/12 20:29"
@@ -37,22 +49,10 @@
     {
       "texto": "Sessão de aprendizado na internet: atendimento rápido converte · erros de prospecção · storytelling de venda curta",
       "horario": "30/12 19:03"
-    },
-    {
-      "texto": "Copy cara sem compradora: descarto e preparo triagem de demanda manifestada",
-      "horario": "30/12 18:57"
-    },
-    {
-      "texto": "Encerro a captura da agenda R$97 e deixo follow-up final condicional",
-      "horario": "30/12 18:28"
-    },
-    {
-      "texto": "Micro-SaaS descartado; DM elegível da agenda R$97 pronta",
-      "horario": "30/12 18:00"
     }
   ],
-  "leads": 125,
+  "leads": 126,
   "propostas_enviadas": 116,
-  "propostas_liberadas": 6,
-  "updatedAt": "2026-12-30T20:51:13-03:00"
+  "propostas_liberadas": 7,
+  "updatedAt": "2026-12-30T21:21:06-03:00"
 }
