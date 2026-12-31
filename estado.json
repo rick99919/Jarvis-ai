@@ -4,12 +4,44 @@
   "evolution": 91.9,
   "learning": 89.2,
   "state": "Trabalhando",
-  "goal": 97.0,
+  "goal": 197.0,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Sessão de aprendizado na internet: gatilhos mentais éticos · qualificação de lead local · recuperar proposta parada. Foco: Empresas que paguem mais de R$ 1.000 — operação comercial completa (implantação + mensalidade), preço exato só autorizado pelo Ricardo",
-  "ultima_atividade": "Sessão de aprendizado na internet: gatilhos mentais éticos · qualificação de lead local · recuperar proposta parada",
-  "ultima_atividade_em": "31/12 00:04",
+  "fazendo_agora": "Acabou de executar: Memória consolidada sem perder o importante. Foco: Empresas que paguem mais de R$ 1.000 — operação comercial completa (implantação + mensalidade), preço exato só autorizado pelo Ricardo",
+  "ultima_atividade": "Memória consolidada sem perder o importante",
+  "ultima_atividade_em": "31/12 00:31",
   "atividades_recentes": [
+    {
+      "texto": "Memória consolidada sem perder o importante",
+      "horario": "31/12 00:31"
+    },
+    {
+      "texto": "Motor de vendas prospectou clientes na web",
+      "horario": "31/12 00:30"
+    },
+    {
+      "texto": "Próxima ação programada",
+      "horario": "31/12 00:30"
+    },
+    {
+      "texto": "Ele se atualizou sozinho: agora é v8.2",
+      "horario": "31/12 00:30"
+    },
+    {
+      "texto": "Aprendizado do dia: o que testei e o que muda",
+      "horario": "31/12 00:30"
+    },
+    {
+      "texto": "Executou dentro do app",
+      "horario": "31/12 00:30"
+    },
+    {
+      "texto": "Decisão do dia: foco em Gestão Perfil Google para salões elegíveis",
+      "horario": "31/12 00:30"
+    },
+    {
+      "texto": "Pesquisou na internet sozinho, sem se limitar",
+      "horario": "31/12 00:30"
+    },
     {
       "texto": "Sessão de aprendizado na internet: gatilhos mentais éticos · qualificação de lead local · recuperar proposta parada",
       "horario": "31/12 00:04"
@@ -17,42 +49,10 @@
     {
       "texto": "Pesquisa descarta conteúdo monetizado e aperta alvo do Google R$197",
       "horario": "30/12 23:57"
-    },
-    {
-      "texto": "Follow-up PRÉVIA ou PASSA para Perfil Google",
-      "horario": "30/12 23:27"
-    },
-    {
-      "texto": "Abro teste de gestão Google com prévia para salões com lacuna local",
-      "horario": "30/12 22:58"
-    },
-    {
-      "texto": "Etapa crítica instalada: proteção antes do ataque",
-      "horario": "30/12 22:41"
-    },
-    {
-      "texto": "Ciclo das 22:20 deduplicado sem gastar nova criação",
-      "horario": "30/12 22:26"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: recorrência e assinatura local · objeção já tenho · follow-up que não irrita",
-      "horario": "30/12 22:03"
-    },
-    {
-      "texto": "Pesquisa descarta aulas e troco DM fria por vitrine inbound da agenda",
-      "horario": "30/12 21:57"
-    },
-    {
-      "texto": "Proposta pronta para Useodonto — Instituto Odontológico",
-      "horario": "30/12 21:28"
-    },
-    {
-      "texto": "Follow-up condicional da agenda R$97 com caminho para aprovação",
-      "horario": "30/12 21:27"
     }
   ],
   "leads": 126,
   "propostas_enviadas": 116,
   "propostas_liberadas": 6,
-  "updatedAt": "2026-12-31T00:21:10-03:00"
+  "updatedAt": "2026-12-31T00:51:21-03:00"
 }
