@@ -3,13 +3,17 @@
   "balance": 2354.0,
   "evolution": 91.9,
   "learning": 89.2,
-  "state": "Pesquisando",
+  "state": "Ativo",
   "goal": 97.0,
   "executando": true,
-  "fazendo_agora": "Pesquisando na internet agora: agendamento online que converte · Google perfil de empresa local · erros de prospecção. Foco: Empresas que paguem mais de R$ 1.000 — operação comercial completa (implantação + mensalidade), preço exato só autorizado pelo Ricardo",
-  "ultima_atividade": "Abro teste de gestão Google com prévia para salões com lacuna local",
-  "ultima_atividade_em": "30/12 22:58",
+  "fazendo_agora": "Monitorando e pronto: próxima ação automática às 00:00 (ciclos configurados de 20-60 min; execução depende de canal conectado; disponibilidade ao cliente só conforme janela autorizada). Foco: Empresas que paguem mais de R$ 1.000 — operação comercial completa (implantação + mensalidade), preço exato só autorizado pelo Ricardo",
+  "ultima_atividade": "Follow-up PRÉVIA ou PASSA para Perfil Google",
+  "ultima_atividade_em": "30/12 23:27",
   "atividades_recentes": [
+    {
+      "texto": "Follow-up PRÉVIA ou PASSA para Perfil Google",
+      "horario": "30/12 23:27"
+    },
     {
       "texto": "Abro teste de gestão Google com prévia para salões com lacuna local",
       "horario": "30/12 22:58"
@@ -45,14 +49,10 @@
     {
       "texto": "Proposta pronta para Pizza Crek Guarulhos Bosque Maia",
       "horario": "30/12 20:58"
-    },
-    {
-      "texto": "Pet descartado sem compradora; triagem de demanda manifestada pronta",
-      "horario": "30/12 20:57"
     }
   ],
   "leads": 126,
   "propostas_enviadas": 116,
   "propostas_liberadas": 6,
-  "updatedAt": "2026-12-30T23:21:22-03:00"
+  "updatedAt": "2026-12-30T23:51:13-03:00"
 }
