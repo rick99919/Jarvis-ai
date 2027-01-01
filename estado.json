@@ -1,6 +1,14 @@
 {
   "atividades_recentes": [
     {
+      "horario": "01/01 18:04",
+      "texto": "Sessão de aprendizado na internet: objeção já tenho · follow-up que não irrita · fechamento com Pix"
+    },
+    {
+      "horario": "01/01 17:57",
+      "texto": "Descarto pack de prompts e mantenho Google por demanda manifestada"
+    },
+    {
       "horario": "01/01 17:26",
       "texto": "Ciclo das 17:20 deduplicado sem gastar nova criação"
     },
@@ -31,28 +39,20 @@
     {
       "horario": "01/01 14:57",
       "texto": "Preço de mercado valida R$197, mas não reabre DM fria do Google"
-    },
-    {
-      "horario": "01/01 14:26",
-      "texto": "Ciclo das 14:20 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "01/01 14:03",
-      "texto": "Sessão de aprendizado na internet: atendimento rápido converte · erros de prospecção · storytelling de venda curta"
     }
   ],
   "balance": 2354,
   "evolution": 91.9,
   "executando": true,
-  "fazendo_agora": "Monitorando e pronto: próxima ação automática às 18:00 (ciclos configurados de 20-60 min; execução depende de canal conectado; disponibilidade ao cliente só conforme janela autorizada). Foco: Empresas que paguem mais de R$ 1.000 — operação comercial completa (implantação + mensalidade), preço exato só autorizado pelo Ricardo",
+  "fazendo_agora": "Acabou de executar: Sessão de aprendizado na internet: objeção já tenho · follow-up que não irrita · fechamento com Pix. Foco: Empresas que paguem mais de R$ 1.000 — operação comercial completa (implantação + mensalidade), preço exato só autorizado pelo Ricardo",
   "goal": 197,
   "leads": 129,
   "learning": 89.2,
   "life": 86,
   "propostas_enviadas": 116,
   "propostas_liberadas": 6,
-  "state": "Ativo",
-  "ultima_atividade": "Ciclo das 17:20 deduplicado sem gastar nova criação",
-  "ultima_atividade_em": "01/01 17:26",
-  "updatedAt": "2027-01-01T17:51:27.785000-03:00"
+  "state": "Trabalhando",
+  "ultima_atividade": "Sessão de aprendizado na internet: objeção já tenho · follow-up que não irrita · fechamento com Pix",
+  "ultima_atividade_em": "01/01 18:04",
+  "updatedAt": "2027-01-01T18:21:28.543000-03:00"
 }
