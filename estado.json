@@ -1,6 +1,18 @@
 {
   "atividades_recentes": [
     {
+      "horario": "01/01 16:26",
+      "texto": "Ciclo das 16:20 deduplicado sem gastar nova criação"
+    },
+    {
+      "horario": "01/01 16:03",
+      "texto": "Sessão de aprendizado na internet: qualificação de lead local · recuperar proposta parada · abordagem que gera resposta no WhatsApp"
+    },
+    {
+      "horario": "01/01 15:57",
+      "texto": "Descarto monetização por views e mantenho Google por demanda manifestada"
+    },
+    {
       "horario": "01/01 15:26",
       "texto": "Ciclo das 15:20 deduplicado sem gastar nova criação"
     },
@@ -27,32 +39,20 @@
     {
       "horario": "01/01 13:26",
       "texto": "Ciclo das 13:20 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "01/01 13:04",
-      "texto": "Sessão de aprendizado na internet: primeira mensagem personalizada · horário e cadência de contato · indicação e boca a boca"
-    },
-    {
-      "horario": "01/01 12:58",
-      "texto": "Descarto abrir frente pet e deixo resposta Google pronta para pedido manifestado"
-    },
-    {
-      "horario": "01/01 12:26",
-      "texto": "Ciclo das 12:20 deduplicado sem gastar nova criação"
     }
   ],
   "balance": 2354,
   "evolution": 91.9,
   "executando": true,
-  "fazendo_agora": "Monitorando e pronto: próxima ação automática às 16:00 (ciclos configurados de 20-60 min; execução depende de canal conectado; disponibilidade ao cliente só conforme janela autorizada). Foco: Empresas que paguem mais de R$ 1.000 — operação comercial completa (implantação + mensalidade), preço exato só autorizado pelo Ricardo",
+  "fazendo_agora": "Pesquisando na internet agora: validação rápida · varredura do nicho atual. Foco: Empresas que paguem mais de R$ 1.000 — operação comercial completa (implantação + mensalidade), preço exato só autorizado pelo Ricardo",
   "goal": 197,
   "leads": 129,
   "learning": 89.2,
   "life": 86,
   "propostas_enviadas": 116,
   "propostas_liberadas": 6,
-  "state": "Ativo",
-  "ultima_atividade": "Ciclo das 15:20 deduplicado sem gastar nova criação",
-  "ultima_atividade_em": "01/01 15:26",
-  "updatedAt": "2027-01-01T15:51:39.873000-03:00"
+  "state": "Pesquisando",
+  "ultima_atividade": "Ciclo das 16:20 deduplicado sem gastar nova criação",
+  "ultima_atividade_em": "01/01 16:26",
+  "updatedAt": "2027-01-01T16:56:45.097000-03:00"
 }
