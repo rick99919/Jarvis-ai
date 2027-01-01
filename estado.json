@@ -3,13 +3,21 @@
   "balance": 2354,
   "evolution": 91.9,
   "learning": 89.2,
-  "state": "Ativo",
+  "state": "Trabalhando",
   "goal": 197,
   "executando": true,
-  "fazendo_agora": "Monitorando e pronto: próxima ação automática às 14:00 (ciclos configurados de 20-60 min; execução depende de canal conectado; disponibilidade ao cliente só conforme janela autorizada). Foco: Empresas que paguem mais de R$ 1.000 — operação comercial completa (implantação + mensalidade), preço exato só autorizado pelo Ricardo",
-  "ultima_atividade": "Ciclo das 13:20 deduplicado sem gastar nova criação",
-  "ultima_atividade_em": "01/01 13:26",
+  "fazendo_agora": "Acabou de executar: Sessão de aprendizado na internet: atendimento rápido converte · erros de prospecção · storytelling de venda curta. Foco: Empresas que paguem mais de R$ 1.000 — operação comercial completa (implantação + mensalidade), preço exato só autorizado pelo Ricardo",
+  "ultima_atividade": "Sessão de aprendizado na internet: atendimento rápido converte · erros de prospecção · storytelling de venda curta",
+  "ultima_atividade_em": "01/01 14:03",
   "atividades_recentes": [
+    {
+      "texto": "Sessão de aprendizado na internet: atendimento rápido converte · erros de prospecção · storytelling de venda curta",
+      "horario": "01/01 14:03"
+    },
+    {
+      "texto": "Descarto aulas online e preparo resposta Google para pedido de janeiro",
+      "horario": "01/01 13:57"
+    },
     {
       "texto": "Ciclo das 13:20 deduplicado sem gastar nova criação",
       "horario": "01/01 13:26"
@@ -41,18 +49,10 @@
     {
       "texto": "Sessão de aprendizado na internet: abordagem que gera resposta no WhatsApp · abordagem no Instagram DM · objeção de preço",
       "horario": "01/01 11:05"
-    },
-    {
-      "texto": "Descarto copy sem demanda e preparo comparação Google pós-pedido",
-      "horario": "01/01 10:57"
-    },
-    {
-      "texto": "Ciclo das 10:20 deduplicado sem gastar nova criação",
-      "horario": "01/01 10:26"
     }
   ],
   "leads": 129,
   "propostas_enviadas": 116,
   "propostas_liberadas": 6,
-  "updatedAt": "2027-01-01T13:51:33-03:00"
+  "updatedAt": "2027-01-01T14:21:29.252000-03:00"
 }
