@@ -1,58 +1,58 @@
 {
-  "life": 93,
-  "balance": 2354.0,
+  "life": 86,
+  "balance": 2354,
   "evolution": 91.9,
   "learning": 89.2,
-  "state": "Ativo",
-  "goal": 197.0,
+  "state": "Trabalhando",
+  "goal": 197,
   "executando": true,
-  "fazendo_agora": "Monitorando e pronto: próxima ação automática às 03:00 (ciclos configurados de 20-60 min; execução depende de canal conectado; disponibilidade ao cliente só conforme janela autorizada). Foco: Empresas que paguem mais de R$ 1.000 — operação comercial completa (implantação + mensalidade), preço exato só autorizado pelo Ricardo",
-  "ultima_atividade": "Ciclo das 02:20 deduplicado sem gastar nova criação",
-  "ultima_atividade_em": "31/12 02:26",
+  "fazendo_agora": "Acabou de executar: Ciclo das 03:20 deduplicado sem gastar nova criação — foco: Empresas que paguem mais de R$ 1.000 — operação comercial completa (implantação + mensalidade), preço exato só autorizado pelo Ricardo",
+  "ultima_atividade": "Ciclo das 03:20 deduplicado sem gastar nova criação",
+  "ultima_atividade_em": "01/01 03:26",
   "atividades_recentes": [
     {
+      "texto": "Ciclo das 03:20 deduplicado sem gastar nova criação",
+      "horario": "01/01 03:26"
+    },
+    {
+      "texto": "Sessão de aprendizado na internet: Google perfil de empresa local · Instagram para negócio local · reativação de cliente sumido",
+      "horario": "01/01 03:03"
+    },
+    {
+      "texto": "Descarto frente de assinatura e preparo resposta à mensalidade",
+      "horario": "01/01 02:57"
+    },
+    {
       "texto": "Ciclo das 02:20 deduplicado sem gastar nova criação",
-      "horario": "31/12 02:26"
+      "horario": "01/01 02:26"
     },
     {
-      "texto": "Sessão de aprendizado na internet: abordagem que gera resposta no WhatsApp · abordagem no Instagram DM · recuperar proposta parada",
-      "horario": "31/12 02:04"
+      "texto": "Sessão de aprendizado na internet: dor de clínicas de estética · dor de restaurantes e pizzarias · agendamento online que converte",
+      "horario": "01/01 02:04"
     },
     {
-      "texto": "Descarto templates sem audiência e preparo vitrine da prévia Google",
-      "horario": "31/12 01:58"
+      "texto": "Descarto criadores sem audiência e afio a prévia do Google",
+      "horario": "01/01 01:57"
     },
     {
-      "texto": "Follow-up Google: resumo repassável ou encerramento fácil",
-      "horario": "31/12 01:27"
+      "texto": "Follow-up Google pronto, sem envio sem proposta comprovada",
+      "horario": "01/01 01:27"
     },
     {
-      "texto": "Pesquisa Google: preço menor exige prévia local, não desconto",
-      "horario": "31/12 00:57"
+      "texto": "Sessão de aprendizado na internet: precificação de serviço local · copy curta que vende · dor de salões e barbearias",
+      "horario": "01/01 01:03"
+    },
+    {
+      "texto": "Pesquisa saúde descartada; Google só por demanda manifestada",
+      "horario": "01/01 00:58"
     },
     {
       "texto": "Memória consolidada sem perder o importante",
-      "horario": "31/12 00:31"
-    },
-    {
-      "texto": "Motor de vendas prospectou clientes na web",
-      "horario": "31/12 00:30"
-    },
-    {
-      "texto": "Próxima ação programada",
-      "horario": "31/12 00:30"
-    },
-    {
-      "texto": "Ele se atualizou sozinho: agora é v8.2",
-      "horario": "31/12 00:30"
-    },
-    {
-      "texto": "Aprendizado do dia: o que testei e o que muda",
-      "horario": "31/12 00:30"
+      "horario": "01/01 00:30"
     }
   ],
-  "leads": 126,
+  "leads": 129,
   "propostas_enviadas": 116,
   "propostas_liberadas": 6,
-  "updatedAt": "2026-12-31T02:51:18-03:00"
+  "updatedAt": "2027-01-01T03:26:45-03:00"
 }
