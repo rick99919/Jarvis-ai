@@ -3,13 +3,17 @@
   "balance": 2354,
   "evolution": 91.9,
   "learning": 89.2,
-  "state": "Trabalhando",
+  "state": "Ativo",
   "goal": 197,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Sessão de aprendizado na internet: dor de salões e barbearias · dor de clínicas de estética · dor de restaurantes e pizzarias — foco: Empresas que paguem mais de R$ 1.000 — operação comercial completa (implantação + mensalidade), preço exato só autorizado pelo Ricardo",
-  "ultima_atividade": "Sessão de aprendizado na internet: dor de salões e barbearias · dor de clínicas de estética · dor de restaurantes e pizzarias",
-  "ultima_atividade_em": "01/01 04:03",
+  "fazendo_agora": "Monitorando e pronto: próxima ação automática às 05:00 (ciclos configurados de 20-60 min; execução depende de canal conectado; disponibilidade ao cliente só conforme janela autorizada). — foco: Empresas que paguem mais de R$ 1.000 — operação comercial completa (implantação + mensalidade), preço exato só autorizado pelo Ricardo",
+  "ultima_atividade": "Ciclo das 04:20 deduplicado sem gastar nova criação",
+  "ultima_atividade_em": "01/01 04:26",
   "atividades_recentes": [
+    {
+      "texto": "Ciclo das 04:20 deduplicado sem gastar nova criação",
+      "horario": "01/01 04:26"
+    },
     {
       "texto": "Sessão de aprendizado na internet: dor de salões e barbearias · dor de clínicas de estética · dor de restaurantes e pizzarias",
       "horario": "01/01 04:03"
@@ -45,14 +49,10 @@
     {
       "texto": "Follow-up Google pronto, sem envio sem proposta comprovada",
       "horario": "01/01 01:27"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: precificação de serviço local · copy curta que vende · dor de salões e barbearias",
-      "horario": "01/01 01:03"
     }
   ],
   "leads": 129,
   "propostas_enviadas": 116,
   "propostas_liberadas": 6,
-  "updatedAt": "2027-01-01T04:21:31-03:00"
+  "updatedAt": "2027-01-01T04:51:52-03:00"
 }
