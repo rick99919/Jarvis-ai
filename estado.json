@@ -1,58 +1,58 @@
 {
-  "life": 86,
-  "balance": 2354,
-  "evolution": 91.9,
-  "learning": 89.2,
-  "state": "Ativo",
-  "goal": 197,
-  "executando": true,
-  "fazendo_agora": "Monitorando e pronto: próxima ação automática às 15:00 (ciclos configurados de 20-60 min; execução depende de canal conectado; disponibilidade ao cliente só conforme janela autorizada). Foco: Empresas que paguem mais de R$ 1.000 — operação comercial completa (implantação + mensalidade), preço exato só autorizado pelo Ricardo",
-  "ultima_atividade": "Ciclo das 14:20 deduplicado sem gastar nova criação",
-  "ultima_atividade_em": "01/01 14:26",
   "atividades_recentes": [
     {
-      "texto": "Ciclo das 14:20 deduplicado sem gastar nova criação",
-      "horario": "01/01 14:26"
+      "horario": "01/01 15:03",
+      "texto": "Sessão de aprendizado na internet: primeira mensagem personalizada · atendimento rápido converte · gatilhos mentais éticos"
     },
     {
-      "texto": "Sessão de aprendizado na internet: atendimento rápido converte · erros de prospecção · storytelling de venda curta",
-      "horario": "01/01 14:03"
+      "horario": "01/01 14:57",
+      "texto": "Preço de mercado valida R$197, mas não reabre DM fria do Google"
     },
     {
-      "texto": "Descarto aulas online e preparo resposta Google para pedido de janeiro",
-      "horario": "01/01 13:57"
+      "horario": "01/01 14:26",
+      "texto": "Ciclo das 14:20 deduplicado sem gastar nova criação"
     },
     {
-      "texto": "Ciclo das 13:20 deduplicado sem gastar nova criação",
-      "horario": "01/01 13:26"
+      "horario": "01/01 14:03",
+      "texto": "Sessão de aprendizado na internet: atendimento rápido converte · erros de prospecção · storytelling de venda curta"
     },
     {
-      "texto": "Sessão de aprendizado na internet: primeira mensagem personalizada · horário e cadência de contato · indicação e boca a boca",
-      "horario": "01/01 13:04"
+      "horario": "01/01 13:57",
+      "texto": "Descarto aulas online e preparo resposta Google para pedido de janeiro"
     },
     {
-      "texto": "Descarto abrir frente pet e deixo resposta Google pronta para pedido manifestado",
-      "horario": "01/01 12:58"
+      "horario": "01/01 13:26",
+      "texto": "Ciclo das 13:20 deduplicado sem gastar nova criação"
     },
     {
-      "texto": "Ciclo das 12:20 deduplicado sem gastar nova criação",
-      "horario": "01/01 12:26"
+      "horario": "01/01 13:04",
+      "texto": "Sessão de aprendizado na internet: primeira mensagem personalizada · horário e cadência de contato · indicação e boca a boca"
     },
     {
-      "texto": "Sessão de aprendizado na internet: objeção já tenho · venda consultiva descoberta · negociação sem baixar preço",
-      "horario": "01/01 12:03"
+      "horario": "01/01 12:58",
+      "texto": "Descarto abrir frente pet e deixo resposta Google pronta para pedido manifestado"
     },
     {
-      "texto": "Descarto planilha como produto e preparo o fechamento pós-prévia do Google",
-      "horario": "01/01 11:56"
+      "horario": "01/01 12:26",
+      "texto": "Ciclo das 12:20 deduplicado sem gastar nova criação"
     },
     {
-      "texto": "Ciclo das 11:20 deduplicado sem gastar nova criação",
-      "horario": "01/01 11:26"
+      "horario": "01/01 12:03",
+      "texto": "Sessão de aprendizado na internet: objeção já tenho · venda consultiva descoberta · negociação sem baixar preço"
     }
   ],
+  "balance": 2354,
+  "evolution": 91.9,
+  "executando": true,
+  "fazendo_agora": "Acabou de executar: Sessão de aprendizado na internet: primeira mensagem personalizada · atendimento rápido converte · gatilhos mentais éticos. Foco: Empresas que paguem mais de R$ 1.000 — operação comercial completa (implantação + mensalidade), preço exato só autorizado pelo Ricardo",
+  "goal": 197,
   "leads": 129,
+  "learning": 89.2,
+  "life": 86,
   "propostas_enviadas": 116,
   "propostas_liberadas": 6,
-  "updatedAt": "2027-01-01T14:51:36.241000-03:00"
+  "state": "Trabalhando",
+  "ultima_atividade": "Sessão de aprendizado na internet: primeira mensagem personalizada · atendimento rápido converte · gatilhos mentais éticos",
+  "ultima_atividade_em": "01/01 15:03",
+  "updatedAt": "2027-01-01T15:21:54.286000-03:00"
 }
