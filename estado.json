@@ -1,6 +1,10 @@
 {
   "atividades_recentes": [
     {
+      "horario": "01/01 16:57",
+      "texto": "Pesquisa descartada e validação Google pronta para pedido manifestado"
+    },
+    {
       "horario": "01/01 16:26",
       "texto": "Ciclo das 16:20 deduplicado sem gastar nova criação"
     },
@@ -35,16 +39,12 @@
     {
       "horario": "01/01 13:57",
       "texto": "Descarto aulas online e preparo resposta Google para pedido de janeiro"
-    },
-    {
-      "horario": "01/01 13:26",
-      "texto": "Ciclo das 13:20 deduplicado sem gastar nova criação"
     }
   ],
   "balance": 2354,
   "evolution": 91.9,
   "executando": true,
-  "fazendo_agora": "Pesquisando na internet agora: validação rápida · varredura do nicho atual. Foco: Empresas que paguem mais de R$ 1.000 — operação comercial completa (implantação + mensalidade), preço exato só autorizado pelo Ricardo",
+  "fazendo_agora": "Pesquisando na internet agora: follow-up que não irrita · abordagem no Instagram DM · objeção de preço. Foco: Empresas que paguem mais de R$ 1.000 — operação comercial completa (implantação + mensalidade), preço exato só autorizado pelo Ricardo",
   "goal": 197,
   "leads": 129,
   "learning": 89.2,
@@ -52,7 +52,7 @@
   "propostas_enviadas": 116,
   "propostas_liberadas": 6,
   "state": "Pesquisando",
-  "ultima_atividade": "Ciclo das 16:20 deduplicado sem gastar nova criação",
-  "ultima_atividade_em": "01/01 16:26",
-  "updatedAt": "2027-01-01T16:56:45.097000-03:00"
+  "ultima_atividade": "Pesquisa descartada e validação Google pronta para pedido manifestado",
+  "ultima_atividade_em": "01/01 16:57",
+  "updatedAt": "2027-01-01T17:21:18.339000-03:00"
 }
