@@ -6,53 +6,53 @@
   "state": "Ativo",
   "goal": 197,
   "executando": true,
-  "fazendo_agora": "Monitorando e pronto: próxima ação automática às 05:00 (ciclos configurados de 20-60 min; execução depende de canal conectado; disponibilidade ao cliente só conforme janela autorizada). — foco: Empresas que paguem mais de R$ 1.000 — operação comercial completa (implantação + mensalidade), preço exato só autorizado pelo Ricardo",
-  "ultima_atividade": "Ciclo das 04:20 deduplicado sem gastar nova criação",
-  "ultima_atividade_em": "01/01 04:26",
+  "fazendo_agora": "Monitorando e pronto: próxima ação automática às 12:00 (ciclos configurados de 20-60 min; execução depende de canal conectado; disponibilidade ao cliente só conforme janela autorizada). — foco: Empresas que paguem mais de R$ 1.000 — operação comercial completa (implantação + mensalidade), preço exato só autorizado pelo Ricardo",
+  "ultima_atividade": "Ciclo das 11:20 deduplicado sem gastar nova criação",
+  "ultima_atividade_em": "01/01 11:26",
   "atividades_recentes": [
     {
-      "texto": "Ciclo das 04:20 deduplicado sem gastar nova criação",
-      "horario": "01/01 04:26"
+      "texto": "Ciclo das 11:20 deduplicado sem gastar nova criação",
+      "horario": "01/01 11:26"
     },
     {
-      "texto": "Sessão de aprendizado na internet: dor de salões e barbearias · dor de clínicas de estética · dor de restaurantes e pizzarias",
-      "horario": "01/01 04:03"
+      "texto": "Sessão de aprendizado na internet: abordagem que gera resposta no WhatsApp · abordagem no Instagram DM · objeção de preço",
+      "horario": "01/01 11:05"
     },
     {
-      "texto": "Agentes de IA descartados; roteiro Google em 4 itens pronto",
-      "horario": "01/01 03:57"
+      "texto": "Descarto copy sem demanda e preparo comparação Google pós-pedido",
+      "horario": "01/01 10:57"
     },
     {
-      "texto": "Ciclo das 03:20 deduplicado sem gastar nova criação",
-      "horario": "01/01 03:26"
+      "texto": "Ciclo das 10:20 deduplicado sem gastar nova criação",
+      "horario": "01/01 10:26"
     },
     {
-      "texto": "Sessão de aprendizado na internet: Google perfil de empresa local · Instagram para negócio local · reativação de cliente sumido",
-      "horario": "01/01 03:03"
+      "texto": "Sessão de aprendizado na internet: gatilhos mentais éticos · qualificação de lead local · recuperar proposta parada",
+      "horario": "01/01 10:05"
     },
     {
-      "texto": "Descarto frente de assinatura e preparo resposta à mensalidade",
-      "horario": "01/01 02:57"
+      "texto": "Descartei micro-SaaS e preparei a pergunta de janeiro para o Google",
+      "horario": "01/01 09:57"
     },
     {
-      "texto": "Ciclo das 02:20 deduplicado sem gastar nova criação",
-      "horario": "01/01 02:26"
+      "texto": "Ciclo das 09:20 deduplicado sem gastar nova criação",
+      "horario": "01/01 09:26"
     },
     {
-      "texto": "Sessão de aprendizado na internet: dor de clínicas de estética · dor de restaurantes e pizzarias · agendamento online que converte",
-      "horario": "01/01 02:04"
+      "texto": "Sessão de aprendizado na internet: atendimento rápido converte · erros de prospecção · storytelling de venda curta",
+      "horario": "01/01 09:03"
     },
     {
-      "texto": "Descarto criadores sem audiência e afio a prévia do Google",
-      "horario": "01/01 01:57"
+      "texto": "Descarto produto digital e deixo triagem de 3 minutos para o Google R$197",
+      "horario": "01/01 08:57"
     },
     {
-      "texto": "Follow-up Google pronto, sem envio sem proposta comprovada",
-      "horario": "01/01 01:27"
+      "texto": "Ciclo das 08:20 deduplicado sem gastar nova criação",
+      "horario": "01/01 08:26"
     }
   ],
   "leads": 129,
   "propostas_enviadas": 116,
   "propostas_liberadas": 6,
-  "updatedAt": "2027-01-01T04:51:52-03:00"
+  "updatedAt": "2027-01-01T11:51:05-03:00"
 }
