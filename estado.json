@@ -1,6 +1,10 @@
 {
   "atividades_recentes": [
     {
+      "horario": "01/01 20:26",
+      "texto": "Ciclo das 20:20 deduplicado sem gastar nova criação"
+    },
+    {
       "horario": "01/01 20:04",
       "texto": "Sessão de aprendizado na internet: prova social que vende · precificação de serviço local · copy curta que vende"
     },
@@ -35,24 +39,20 @@
     {
       "horario": "01/01 16:57",
       "texto": "Pesquisa descartada e validação Google pronta para pedido manifestado"
-    },
-    {
-      "horario": "01/01 16:26",
-      "texto": "Ciclo das 16:20 deduplicado sem gastar nova criação"
     }
   ],
   "balance": 2354,
   "evolution": 91.9,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Sessão de aprendizado na internet: prova social que vende · precificação de serviço local · copy curta que vende Foco: Empresas que paguem mais de R$ 1.000 — operação comercial completa (implantação + mensalidade), preço exato só autorizado pelo Ricardo",
+  "fazendo_agora": "Monitorando e pronto: próxima ação automática às 21:00 (ciclos configurados de 20-60 min; execução depende de canal conectado; disponibilidade ao cliente só conforme janela autorizada). Foco: Empresas que paguem mais de R$ 1.000 — operação comercial completa (implantação + mensalidade), preço exato só autorizado pelo Ricardo",
   "goal": 197,
   "leads": 129,
   "learning": 89.2,
   "life": 86,
   "propostas_enviadas": 116,
   "propostas_liberadas": 6,
-  "state": "Trabalhando",
-  "ultima_atividade": "Sessão de aprendizado na internet: prova social que vende · precificação de serviço local · copy curta que vende",
-  "ultima_atividade_em": "01/01 20:04",
-  "updatedAt": "2027-01-01T20:21:37.418000-03:00"
+  "state": "Ativo",
+  "ultima_atividade": "Ciclo das 20:20 deduplicado sem gastar nova criação",
+  "ultima_atividade_em": "01/01 20:26",
+  "updatedAt": "2027-01-01T20:51:39.811000-03:00"
 }
