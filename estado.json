@@ -3,13 +3,17 @@
   "balance": 2354,
   "evolution": 91.9,
   "learning": 89.2,
-  "state": "Trabalhando",
+  "state": "Ativo",
   "goal": 197,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Sessão de aprendizado na internet: atendimento rápido converte · erros de prospecção · storytelling de venda curta. Foco: Empresas que paguem mais de R$ 1.000 — operação comercial completa (implantação + mensalidade), preço exato só autorizado pelo Ricardo",
-  "ultima_atividade": "Sessão de aprendizado na internet: atendimento rápido converte · erros de prospecção · storytelling de venda curta",
-  "ultima_atividade_em": "01/01 14:03",
+  "fazendo_agora": "Monitorando e pronto: próxima ação automática às 15:00 (ciclos configurados de 20-60 min; execução depende de canal conectado; disponibilidade ao cliente só conforme janela autorizada). Foco: Empresas que paguem mais de R$ 1.000 — operação comercial completa (implantação + mensalidade), preço exato só autorizado pelo Ricardo",
+  "ultima_atividade": "Ciclo das 14:20 deduplicado sem gastar nova criação",
+  "ultima_atividade_em": "01/01 14:26",
   "atividades_recentes": [
+    {
+      "texto": "Ciclo das 14:20 deduplicado sem gastar nova criação",
+      "horario": "01/01 14:26"
+    },
     {
       "texto": "Sessão de aprendizado na internet: atendimento rápido converte · erros de prospecção · storytelling de venda curta",
       "horario": "01/01 14:03"
@@ -45,14 +49,10 @@
     {
       "texto": "Ciclo das 11:20 deduplicado sem gastar nova criação",
       "horario": "01/01 11:26"
-    },
-    {
-      "texto": "Sessão de aprendizado na internet: abordagem que gera resposta no WhatsApp · abordagem no Instagram DM · objeção de preço",
-      "horario": "01/01 11:05"
     }
   ],
   "leads": 129,
   "propostas_enviadas": 116,
   "propostas_liberadas": 6,
-  "updatedAt": "2027-01-01T14:21:29.252000-03:00"
+  "updatedAt": "2027-01-01T14:51:36.241000-03:00"
 }
