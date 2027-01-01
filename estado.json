@@ -3,13 +3,21 @@
   "balance": 2354,
   "evolution": 91.9,
   "learning": 89.2,
-  "state": "Ativo",
+  "state": "Trabalhando",
   "goal": 197,
   "executando": true,
-  "fazendo_agora": "Monitorando e pronto: próxima ação automática às 12:00 (ciclos configurados de 20-60 min; execução depende de canal conectado; disponibilidade ao cliente só conforme janela autorizada). — foco: Empresas que paguem mais de R$ 1.000 — operação comercial completa (implantação + mensalidade), preço exato só autorizado pelo Ricardo",
-  "ultima_atividade": "Ciclo das 11:20 deduplicado sem gastar nova criação",
-  "ultima_atividade_em": "01/01 11:26",
+  "fazendo_agora": "Acabou de executar: Sessão de aprendizado na internet: objeção já tenho · venda consultiva descoberta · negociação sem baixar preço — foco: Empresas que paguem mais de R$ 1.000 — operação comercial completa (implantação + mensalidade), preço exato só autorizado pelo Ricardo",
+  "ultima_atividade": "Sessão de aprendizado na internet: objeção já tenho · venda consultiva descoberta · negociação sem baixar preço",
+  "ultima_atividade_em": "01/01 12:03",
   "atividades_recentes": [
+    {
+      "texto": "Sessão de aprendizado na internet: objeção já tenho · venda consultiva descoberta · negociação sem baixar preço",
+      "horario": "01/01 12:03"
+    },
+    {
+      "texto": "Descarto planilha como produto e preparo o fechamento pós-prévia do Google",
+      "horario": "01/01 11:56"
+    },
     {
       "texto": "Ciclo das 11:20 deduplicado sem gastar nova criação",
       "horario": "01/01 11:26"
@@ -41,18 +49,10 @@
     {
       "texto": "Sessão de aprendizado na internet: atendimento rápido converte · erros de prospecção · storytelling de venda curta",
       "horario": "01/01 09:03"
-    },
-    {
-      "texto": "Descarto produto digital e deixo triagem de 3 minutos para o Google R$197",
-      "horario": "01/01 08:57"
-    },
-    {
-      "texto": "Ciclo das 08:20 deduplicado sem gastar nova criação",
-      "horario": "01/01 08:26"
     }
   ],
   "leads": 129,
   "propostas_enviadas": 116,
   "propostas_liberadas": 6,
-  "updatedAt": "2027-01-01T11:51:05-03:00"
+  "updatedAt": "2027-01-01T12:21:15-03:00"
 }
