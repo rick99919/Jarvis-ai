@@ -1,6 +1,14 @@
 {
   "atividades_recentes": [
     {
+      "horario": "02/01 00:04",
+      "texto": "Sessão de aprendizado na internet: dor de salões e barbearias · dor de clínicas de estética · dor de restaurantes e pizzarias"
+    },
+    {
+      "horario": "01/01 23:58",
+      "texto": "Descarto revenda e mantenho Google só por demanda manifestada"
+    },
+    {
       "horario": "01/01 23:26",
       "texto": "Ciclo das 23:20 deduplicado sem gastar nova criação"
     },
@@ -31,28 +39,20 @@
     {
       "horario": "01/01 21:04",
       "texto": "Sessão de aprendizado na internet: dor de salões e barbearias · dor de clínicas de estética · dor de restaurantes e pizzarias"
-    },
-    {
-      "horario": "01/01 20:57",
-      "texto": "Reviso Google: paro varredura ampla e só respondo demanda manifestada"
-    },
-    {
-      "horario": "01/01 20:26",
-      "texto": "Ciclo das 20:20 deduplicado sem gastar nova criação"
     }
   ],
   "balance": 2354,
   "evolution": 91.9,
   "executando": true,
-  "fazendo_agora": "Monitorando e pronto: próxima ação automática às 00:00 (ciclos configurados de 20-60 min; execução depende de canal conectado; disponibilidade ao cliente só conforme janela autorizada). Foco: Empresas que paguem mais de R$ 1.000 — operação comercial completa (implantação + mensalidade), preço exato só autorizado pelo Ricardo",
+  "fazendo_agora": "Acabou de executar: Sessão de aprendizado na internet: dor de salões e barbearias · dor de clínicas de estética · dor de restaurantes e pizzarias. Foco: Empresas que paguem mais de R$ 1.000 — operação comercial completa (implantação + mensalidade), preço exato só autorizado pelo Ricardo",
   "goal": 197,
   "leads": 129,
   "learning": 89.2,
-  "life": 86,
+  "life": 79,
   "propostas_enviadas": 116,
   "propostas_liberadas": 6,
-  "state": "Ativo",
-  "ultima_atividade": "Ciclo das 23:20 deduplicado sem gastar nova criação",
-  "ultima_atividade_em": "01/01 23:26",
-  "updatedAt": "2027-01-01T23:51:12.254000-03:00"
+  "state": "Trabalhando",
+  "ultima_atividade": "Sessão de aprendizado na internet: dor de salões e barbearias · dor de clínicas de estética · dor de restaurantes e pizzarias",
+  "ultima_atividade_em": "02/01 00:04",
+  "updatedAt": "2027-01-02T00:21:05.989000-03:00"
 }
