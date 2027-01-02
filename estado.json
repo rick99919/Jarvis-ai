@@ -1,50 +1,50 @@
 {
   "atividades_recentes": [
     {
+      "horario": "02/01 00:33",
+      "texto": "Memória consolidada sem perder o importante"
+    },
+    {
+      "horario": "02/01 00:32",
+      "texto": "Motor de vendas prospectou clientes na web"
+    },
+    {
+      "horario": "02/01 00:32",
+      "texto": "Próxima ação programada"
+    },
+    {
+      "horario": "02/01 00:32",
+      "texto": "Ele se atualizou sozinho: agora é v9.0"
+    },
+    {
+      "horario": "02/01 00:32",
+      "texto": "Aprendizado do dia: o que testei e o que muda"
+    },
+    {
+      "horario": "02/01 00:32",
+      "texto": "Executou dentro do app"
+    },
+    {
+      "horario": "02/01 00:32",
+      "texto": "Decisão do dia: foco em Google por demanda manifestada, com teto de triagem"
+    },
+    {
+      "horario": "02/01 00:32",
+      "texto": "Pesquisou na internet sozinho, sem se limitar"
+    },
+    {
       "horario": "02/01 00:04",
       "texto": "Sessão de aprendizado na internet: dor de salões e barbearias · dor de clínicas de estética · dor de restaurantes e pizzarias"
     },
     {
       "horario": "01/01 23:58",
       "texto": "Descarto revenda e mantenho Google só por demanda manifestada"
-    },
-    {
-      "horario": "01/01 23:26",
-      "texto": "Ciclo das 23:20 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "01/01 23:03",
-      "texto": "Sessão de aprendizado na internet: reativação de cliente sumido · venda consultiva descoberta · negociação sem baixar preço"
-    },
-    {
-      "horario": "01/01 22:57",
-      "texto": "Descarto workshop sem audiência e reviso a varredura Google"
-    },
-    {
-      "horario": "01/01 22:26",
-      "texto": "Ciclo das 22:20 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "01/01 22:04",
-      "texto": "Sessão de aprendizado na internet: agendamento online que converte · Google perfil de empresa local · Instagram para negócio local"
-    },
-    {
-      "horario": "01/01 21:57",
-      "texto": "Descartei comunidade paga sem audiência e preparei resposta ao pedido Google"
-    },
-    {
-      "horario": "01/01 21:26",
-      "texto": "Ciclo das 21:20 deduplicado sem gastar nova criação"
-    },
-    {
-      "horario": "01/01 21:04",
-      "texto": "Sessão de aprendizado na internet: dor de salões e barbearias · dor de clínicas de estética · dor de restaurantes e pizzarias"
     }
   ],
   "balance": 2354,
   "evolution": 91.9,
   "executando": true,
-  "fazendo_agora": "Acabou de executar: Sessão de aprendizado na internet: dor de salões e barbearias · dor de clínicas de estética · dor de restaurantes e pizzarias. Foco: Empresas que paguem mais de R$ 1.000 — operação comercial completa (implantação + mensalidade), preço exato só autorizado pelo Ricardo",
+  "fazendo_agora": "Acabou de executar: Memória consolidada sem perder o importante. Foco: Empresas que paguem mais de R$ 1.000 — operação comercial completa (implantação + mensalidade), preço exato só autorizado pelo Ricardo",
   "goal": 197,
   "leads": 129,
   "learning": 89.2,
@@ -52,7 +52,7 @@
   "propostas_enviadas": 116,
   "propostas_liberadas": 6,
   "state": "Trabalhando",
-  "ultima_atividade": "Sessão de aprendizado na internet: dor de salões e barbearias · dor de clínicas de estética · dor de restaurantes e pizzarias",
-  "ultima_atividade_em": "02/01 00:04",
-  "updatedAt": "2027-01-02T00:21:05.989000-03:00"
+  "ultima_atividade": "Memória consolidada sem perder o importante",
+  "ultima_atividade_em": "02/01 00:33",
+  "updatedAt": "2027-01-02T00:51:16.152000-03:00"
 }
