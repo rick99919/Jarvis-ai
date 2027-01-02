@@ -1,6 +1,14 @@
 {
   "atividades_recentes": [
     {
+      "horario": "01/01 22:04",
+      "texto": "Sessão de aprendizado na internet: agendamento online que converte · Google perfil de empresa local · Instagram para negócio local"
+    },
+    {
+      "horario": "01/01 21:57",
+      "texto": "Descartei comunidade paga sem audiência e preparei resposta ao pedido Google"
+    },
+    {
       "horario": "01/01 21:26",
       "texto": "Ciclo das 21:20 deduplicado sem gastar nova criação"
     },
@@ -31,28 +39,20 @@
     {
       "horario": "01/01 19:04",
       "texto": "Sessão de aprendizado na internet: prova social que vende · precificação de serviço local · copy curta que vende"
-    },
-    {
-      "horario": "01/01 18:57",
-      "texto": "Descarto e-commerce de nicho e reviso o Google para só demanda manifestada"
-    },
-    {
-      "horario": "01/01 18:04",
-      "texto": "Sessão de aprendizado na internet: objeção já tenho · follow-up que não irrita · fechamento com Pix"
     }
   ],
   "balance": 2354,
   "evolution": 91.9,
   "executando": true,
-  "fazendo_agora": "Monitorando e pronto: próxima ação automática às 22:00 (ciclos configurados de 20-60 min; execução depende de canal conectado; disponibilidade ao cliente só conforme janela autorizada). Foco: Empresas que paguem mais de R$ 1.000 — operação comercial completa (implantação + mensalidade), preço exato só autorizado pelo Ricardo",
+  "fazendo_agora": "Acabou de executar: Sessão de aprendizado na internet: agendamento online que converte · Google perfil de empresa local · Instagram para negócio local. Foco: Empresas que paguem mais de R$ 1.000 — operação comercial completa (implantação + mensalidade), preço exato só autorizado pelo Ricardo",
   "goal": 197,
   "leads": 129,
   "learning": 89.2,
   "life": 86,
   "propostas_enviadas": 116,
   "propostas_liberadas": 6,
-  "state": "Ativo",
-  "ultima_atividade": "Ciclo das 21:20 deduplicado sem gastar nova criação",
-  "ultima_atividade_em": "01/01 21:26",
-  "updatedAt": "2027-01-01T21:51:47.938000-03:00"
+  "state": "Trabalhando",
+  "ultima_atividade": "Sessão de aprendizado na internet: agendamento online que converte · Google perfil de empresa local · Instagram para negócio local",
+  "ultima_atividade_em": "01/01 22:04",
+  "updatedAt": "2027-01-01T22:21:04.128-03:00"
 }
