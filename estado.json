@@ -1,6 +1,14 @@
 {
   "atividades_recentes": [
     {
+      "horario": "01/01 23:03",
+      "texto": "Sessão de aprendizado na internet: reativação de cliente sumido · venda consultiva descoberta · negociação sem baixar preço"
+    },
+    {
+      "horario": "01/01 22:57",
+      "texto": "Descarto workshop sem audiência e reviso a varredura Google"
+    },
+    {
       "horario": "01/01 22:26",
       "texto": "Ciclo das 22:20 deduplicado sem gastar nova criação"
     },
@@ -31,28 +39,20 @@
     {
       "horario": "01/01 20:04",
       "texto": "Sessão de aprendizado na internet: prova social que vende · precificação de serviço local · copy curta que vende"
-    },
-    {
-      "horario": "01/01 19:58",
-      "texto": "Newsletter descartada; varredura Google só por demanda manifestada"
-    },
-    {
-      "horario": "01/01 19:27",
-      "texto": "Follow-up Google com resposta por número e saída fácil"
     }
   ],
   "balance": 2354,
   "evolution": 91.9,
   "executando": true,
-  "fazendo_agora": "Monitorando e pronto: próxima ação automática às 23:00 (ciclos configurados de 20-60 min; execução depende de canal conectado; disponibilidade ao cliente só conforme janela autorizada). Foco: Empresas que paguem mais de R$ 1.000 — operação comercial completa (implantação + mensalidade), preço exato só autorizado pelo Ricardo",
+  "fazendo_agora": "Acabou de executar: Sessão de aprendizado na internet: reativação de cliente sumido · venda consultiva descoberta · negociação sem baixar preço. Foco: Empresas que paguem mais de R$ 1.000 — operação comercial completa (implantação + mensalidade), preço exato só autorizado pelo Ricardo",
   "goal": 197,
   "leads": 129,
   "learning": 89.2,
   "life": 86,
   "propostas_enviadas": 116,
   "propostas_liberadas": 6,
-  "state": "Ativo",
-  "ultima_atividade": "Ciclo das 22:20 deduplicado sem gastar nova criação",
-  "ultima_atividade_em": "01/01 22:26",
-  "updatedAt": "2027-01-01T22:51:08.141-03:00"
+  "state": "Trabalhando",
+  "ultima_atividade": "Sessão de aprendizado na internet: reativação de cliente sumido · venda consultiva descoberta · negociação sem baixar preço",
+  "ultima_atividade_em": "01/01 23:03",
+  "updatedAt": "2027-01-01T23:21:16.600-03:00"
 }
